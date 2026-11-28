@@ -1,8 +1,19 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 18:51",
-  "next_update": "~19:10",
+  "updated_at": "28.11.2026, 19:57",
+  "next_update": "~20:10",
   "PL": [
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[UE] Ogromna zmienność na amerykańskiej giełdzie",
+      "opis": "Amerykański indeks S&P 500 odnotował silne wahania, notując wcześniej głęboki spadek o niemal 9% w ujęciu tygodniowym. Sytuacja na rynkach wywołuje niepewność wśród inwestorów co do dalszego kierunku notowań.",
+      "time": "Dzisiaj, 19:57",
+      "timestamp": 1795892301.2643986,
+      "is_new": true,
+      "link": "https://www.bankier.pl/wiadomosc/Wall-Street-podzielone-Co-robic-nie-wiet-nawet-legenda-The-Big-Short-9236515.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +22,7 @@
       "opis": "W Gdańsku doszło do awarii, w wyniku której 120 budynków zostało pozbawionych ogrzewania i ciepłej wody. W przypadku spadków temperatury w mieszkaniach należy zadbać o ciepłą odzież i w miarę możliwości dogrzewać pomieszczenia bezpiecznymi urządzeniami.",
       "time": "Dzisiaj, 18:51",
       "timestamp": 1795888319.4303172,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -357,6 +368,17 @@
     }
   ],
   "DE": [
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Starke Schwankungen an den internationalen Börsen",
+      "opis": "Der US-amerikanische Index S&P 500 verzeichnete zuletzt erhebliche Kursbewegungen mit starken Verlusten und anschließenden Erholungsphasen. Marktbeobachter werten die aktuellen Entwicklungen als anhaltende Unsicherheit an den globalen Finanzmärkten.",
+      "time": "Heute, 19:57",
+      "timestamp": 1795892306.2197838,
+      "is_new": true,
+      "link": "https://www.bankier.pl/wiadomosc/Wall-Street-podzielone-Co-robic-nie-wie-nawet-legenda-The-Big-Short-9236515.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Sicherheitslage Grenzen",
