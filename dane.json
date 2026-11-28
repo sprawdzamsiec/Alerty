@@ -1,8 +1,19 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 17:54",
-  "next_update": "~18:10",
+  "updated_at": "28.11.2026, 18:51",
+  "next_update": "~19:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "⚡",
+      "tytul": "[PL] Awaria sieci ciepłowniczej w Gdańsku",
+      "opis": "W Gdańsku doszło do awarii, w wyniku której 120 budynków zostało pozbawionych ogrzewania i ciepłej wody. W przypadku spadków temperatury w mieszkaniach należy zadbać o ciepłą odzież i w miarę możliwości dogrzewać pomieszczenia bezpiecznymi urządzeniami.",
+      "time": "Dzisiaj, 18:51",
+      "timestamp": 1795888319.4303172,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -343,17 +354,6 @@
       "timestamp": 1795806201.360733,
       "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/black-friday-2026-polacy-dwa-razy-czesciej-sprawdzaja-historie-ceny"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "🛡️",
-      "tytul": "[PL] Wdrożenie technologii Palantir w polskiej armii",
-      "opis": "Ministerstwo Obrony Narodowej podpisało umowę na dostawę amerykańskiego oprogramowania wspomagającego dowodzenie z użyciem sztucznej inteligencji. System ma wzmocnić zdolności obronne Polskich Sił Zbrojnych.",
-      "time": "Dzisiaj, 18:21",
-      "timestamp": 1795800126.5244124,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/technologia-palantira-oficjalnie-trafi-do-polskiej-armii-nie-ma-lepiej-sprawdzonej-umowy"
     }
   ],
   "DE": [
@@ -365,7 +365,7 @@
       "opis": "Russland baut in Nordafrika Strukturen auf, um über gezielte Falschinformationen die Migrationsströme in Richtung der Europäischen Union zu beeinflussen. An den EU-Grenzen herrscht trotz dieser Versuche eine stabile und kontrollierte Lage.",
       "time": "Heute, 17:54",
       "timestamp": 1795884929.4149647,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/to-moze-byc-kolejna-bron-kremla-przeciw-europie-stawka-presja-migracionna"
     },
     {
@@ -708,61 +708,6 @@
       "timestamp": 1795806206.6261883,
       "is_new": false,
       "link": "https://tvn24.pl/tvnwarszawa/praga-polnoc/warszawa-przebudowa-dworca-wschodniego-termin-i-zmiany-w-kursowaniu-pociagow-st9361049?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Datenleck bei Erotik-Plattform",
-      "opis": "Eine ungesicherte Datenbank der Plattform HOT.com enthüllte sensible Daten wie Standorte und Kontaktdaten von Nutzern. Es ist unklar, ob Unbefugte bereits auf diese Informationen zugegriffen haben.",
-      "time": "Heute, 18:21",
-      "timestamp": 1795800141.9844487,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/dane-pracownikow-seksualnych-dostepne-bez-hasla-ogromny-wyciek"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Zatrzymanie poszukiwanego oszusta w Gruzji",
-      "opis": "Służby zatrzymały poszukiwanego od lat oszusta, który wyłudził od ponad stu osób ponad dwa miliony złotych. Uważaj na podejrzane oferty w internecie i nie przelewaj pieniędzy nieznanym osobom.",
-      "time": "Heute, 18:21",
-      "timestamp": 1795800141.9844508,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/zmienil-nazwisko-i-uciekl-tulipan-z-opola-zatrzymany-w-gruzji-st9361073?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚠️",
-      "tytul": "[PL] Ostrzeżenie przed niesprawdzonymi kosmetykami z filtrem SPF",
-      "opis": "Raport Federacji Konsumentów wykazał, że tanie zagraniczne kosmetyki z wysokim filtrem SPF w internecie często nie chronią zgodnie z etykietą. Kupuj produkty tylko ze sprawdzonych źródeł i upewnij się co do ich autentyczności.",
-      "time": "Heute, 18:21",
-      "timestamp": 1795800141.9844534,
-      "is_new": false,
-      "link": "https://tvn24.pl/zdrowie/uwaga-na-te-kremy-moga-nie-zawierac-tego-co-obiecuja-st9361566?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[US] Debatte um US-Wirtschaftsdaten und Konjunktur",
-      "opis": "W Stanach Zjednoczonych trwa dyskusja oraz wezwania do dochodzenia w sprawie opóźnionych korekt danych o PKB. Rynki finansowe pozostają uważne na oficjalne komunikaty makroekonomiczne.",
-      "time": "Heute, 18:21",
-      "timestamp": 1795800141.9844544,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/donald-trump-chce-sledztwa-po-korekcie-pkb-blad-na-rekordowa-skale-st9359728?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[US/PL] Falsche Darstellungen über geopolitische Erklärungen",
-      "opis": "W mediach społecznościowych krążą zmodyfikowane oświadczenia i grafiki dotyczące relacji międzynarodowych oraz polityki USA. Weryfikuj informacje wyłącznie w wiarygodnych, oficjalnych źródłach informacyjnych.",
-      "time": "Heute, 18:21",
-      "timestamp": 1795800141.9844573,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/donald-trump-zmienia-wspolne-oswiadczenie-z-markiem-rutte-st9359944?source=rss"
     }
   ]
 }
