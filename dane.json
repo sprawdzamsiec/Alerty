@@ -1,8 +1,41 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 19:57",
-  "next_update": "~20:10",
+  "updated_at": "28.11.2026, 20:57",
+  "next_update": "~21:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🍎",
+      "tytul": "[DE] Skargi na ekrany OLED w MacBookach",
+      "opis": "W niemieckich serwisach technologicznych użytkownicy nowych komputerów Apple zgłaszają dolegliwości fizyczne, takie jak bóle głowy czy mdłości. Osoby wrażliwe na migotanie ekranu powinny przetestować urządzenie przed zakupem.",
+      "time": "Dzisiaj, 20:57",
+      "timestamp": 1795895908.5526738,
+      "is_new": true,
+      "link": "https://www.golem.de/news/neues-macbook-pro-loest-apples-oled-display-koerperchmerzen-aus-2611-215779.html"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[UE] Ogromne wydatki konsumenckie podczas Black Friday",
+      "opis": "Amerykańscy klienci wydali w internecie ponad 13 miliardów dolarów w ramach Black Friday, co pokazuje dużą odporność handlu detalicznego na presję inflacyjną. Wyniki te napędzają optymizm na globalnych rynkach akcji i wśród funduszy ETF.",
+      "time": "Dzisiaj, 20:57",
+      "timestamp": 1795895908.5526776,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/handel/black-friday-2026-amerykanie-chetnie-kupowali-przez-internet-mogli-wydac-ponad-13-miliardow-dolarow-st9362358"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[DE] Nieprawdziwe materiały z archiwów Epsteina",
+      "opis": "W mediach społecznościowych powiązano nagranie przedstawiające osobę na noszach z tzw. akta Epsteina. Weryfikacja faktów wykazała, że oryginalny film pochodzi z występu grupy tanecznej w Kirgistanie.",
+      "time": "Dzisiaj, 20:57",
+      "timestamp": 1795895908.5526812,
+      "is_new": true,
+      "link": "https://www.mimikama.org/epstein-akten-video-trage-gruselspiel-bischkek/?pk_campaign=feed&pk_kwd=epstein-akten-video-trage-gruselspiel-bischkek"
+    },
     {
       "cat": "market",
       "cat_label": "📈 Giełda i ETF",
@@ -11,7 +44,7 @@
       "opis": "Amerykański indeks S&P 500 odnotował silne wahania, notując wcześniej głęboki spadek o niemal 9% w ujęciu tygodniowym. Sytuacja na rynkach wywołuje niepewność wśród inwestorów co do dalszego kierunku notowań.",
       "time": "Dzisiaj, 19:57",
       "timestamp": 1795892301.2643986,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/Wall-Street-podzielone-Co-robic-nie-wiet-nawet-legenda-The-Big-Short-9236515.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
     },
     {
@@ -321,50 +354,6 @@
       "timestamp": 1795809886.58232,
       "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4623"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🌡️",
-      "tytul": "[PL] Apel o reagowanie na przypadki wychłodzenia",
-      "opis": "W Polsce odnotowano pierwsze przypadki ciężkiej hipotermii u osób bezdomnych i potrzebujących pomocy. Zauważając osobę leżącą na mrozie, natychmiast zadzwoń pod numer alarmowy 112, ponieważ Twoja reakcja może uratować jej życie.",
-      "time": "Dzisiaj, 20:02",
-      "timestamp": 1795806201.3607225,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "🚆",
-      "tytul": "[PL] Ogromny remont dworca Wschodniego w Warszawie",
-      "opis": "W Polsce od 17 stycznia rozpocznie się dwuletnia przebudowa stacji Warszawa Wschodnia, co znacząco wpłynie na ruch pociągów dalekobieżnych. Główną rolę w obsłudze pasażerów przejmie w tym okresie stacja Warszawa Gdańska.",
-      "time": "Dzisiaj, 20:02",
-      "timestamp": 1795806201.3607304,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnwarszawa/praga-polnoc/warszawa-przebudowa-dworca-wschodniego-termin-i-zmiany-w-kursowaniu-pociagow-st9361049?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Rozbicie międzynarodowej grupy przestępczej",
-      "opis": "Polskie służby CBZC rozbiły siatkę zajmującą się nielegalnym handlem środkami farmaceutycznymi i dopingującymi. Działania te przeprowadzono w ramach zaostrzonych przepisów dotyczących zwalczania przestępczości gospodarczej.",
-      "time": "Dzisiaj, 20:02",
-      "timestamp": 1795806201.3607314,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/nielegalny-handel-sterydami-cbzc-rozbilo-miedzynarodowa-grupe"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL/DE] Wzrost świadomości konsumenckiej w okresie zakupowym",
-      "opis": "Dane rynkowe wskazują na dwukrotny wzrost zainteresowania historią cen przez polskich i europejskich konsumentów. Sytuacja ta wpływa na stabilność i zachowania rynkowe spółek handlowych w regionie.",
-      "time": "Dzisiaj, 20:02",
-      "timestamp": 1795806201.360733,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/biznes-i-finanse/black-friday-2026-polacy-dwa-razy-czesciej-sprawdzaja-historie-ceny"
     }
   ],
   "DE": [
@@ -376,7 +365,7 @@
       "opis": "Der US-amerikanische Index S&P 500 verzeichnete zuletzt erhebliche Kursbewegungen mit starken Verlusten und anschließenden Erholungsphasen. Marktbeobachter werten die aktuellen Entwicklungen als anhaltende Unsicherheit an den globalen Finanzmärkten.",
       "time": "Heute, 19:57",
       "timestamp": 1795892306.2197838,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/Wall-Street-podzielone-Co-robic-nie-wie-nawet-legenda-The-Big-Short-9236515.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
     },
     {
@@ -719,17 +708,6 @@
       "timestamp": 1795809891.8644419,
       "is_new": false,
       "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/technologia-palantira-oficjalnie-trafi-do-polskiej-armii-nie-ma-lepiej-sprawdzonej-umowy"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "🚆",
-      "tytul": "[PL] Große Umbauarbeiten am Ostbahnhof in Warszawa",
-      "opis": "Ab dem 17. Januar beginnt ein zweijähriger Großeinfachumbau des Ostbahnhofs in Warschau, wodurch der Fernverkehr stark eingeschränkt wird. Reisende sollten sich vorab über alternative Verbindungen über den Bahnhof Warszawa Gdańska informieren.",
-      "time": "Heute, 20:02",
-      "timestamp": 1795806206.6261883,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnwarszawa/praga-polnoc/warszawa-przebudowa-dworca-wschodniego-termin-i-zmiany-w-kursowaniu-pociagow-st9361049?source=rss"
     }
   ]
 }
