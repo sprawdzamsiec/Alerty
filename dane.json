@@ -1,8 +1,41 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 12:54",
-  "next_update": "~13:10",
+  "updated_at": "28.11.2026, 14:04",
+  "next_update": "~15:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🚨",
+      "tytul": "[DE] Ostrzeżenie przed oszustwami na kupony",
+      "opis": "W Niemczech odnotowano przypadki kradzieży pieniędzy za pomocą fałszywych konkursów na TikToku, gdzie oszuści wyłudzają karty podarunkowe. Warto dokładnie weryfikować organizatorów jakichkolwiek akcji promocyjnych w mediach społecznościowych i unikać podawania kodów.",
+      "time": "Dzisiaj, 14:04",
+      "timestamp": 1795871074.2669852,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Rezygnacja z obowiązkowych szczepień przeciw HPV",
+      "opis": "[PL] Polski rząd wycofał się z planów wprowadzenia obowiązku szczepień przeciwko HPV od stycznia. Szczepienia nadal pozostają dobrowolne i zalecane przez specjalistów.",
+      "time": "Dzisiaj, 14:04",
+      "timestamp": 1795871074.2669973,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-nie-bedzie-obowiazku-szczepien-przeciw-hpv-od-stycznia,nIdn,1028080"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Przedłużenie strefy buforowej przy granicy z Białorusią",
+      "opis": "[PL] Polskie Ministerstwo Spraw Wewnętrznych i Administracji zdecydowało o przedłużeniu strefy buforowej przy granicy z Białorusią na kolejne 90 dni. Służby graniczne kontrolują sytuację, a region pozostaje pod stałym nadzorem.",
+      "time": "Dzisiaj, 14:04",
+      "timestamp": 1795871074.2669992,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-kolejne-90-dni-mswia-strefa-buforowa-przy-granicy-z-bialorus,nIdn,1028099"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -11,7 +44,7 @@
       "opis": "W związku z silnymi mrozami i zamieciami śnieżnymi w Polsce przypomnij dzieciom o zasadach bezpieczeństwa na dworze i konieczności noszenia ciepłej odzieży. Uczul je także na ostrożność podczas zabaw w pobliżu dróg w trudnych warunkach pogodowych.",
       "time": "Dzisiaj, 12:54",
       "timestamp": 1795866876.8582368,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +55,7 @@
       "opis": "Niemiecki operator Telekom potwierdził czasowe blokowanie dostępu do skrzynek pocztowych T-Online z zagranicy przez protokoły IMAP i POP3. Osoby przebywające poza granicami Niemiec powinny korzystać z oficjalnej strony webowej poczty.",
       "time": "Dzisiaj, 12:54",
       "timestamp": 1795866876.858244,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/einschraenkungen-bei-t-online-mail-telekom-blockiert-imap-und-pop3-zugriffe-aus-dem-ausland-2611-215740.html"
     },
     {
@@ -387,31 +420,64 @@
       "timestamp": 1795785736.3154206,
       "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/prowokacja-rosji-to-powod-do-uniewaznienia-wyborow-co-powiedziala-von-der-leyen-st9358787?source=rss"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🎒",
-      "tytul": "[PL] Edukacja rodziców ws. zagrożeń narkotykowych",
-      "opis": "W Polsce pomorscy policjanci otrzymali specjalne walizki edukacyjne do pokazywania rodzicom ukrytych form substancji psychoaktywnych. Porozmawiaj z dziećmi o zagrożeniach związanych z dopalaczami i zwracaj uwagę na nietypowe przedmioty codziennego użytku.",
-      "time": "Dzisiaj, 13:02",
-      "timestamp": 1795780962.0256455,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[UE/PL] Utrzymanie środków z systemów ETS w Polsce",
-      "opis": "W Unii Europejskiej zapadła decyzja o wyłączeniu Polski z mechanizmu przekazywania wpływów ze sprzedaży uprawnień ETS do budżetu unijnego. Środki te pozostaną w polskim budżecie na realizację krajowych celów.",
-      "time": "Dzisiaj, 13:02",
-      "timestamp": 1795780962.0256584,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "💳",
+      "tytul": "[DE] Betrugswelle durch gefälschte Gewinnspiele auf TikTok",
+      "opis": "Cyberkriminelle erpressen über angebliche Gewinnspiele auf Social-Media-Plattformen Geld in Form von Gutscheinen. Kaufen Sie niemals Gutscheine als Vorauszahlung oder Freischaltgebühr für angebliche Gewinne.",
+      "time": "Heute, 14:04",
+      "timestamp": 1795871080.633197,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Kinder & Jugendliche",
+      "ikona": "🛡️",
+      "tytul": "[PL] Schutz vor Online-Erpressung und Deepfakes",
+      "opis": "Teile niemals freizügige Fotos von dir im Internet, da diese für Erpressungen oder gefälschte Bilder missbraucht werden können. Hole dir sofort Hilfe von Erwachsenen, wenn dich jemand online bedroht.",
+      "time": "Heute, 14:04",
+      "timestamp": 1795871080.633198,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Heizungsausfall in Danzig",
+      "opis": "In Danzig in Polen sind 120 Gebäude von einem akuten Ausfall der Heizung und des Warmwassers betroffen. Die Techniker arbeiten an der Behebung des Schadens vor Ort.",
+      "time": "Heute, 14:04",
+      "timestamp": 1795871080.6332014,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/trojmiasto/news-awaria-w-gdansku-120-budynkow-bez-ogrzewania-i-cieplej-wody,nIdn,1028097"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Pufferzone an der Grenze verlängert",
+      "opis": "Das polnische Innenministerium hat die Pufferzone an der Grenze zu Belarus in Polen um weitere 90 Tage verlängert. Reisende in dieser Region müssen sich weiterhin auf verstärkte Kontrollen einstellen.",
+      "time": "Heute, 14:04",
+      "timestamp": 1795871080.6332047,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-kolejne-90-dni-mswia-strefa-buforowa-przy-granicy-z-bialorus,nIdn,1028099"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "🤖",
+      "tytul": "[RU] Künstlich erzeugtes Video von Wladimir Putin",
+      "opis": "In sozialen Netzwerken kursiert ein manipuliertes Video, das einen angeblichen Handschlag zwischen Putin und einem maskierten Elitesoldaten zeigt. Entlarven lässt sich die Fälschung vor allem durch grafische Fehler an den Händen der beteiligten Personen.",
+      "time": "Heute, 14:04",
+      "timestamp": 1795871080.6332054,
+      "is_new": true,
+      "link": "https://www.mimikama.org/putin-handschlag-maskierter-elitesoldat-video/?pk_campaign=feed&pk_kwd=putin-handschlag-maskierter-elitesoldat-video"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Gesetzesänderungen",
@@ -420,7 +486,7 @@
       "opis": "In Deutschland und Hessen wurden im Berichtszeitraum keine neuen relevanten Gesetze oder Verordnungen im Bereich Verkehr, Arbeit oder Soziales beschlossen.",
       "time": "Heute, 12:54",
       "timestamp": 1795866883.4397693,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -763,17 +829,6 @@
       "timestamp": 1795785757.3462029,
       "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/prowokacja-rosji-to-powod-do-uniewaznienia-wyborow-co-powiedziala-von-der-leyen-st9358787"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[EU] Gerichtsbeschluss zum EU-Haushalt und ETS-Mittel",
-      "opis": "Nach Einigung auf EU-Ebene verbleiben Einnahmen aus dem Emissionsrechtehandel in Polen und der EU-Haushalt für die Regionen wird angepasst. Bürger müssen vorerst keine direkten Änderungen im Alltag beachten.",
-      "time": "Heute, 13:02",
-      "timestamp": 1795780969.1473124,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/donald-tusk-po-szczycie-ue-pieniadze-z-ets-maja-zostawac-w-polsce-st9360588?source=rss"
     }
   ]
 }
