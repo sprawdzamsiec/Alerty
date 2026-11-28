@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 20:57",
-  "next_update": "~21:10",
+  "updated_at": "28.11.2026, 21:53",
+  "next_update": "~22:10",
   "PL": [
     {
       "cat": "cyber",
@@ -11,7 +11,7 @@
       "opis": "W niemieckich serwisach technologicznych użytkownicy nowych komputerów Apple zgłaszają dolegliwości fizyczne, takie jak bóle głowy czy mdłości. Osoby wrażliwe na migotanie ekranu powinny przetestować urządzenie przed zakupem.",
       "time": "Dzisiaj, 20:57",
       "timestamp": 1795895908.5526738,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/neues-macbook-pro-loest-apples-oled-display-koerperchmerzen-aus-2611-215779.html"
     },
     {
@@ -22,7 +22,7 @@
       "opis": "Amerykańscy klienci wydali w internecie ponad 13 miliardów dolarów w ramach Black Friday, co pokazuje dużą odporność handlu detalicznego na presję inflacyjną. Wyniki te napędzają optymizm na globalnych rynkach akcji i wśród funduszy ETF.",
       "time": "Dzisiaj, 20:57",
       "timestamp": 1795895908.5526776,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/handel/black-friday-2026-amerykanie-chetnie-kupowali-przez-internet-mogli-wydac-ponad-13-miliardow-dolarow-st9362358"
     },
     {
@@ -33,7 +33,7 @@
       "opis": "W mediach społecznościowych powiązano nagranie przedstawiające osobę na noszach z tzw. akta Epsteina. Weryfikacja faktów wykazała, że oryginalny film pochodzi z występu grupy tanecznej w Kirgistanie.",
       "time": "Dzisiaj, 20:57",
       "timestamp": 1795895908.5526812,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/epstein-akten-video-trage-gruselspiel-bischkek/?pk_campaign=feed&pk_kwd=epstein-akten-video-trage-gruselspiel-bischkek"
     },
     {
@@ -321,39 +321,6 @@
       "timestamp": 1795813351.2847645,
       "is_new": false,
       "link": "https://www.rmf24.pl/regiony/warszawa/news-jest-sledztwo-ws-samopodpalenia-w-centrum-warszawy-w-sieci-k,nIdn,1028004"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🛍️",
-      "tytul": "[PL] Bezpieczne zakupy w Polsce",
-      "opis": "Klienci w Polsce znacznie częściej weryfikują historię cen zamiast ufać hasłom promocyjnym. Korzystaj wyłącznie ze zweryfikowanych platform i unikaj klikania w podejrzane linki reklamowe.",
-      "time": "Dzisiaj, 21:04",
-      "timestamp": 1795809886.5823078,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🧴",
-      "tytul": "[PL] Raport o niesprawdzonych kosmetykach z filtrem",
-      "opis": "Większość tanich zagranicznych kosmetyków z filtrem SPF sprzedawanych w internecie w Polsce nie spełnia deklarowanych norm ochrony. Unikaj zakupu nieznanych marek w sieci i dokładnie sprawdzaj składy oraz certyfikaty produktów.",
-      "time": "Dzisiaj, 21:04",
-      "timestamp": 1795809886.5823095,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "💻",
-      "tytul": "[DE] Poprawki błędów dla bazy Oracle MySQL",
-      "opis": "W Niemczechopublikowano advisories dotyczące podatności w oprogramowaniu bazodanowym Oracle MySQL. Administratorzy i użytkownicy powinni wdrożyć najnowsze pakiety łatające luki.",
-      "time": "Dzisiaj, 21:04",
-      "timestamp": 1795809886.58232,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4623"
     }
   ],
   "DE": [
@@ -697,17 +664,6 @@
       "timestamp": 1795813357.225249,
       "is_new": false,
       "link": "https://www.rmf24.pl/regiony/slaskie/news-dwa-pociagi-na-jednym-torze-chwile-grozy-w-katowicach,nIdn,1027987"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Technologiestart für polnisches Militär vereinbart",
-      "opis": "Das polnische Verteidigungsministerium hat einen Vertrag zur Einführung künstlicher Intelligenz zur Entscheidungsunterstützung in der Armee unterzeichnet. An den Grenzen und in der Region gibt es derzeit keine unmittelbaren militärischen Störungen oder Gefahren.",
-      "time": "Heute, 21:04",
-      "timestamp": 1795809891.8644419,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/technologia-palantira-oficjalnie-trafi-do-polskiej-armii-nie-ma-lepiej-sprawdzonej-umowy"
     }
   ]
 }
