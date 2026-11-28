@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 16:53",
-  "next_update": "~17:10",
+  "updated_at": "28.11.2026, 17:54",
+  "next_update": "~18:10",
   "PL": [
     {
       "cat": "advice",
@@ -11,7 +11,7 @@
       "opis": "W Polsce doszło do poważnych wycieków wrażliwych danych medycznych pacjentów z mniejszych podmiotów i platform. Zaleca się zachowanie szczególnej ostrożności i monitorowanie swoich kont w systemach ochrony danych.",
       "time": "Dzisiaj, 16:53",
       "timestamp": 1795881218.906926,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -354,42 +354,20 @@
       "timestamp": 1795800126.5244124,
       "is_new": false,
       "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/technologia-palantira-oficjalnie-trafi-do-polskiej-armii-nie-ma-lepiej-sprawdzonej-umowy"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "📱",
-      "tytul": "[PL] Zagrożenia w sieci dla najmłodszych",
-      "opis": "Uczulić dzieci na kontakt z nieznajomymi w grach oraz na manipulacje i fałszywe profile w mediach społecznościowych. Przypomnij im, aby nigdy nie wysyłały swoich prywatnych zdjęć.",
-      "time": "Dzisiaj, 17:10",
-      "timestamp": 1795795831.3854578,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🔓",
-      "tytul": "[PL] Wyciek danych z platformy ogłoszeniowej",
-      "opis": "W Polsce ujawniono ogromny wyciek danych zawierający informacje o pracownikach seksualnych z niezabezpieczonej bazy. Sprawa wywołała duże dyskusje o prywatności w sieci.",
-      "time": "Dzisiaj, 17:10",
-      "timestamp": 1795795831.3854597,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/dane-pracownikow-seksualnych-dostepne-bez-hasla-ogromny-wyciek"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "🚀",
-      "tytul": "[PL] Deorbitacja chińskiej rakiety nad Polską",
-      "opis": "Polska Agencja Kosmiczna śledzi opadający człon chińskiej rakiety Zhuque-2E, której szczątki mogą wejść w ziemską atmosferę nad naszym krajem. Śledź oficjalne komunikaty służb i unikaj przebywania na otwartej przestrzeni w przypadku ogłoszenia alarmu.",
-      "time": "Dzisiaj, 17:10",
-      "timestamp": 1795795831.385465,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/nauka/chinska-rakieta-rakieta-zhuque-2e-wazy-kilka-ton-niedlugo-ma-wejsc-w-ziemska-atmosfere-przeleci-takze-nad-polska-st9361398?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Russische Desinformationskampagnen zielen auf EU-Außengrenzen",
+      "opis": "Russland baut in Nordafrika Strukturen auf, um über gezielte Falschinformationen die Migrationsströme in Richtung der Europäischen Union zu beeinflussen. An den EU-Grenzen herrscht trotz dieser Versuche eine stabile und kontrollierte Lage.",
+      "time": "Heute, 17:54",
+      "timestamp": 1795884929.4149647,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/to-moze-byc-kolejna-bron-kremla-przeciw-europie-stawka-presja-migracionna"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Gesetzesänderungen",
@@ -785,28 +763,6 @@
       "timestamp": 1795800141.9844573,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/donald-trump-zmienia-wspolne-oswiadczenie-z-markiem-rutte-st9359944?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[EU] Cyberangriff auf Cloud-System der US-Luftwaffe",
-      "opis": "Hakerzy włamali się do głównej platformy chmurowej Cloud One wykorzystywanej przez siły powietrzne USA. Das Vorfallsrisiko wird von Experten analysiert, um eventuelle Datenabflüsse zu verhindern.",
-      "time": "Heute, 17:10",
-      "timestamp": 1795795837.2656667,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/hakerzy-zaatakowali-cloud-one-kluczowy-system-sil-powietrznych-sil-powietrznych-usa-st9361471?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[DE] Umfassende Reform der Bundesnachrichtendienste",
-      "opis": "Deutschland setzt eine historische Reform des Geheimdienst- und Kontrwachsrechts um, um die nationale Sicherheitsarchitektur zu stärken. Die neuen Befugnisse zielen auf die effektive Abwehr hybrider Bedrohungen ab.",
-      "time": "Heute, 17:10",
-      "timestamp": 1795795837.2656698,
-      "is_new": false,
-      "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/reforma-niemieckiego-wywiadu-i-kontrwywiadu-nowe-uprawnienia"
     }
   ]
 }
