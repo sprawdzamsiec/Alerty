@@ -1,8 +1,30 @@
 {
-  "date": "2026-11-28",
-  "updated_at": "28.11.2026, 23:51",
-  "next_update": "~00:10",
+  "date": "2026-11-29",
+  "updated_at": "29.11.2026, 00:49",
+  "next_update": "~01:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "❄️",
+      "tytul": "[PL] Silny mróz i zamiecie śnieżne w Polsce",
+      "opis": "W Polsce wydano ostrzeżenia przed mrozem do -17 stopni i zawiejami, więc sprawdź stan techniczny samochodu i instalacji grzewczych. Unikaj podróży w regionach objętych najtrudniejszymi warunkami zimowymi.",
+      "time": "Dzisiaj, 00:49",
+      "timestamp": 1795909795.1846812,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "💻",
+      "tytul": "[DE] Ceny dysków twardych mocno w górę",
+      "opis": "W Niemczech urzędowe statystyki potwierdzają gwałtowny, roczny wzrost cen podzespołów komputerowych o ponad 40 procent. Warto odkupić lub zabezpieczyć potrzebny sprzęt magazynowy z wyprzedzeniem.",
+      "time": "Dzisiaj, 00:49",
+      "timestamp": 1795909795.184687,
+      "is_new": true,
+      "link": "https://www.golem.de/news/verbraucherpreise-festplatten-kosten-40-8-prozent-mehr-as-vor-einem-jahr-2611-215776.html"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Aplikacje i sprzęt",
@@ -244,17 +266,6 @@
       "timestamp": 1795823841.4453113,
       "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/gra-w-statki-rozszerzenie-rosyjskiej-kampanii-przeg-zegludze"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "💻",
-      "tytul": "[PL] Nowe podatności w oprogramowaniu GNU m4",
-      "opis": "CERT Polska poinformował o wykryciu błędu typu Integer Overflow w oprogramowaniu GNU m4. Zaleca się śledzenie komunikatów producenta i pobranie poprawek bezpieczeństwa.",
-      "time": "Dzisiaj, 00:02",
-      "timestamp": 1795820554.0598702,
-      "is_new": false,
-      "link": "https://cert.pl/posts/2026/11/CVE-2026-107189/"
     }
   ],
   "DE": [
