@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 15:09",
-  "next_update": "~16:10",
+  "updated_at": "28.11.2026, 16:00",
+  "next_update": "~17:10",
   "PL": [
     {
       "cat": "law",
@@ -11,7 +11,7 @@
       "opis": "Prezydent Karol Nawrocki oficjalnie zawetował ustawę wprowadzającą nowe progi podatkowe w Polsce. Odrzucone przepisy miały zmienić dotychczasowe obciążenia finansowe obywateli.",
       "time": "Dzisiaj, 15:09",
       "timestamp": 1795875030.186847,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/system-nadmiernie-obciaza-ludzi-ekspert-komentuje-podatkowe-weto-prezydenta-st9362161?source=rss"
     },
     {
@@ -22,7 +22,7 @@
       "opis": "W internecie krąży przerobione cyfrowo nagranie rzekomo przedstawiające spotkanie polityka z zamaskowanym żołnierzem. Analiza ekspertów potwierdza, że materiał został wygenerowany sztucznie przez komputer.",
       "time": "Dzisiaj, 15:09",
       "timestamp": 1795875030.18685,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/putin-handschlag-maskierter-elitesoldat-video/?pk_campaign=feed&pk_kwd=putin-handschlag-maskierter-elitesoldat-video"
     },
     {
@@ -402,6 +402,17 @@
   ],
   "DE": [
     {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Keine Pflichtimpfungen gegen HPV ab Januar",
+      "opis": "Entgegen vorheriger Planungen wird es in Polen ab Januar keine allgemeine Pflichtimpfung gegen humane Papillomviren (HPV) geben. Die Entscheidung ändert jedoch nichts an der generellen Empfehlung und Verfügbarkeit der Impfstoffe im Gesundheitssystem.",
+      "time": "Heute, 16:00",
+      "timestamp": 1795878047.1225102,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-nie-bedzie-obowiazku-szczepien-przeciw-hpv-od-stycznia,nIdn,1028080"
+    },
+    {
       "cat": "advice",
       "cat_label": "👨‍💼 Erwachsene",
       "ikona": "🏥",
@@ -409,7 +420,7 @@
       "opis": "Prüfen Sie bei den betroffenen medizinischen Plattformen, ob Ihre sensiblen Gesundheitsdaten von den aktuellen Datenlecks betroffen sind. Nutzen Sie nach Möglichkeit Zwei-Faktor-Authentifizierung für alle Online-Gesundheitsdienste.",
       "time": "Heute, 15:09",
       "timestamp": 1795875036.2946627,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -420,7 +431,7 @@
       "opis": "Der polnische Präsident Karol Nawrocki hat sein Veto gegen die geplante Reform der Steuerproge eingelegt, was in Wirtschaftskreisen zu Diskussionen über mögliche Belastungen für Bürger führt. Das Parlament prüft nun die Möglichkeiten, über das Veto abzustimmen.",
       "time": "Heute, 15:09",
       "timestamp": 1795875036.2946684,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/system-nadmiernie-obciaza-ludzi-ekspert-komentuje-podatkowe-weto-prezydenta-st9362161"
     },
     {
@@ -431,7 +442,7 @@
       "opis": "Amerikanische Verbraucher haben trotz anhaltender Inflationssorgen im Online-Handel zum Black Friday schätzungsweise über 13 Milliarden Dollar ausgegeben. Die internationalen Börsenmärkte reagieren bislang stabil auf diese Konsumdaten.",
       "time": "Heute, 15:09",
       "timestamp": 1795875036.2946692,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/handel/black-friday-2026-amerykanie-chetnie-kupowali-przez-internet-mogli-wydac-ponad-13-miliardow-dolarow-st9362358"
     },
     {
@@ -442,7 +453,7 @@
       "opis": "Ein im Internet verbreitetes Video von einer Tanzgruppe wird fälschlicherweise als Beweismaterial aus den sogenannten Epstein-Akten ausgegeben. Lassen Sie sich von reißerischen Überschriften in Verbindung mit bekannten Kriminalfällen nicht täuschen.",
       "time": "Heute, 15:09",
       "timestamp": 1795875036.294671,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/epstein-akten-video-trage-gruselspiel-bischkek/?pk_campaign=feed&pk_kwd=epstein-akten-video-trage-gruselspiel-bischkek"
     },
     {
