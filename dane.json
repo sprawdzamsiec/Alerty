@@ -1,8 +1,30 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 14:04",
-  "next_update": "~15:10",
+  "updated_at": "28.11.2026, 15:09",
+  "next_update": "~16:10",
   "PL": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Prezydenckie weto wobec nowych progów podatkowych",
+      "opis": "Prezydent Karol Nawrocki oficjalnie zawetował ustawę wprowadzającą nowe progi podatkowe w Polsce. Odrzucone przepisy miały zmienić dotychczasowe obciążenia finansowe obywateli.",
+      "time": "Dzisiaj, 15:09",
+      "timestamp": 1795875030.186847,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/system-nadmiernie-obciaza-ludzi-ekspert-komentuje-podatkowe-weto-prezydenta-st9362161?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[UE] Fałszywe wideo z udziałem Władimira Putina",
+      "opis": "W internecie krąży przerobione cyfrowo nagranie rzekomo przedstawiające spotkanie polityka z zamaskowanym żołnierzem. Analiza ekspertów potwierdza, że materiał został wygenerowany sztucznie przez komputer.",
+      "time": "Dzisiaj, 15:09",
+      "timestamp": 1795875030.18685,
+      "is_new": true,
+      "link": "https://www.mimikama.org/putin-handschlag-maskierter-elitesoldat-video/?pk_campaign=feed&pk_kwd=putin-handschlag-maskierter-elitesoldat-video"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +33,7 @@
       "opis": "W Niemczech odnotowano przypadki kradzieży pieniędzy za pomocą fałszywych konkursów na TikToku, gdzie oszuści wyłudzają karty podarunkowe. Warto dokładnie weryfikować organizatorów jakichkolwiek akcji promocyjnych w mediach społecznościowych i unikać podawania kodów.",
       "time": "Dzisiaj, 14:04",
       "timestamp": 1795871074.2669852,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +44,7 @@
       "opis": "[PL] Polski rząd wycofał się z planów wprowadzenia obowiązku szczepień przeciwko HPV od stycznia. Szczepienia nadal pozostają dobrowolne i zalecane przez specjalistów.",
       "time": "Dzisiaj, 14:04",
       "timestamp": 1795871074.2669973,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-nie-bedzie-obowiazku-szczepien-przeciw-hpv-od-stycznia,nIdn,1028080"
     },
     {
@@ -33,7 +55,7 @@
       "opis": "[PL] Polskie Ministerstwo Spraw Wewnętrznych i Administracji zdecydowało o przedłużeniu strefy buforowej przy granicy z Białorusią na kolejne 90 dni. Służby graniczne kontrolują sytuację, a region pozostaje pod stałym nadzorem.",
       "time": "Dzisiaj, 14:04",
       "timestamp": 1795871074.2669992,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-kolejne-90-dni-mswia-strefa-buforowa-przy-granicy-z-bialorus,nIdn,1028099"
     },
     {
@@ -376,53 +398,53 @@
       "timestamp": 1795791798.4354925,
       "is_new": false,
       "link": ""
-    },
+    }
+  ],
+  "DE": [
     {
       "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🚗",
-      "tytul": "[PL] Nowy pomiar prędkości na A2",
-      "opis": "Na autostradzie A2 między Skierniewicami a Pruszkowem uruchomiono odcinkowy pomiar prędkości z limitem do 70 km/h. Planując podróż tym odcinkiem, bezwzględnie pilnuj prędkości, aby uniknąć wysokich mandatów.",
-      "time": "Dzisiaj, 14:21",
-      "timestamp": 1795785736.315407,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "💰",
-      "tytul": "[PL] Weto prezydenta w sprawie podatków",
-      "opis": "Prezydent zawetował ustawę podnoszącą progi podatkowe, co wpłynie na rozliczenia osób zarabiających powyżej 120 tysięcy złotych rocznie. Skonsultuj swoje finanse z księgowym pod koniec roku, aby przygotować się na wyższy próg.",
-      "time": "Dzisiaj, 14:21",
-      "timestamp": 1795785736.3154075,
-      "is_new": false,
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "🏥",
+      "tytul": "[PL] Medizinische Daten von Millionen Bürgern bedroht",
+      "opis": "Prüfen Sie bei den betroffenen medizinischen Plattformen, ob Ihre sensiblen Gesundheitsdaten von den aktuellen Datenlecks betroffen sind. Nutzen Sie nach Möglichkeit Zwei-Faktor-Authentifizierung für alle Online-Gesundheitsdienste.",
+      "time": "Heute, 15:09",
+      "timestamp": 1795875036.2946627,
+      "is_new": true,
       "link": ""
     },
     {
       "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
+      "cat_label": "📜 Gesetzesänderungen",
       "ikona": "🇩🇪",
-      "tytul": "[DE] Reforma niemieckich służb specjalnych",
-      "opis": "Niemiecki Bundestag uchwalili kluczową reformę rozszerzającą uprawnienia BND i BfV w zakresie przeciwdziałania zagrożeniom i cyberbezpieczeństwa. Nowe przepisy mają wzmocnić obronę kraju przed zewnętrznymi atakami hybrydowymi.",
-      "time": "Dzisiaj, 14:21",
-      "timestamp": 1795785736.3154175,
-      "is_new": false,
-      "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/reforma-niemieckiego-wywiadu-i-kontrwywiadu-nowe-uprawnienia"
+      "tytul": "[PL] Präsident vetoed neue Steuergesetze",
+      "opis": "Der polnische Präsident Karol Nawrocki hat sein Veto gegen die geplante Reform der Steuerproge eingelegt, was in Wirtschaftskreisen zu Diskussionen über mögliche Belastungen für Bürger führt. Das Parlament prüft nun die Möglichkeiten, über das Veto abzustimmen.",
+      "time": "Heute, 15:09",
+      "timestamp": 1795875036.2946684,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/system-nadmiernie-obciaza-ludzi-ekspert-komentuje-podatkowe-weto-prezydenta-st9362161"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[US] Starkes Online-Shopping-Aufkommen zum Black Friday",
+      "opis": "Amerikanische Verbraucher haben trotz anhaltender Inflationssorgen im Online-Handel zum Black Friday schätzungsweise über 13 Milliarden Dollar ausgegeben. Die internationalen Börsenmärkte reagieren bislang stabil auf diese Konsumdaten.",
+      "time": "Heute, 15:09",
+      "timestamp": 1795875036.2946692,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/handel/black-friday-2026-amerykanie-chetnie-kupowali-przez-internet-mogli-wydac-ponad-13-miliardow-dolarow-st9362358"
     },
     {
       "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
+      "cat_label": "🔍 Desinformation",
       "ikona": "📘",
-      "tytul": "[UE] Sprostowanie wypowiedzi szefowej Komisji Europejskiej",
-      "opis": "W internecie krąży zmanipulowany cytat dotyczący rzekomego unieważniania wyborów przez prowokacje Rosji. Analizy ekspertów potwierdzają, że słowa Ursuli von der Leyen zostały wyrwane z kontekstu.",
-      "time": "Dzisiaj, 14:21",
-      "timestamp": 1795785736.3154206,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/swiat/prowokacja-rosji-to-powod-do-uniewaznienia-wyborow-co-powiedziala-von-der-leyen-st9358787?source=rss"
-    }
-  ],
-  "DE": [
+      "tytul": "[EU] Altes Video fälschlicherweise mit Epstein-Akten verknüpft",
+      "opis": "Ein im Internet verbreitetes Video von einer Tanzgruppe wird fälschlicherweise als Beweismaterial aus den sogenannten Epstein-Akten ausgegeben. Lassen Sie sich von reißerischen Überschriften in Verbindung mit bekannten Kriminalfällen nicht täuschen.",
+      "time": "Heute, 15:09",
+      "timestamp": 1795875036.294671,
+      "is_new": true,
+      "link": "https://www.mimikama.org/epstein-akten-video-trage-gruselspiel-bischkek/?pk_campaign=feed&pk_kwd=epstein-akten-video-trage-gruselspiel-bischkek"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Erwachsene",
@@ -431,7 +453,7 @@
       "opis": "Cyberkriminelle erpressen über angebliche Gewinnspiele auf Social-Media-Plattformen Geld in Form von Gutscheinen. Kaufen Sie niemals Gutscheine als Vorauszahlung oder Freischaltgebühr für angebliche Gewinne.",
       "time": "Heute, 14:04",
       "timestamp": 1795871080.633197,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -442,7 +464,7 @@
       "opis": "Teile niemals freizügige Fotos von dir im Internet, da diese für Erpressungen oder gefälschte Bilder missbraucht werden können. Hole dir sofort Hilfe von Erwachsenen, wenn dich jemand online bedroht.",
       "time": "Heute, 14:04",
       "timestamp": 1795871080.633198,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -453,7 +475,7 @@
       "opis": "In Danzig in Polen sind 120 Gebäude von einem akuten Ausfall der Heizung und des Warmwassers betroffen. Die Techniker arbeiten an der Behebung des Schadens vor Ort.",
       "time": "Heute, 14:04",
       "timestamp": 1795871080.6332014,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/trojmiasto/news-awaria-w-gdansku-120-budynkow-bez-ogrzewania-i-cieplej-wody,nIdn,1028097"
     },
     {
@@ -464,7 +486,7 @@
       "opis": "Das polnische Innenministerium hat die Pufferzone an der Grenze zu Belarus in Polen um weitere 90 Tage verlängert. Reisende in dieser Region müssen sich weiterhin auf verstärkte Kontrollen einstellen.",
       "time": "Heute, 14:04",
       "timestamp": 1795871080.6332047,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-kolejne-90-dni-mswia-strefa-buforowa-przy-granicy-z-bialorus,nIdn,1028099"
     },
     {
@@ -475,7 +497,7 @@
       "opis": "In sozialen Netzwerken kursiert ein manipuliertes Video, das einen angeblichen Handschlag zwischen Putin und einem maskierten Elitesoldaten zeigt. Entlarven lässt sich die Fälschung vor allem durch grafische Fehler an den Händen der beteiligten Personen.",
       "time": "Heute, 14:04",
       "timestamp": 1795871080.6332054,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/putin-handschlag-maskierter-elitesoldat-video/?pk_campaign=feed&pk_kwd=putin-handschlag-maskierter-elitesoldat-video"
     },
     {
@@ -796,39 +818,6 @@
       "timestamp": 1795791806.3162796,
       "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/black-friday-2026-polacy-dwa-razy-czesciej-sprawdzaja-historie-ceny"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Strengere Geschwindigkeitskontrollen auf polnischer Autobahn",
-      "opis": "Auf der polnischen Autobahn A2 zwischen Skierniewice und Pruszków wurde ein neuer Abschnittsmesswert für die Geschwindigkeit mit strengen Limits eingeführt. Passen Sie Ihre Fahrgeschwindigkeit an die temporären Vorgaben an, um Bußgelder zu vermeiden.",
-      "time": "Heute, 14:21",
-      "timestamp": 1795785757.346199,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnwarszawa/okolice/autostrada-a2-nowe-kamery-na-trasie-warszawa-lodz-gdzie-i-kiedy-ruszy-pomiar-st9358930?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Polnisches Steuerrecht nach präsidentiellem Veto unverändert",
-      "opis": "Das Veto des polnischen Präsidenten stoppte die geplante Anhebung der Steuerfreigrenzen und Steuerstufen. Arbeitnehmer mit höherem Einkommen müssen sich daher auf die bisherigen steuerlichen Regelungen einstellen.",
-      "time": "Heute, 14:21",
-      "timestamp": 1795785757.3462,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/weto-prezydenta-karola-nawrockiego-w-sprawie-progow-podatkowych-ile-nie-zyskaja-pracownicy-w-2027-roku-wyliczenia-st9361251?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📢",
-      "tytul": "[EU] Falschmeldung über EU-Wahlannullierung",
-      "opis": "Im Internet kursiert die Behauptung, Ursula von der Leyen habe gedroht, Wahlen bei russischen Provokationen zu annullieren. Diese Aussage ist aus dem Kontext gerissen und stellt keine offizielle Ankündigung einer Wahlbeeinflussung dar.",
-      "time": "Heute, 14:21",
-      "timestamp": 1795785757.3462029,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/swiat/prowokacja-rosji-to-powod-do-uniewaznienia-wyborow-co-powiedziala-von-der-leyen-st9358787"
     }
   ]
 }
