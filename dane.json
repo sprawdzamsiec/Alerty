@@ -1,8 +1,19 @@
 {
   "date": "2026-11-28",
-  "updated_at": "28.11.2026, 16:00",
+  "updated_at": "28.11.2026, 16:53",
   "next_update": "~17:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🩺",
+      "tytul": "[PL] Ostrzeżenie o wyciekach danych medycznych",
+      "opis": "W Polsce doszło do poważnych wycieków wrażliwych danych medycznych pacjentów z mniejszych podmiotów i platform. Zaleca się zachowanie szczególnej ostrożności i monitorowanie swoich kont w systemach ochrony danych.",
+      "time": "Dzisiaj, 16:53",
+      "timestamp": 1795881218.906926,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -376,28 +387,6 @@
       "timestamp": 1795795831.385465,
       "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/nauka/chinska-rakieta-rakieta-zhuque-2e-wazy-kilka-ton-niedlugo-ma-wejsc-w-ziemska-atmosfere-przeleci-takze-nad-polska-st9361398?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[USA] Cyberatak na chmurę sił powietrznych",
-      "opis": "Hakerzy włamali się do głównej platformy chmurowej Cloud One, wykorzystywanej przez siły powietrzne USA. Atak mógł zagrozić bezpieczeństwu kluczowych danych wojskowych.",
-      "time": "Dzisiaj, 16:02",
-      "timestamp": 1795791798.4354851,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/hakerzy-zaatakowali-cloud-one-kluczowy-system-sil-powietrznych-usa-st9361471?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL] Analiza zadłużenia publicznego",
-      "opis": "W debacie publicznej pojawiły się nieścisłości dotyczące relacji długu publicznego Polski do PKB w porównaniu z innymi krajami UE. Dane Eurostatu służą jako obiektywne źródło weryfikacji kondycji finansowej państwa.",
-      "time": "Dzisiaj, 16:02",
-      "timestamp": 1795791798.4354925,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
@@ -409,7 +398,7 @@
       "opis": "Entgegen vorheriger Planungen wird es in Polen ab Januar keine allgemeine Pflichtimpfung gegen humane Papillomviren (HPV) geben. Die Entscheidung ändert jedoch nichts an der generellen Empfehlung und Verfügbarkeit der Impfstoffe im Gesundheitssystem.",
       "time": "Heute, 16:00",
       "timestamp": 1795878047.1225102,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-nie-bedzie-obowiazku-szczepien-przeciw-hpv-od-stycznia,nIdn,1028080"
     },
     {
@@ -818,17 +807,6 @@
       "timestamp": 1795795837.2656698,
       "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/reforma-niemieckiego-wywiadu-i-kontrwywiadu-nowe-uprawnienia"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Globale Märkte und Wirtschaftsdaten stabil",
-      "opis": "An den großen Finanzmärkten und Börsen gab es im Zuge der saisonalen Rabattwochen keine außergewöhnlichen oder richtungsweisenden Krisenbewegungen. Die bekannten Indizes und ETFs verzeichnen einen ruhigen und normalen Handelsverlauf.",
-      "time": "Heute, 16:02",
-      "timestamp": 1795791806.3162796,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/biznes-i-finanse/black-friday-2026-polacy-dwa-razy-czesciej-sprawdzaja-historie-ceny"
     }
   ]
 }
