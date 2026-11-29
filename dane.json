@@ -1,8 +1,19 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 08:17",
-  "next_update": "~09:10",
+  "updated_at": "29.11.2026, 09:56",
+  "next_update": "~10:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[UE] Cyberatak na brytyjski departament pracy",
+      "opis": "W Wielkiej Brytanii doszło do poważnego cyberataku na Departament Pracy i Emerytur, przez co musiano wyłączyć usługi online. Służby badają incydent i apelują o ostrożność przy korzystaniu z cyfrowych usług publicznych.",
+      "time": "Dzisiaj, 09:56",
+      "timestamp": 1795942636.410349,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/wielka-brytania-cyberatak-na-departament-pracy-i-emerytur-st9363073?source=rss"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Granice i bezpieczeństwo",
@@ -11,7 +22,7 @@
       "opis": "Niemcy kontynuują proces modernizacji i wzmacniania swojej naziemnej obrony powietrznej z wykorzystaniem systemów obronnych. Sytuacja militarna w regionie Europy pozostaje pod stałą, spokojną obserwacją służb sojuszniczych.",
       "time": "Dzisiaj, 08:17",
       "timestamp": 1795936704.0851579,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/defense-radar-wie-deutschland-seine-flugabwehr-neu-aufstellt-2611-215765.html"
     },
     {
@@ -244,17 +255,6 @@
       "timestamp": 1795856254.4280815,
       "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/swiat/sprzataja-po-poteznej-burzy-tysiace-domow-wciaz-bez-pradu-st9362081?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "💻",
-      "tytul": "[DE] Aktualizacje systemowe i oprogramowania",
-      "opis": "Niemieckie służby bezpieczeństwa informują o licznych lukach w jądrze systemu Linux oraz bazie Oracle MySQL. Zaleca się niezwłoczne zaktualizowanie prywatnych komputerów oraz systemów operacyjnych do najnowszych wersji.",
-      "time": "Dzisiaj, 08:21",
-      "timestamp": 1795850548.6211023,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852"
     }
   ],
   "DE": [
