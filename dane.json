@@ -1,8 +1,19 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 11:57",
-  "next_update": "~12:10",
+  "updated_at": "29.11.2026, 12:55",
+  "next_update": "~13:10",
   "PL": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[DE] Wstrzymanie budowy centrum danych Google w Belgii",
+      "opis": "Władze w Belgii wstrzymały nielegalną budowę nowego centrum danych firmy Google, mimo że stan surowy budynku był już gotowy. Służby nadzoru budowlanego interweniowały z powodu braku wymaganych zezwoleń środowiskowych.",
+      "time": "Dzisiaj, 12:55",
+      "timestamp": 1795953337.7406418,
+      "is_new": true,
+      "link": "https://www.golem.de/news/rechenzentrum-behoerden-stoppen-ungenehmigten-google-neubau-2611-215786.html"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +22,7 @@
       "opis": "W Polsce firma drEryk poinformowała o nieuprawnionym dostępie do swoich systemów i wyłączeniu eRejestracji. Jeśli korzystasz z tej przychodni, sprawdź komunikaty placówki i monitoruj swoje dane.",
       "time": "Dzisiaj, 11:57",
       "timestamp": 1795949861.8592353,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +33,7 @@
       "opis": "Polskie Ministerstwo Zdrowia skierowało do konsultacji projekt rozporządzenia wprowadzający elektroniczną kartę pacjenta z najważniejszymi danymi medycznymi. Nowe rozwiązanie ma usprawnić dostęp do historii leczenia w placówkach medycznych.",
       "time": "Dzisiaj, 11:57",
       "timestamp": 1795949861.8592463,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/Po-e-recepcie-czas-na-karte-pacjenta-Polska-rozbudowuje-system-e-zdrowia-9235214.html"
     },
     {
@@ -244,31 +255,31 @@
       "timestamp": 1795871074.2669992,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-kolejne-90-dni-mswia-strefa-buforowa-przy-granicy-z-bialorus,nIdn,1028099"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "❄️",
-      "tytul": "[PL] Bezpieczeństwo podczas zimowych warunków",
-      "opis": "W związku z silnymi mrozami i zamieciami śnieżnymi w Polsce przypomnij dzieciom o zasadach bezpieczeństwa na dworze i konieczności noszenia ciepłej odzieży. Uczul je także na ostrożność podczas zabaw w pobliżu dróg w trudnych warunkach pogodowych.",
-      "time": "Dzisiaj, 12:54",
-      "timestamp": 1795866876.8582368,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "✉️",
-      "tytul": "[DE] Ograniczenia dostępu do poczty w Niemczech",
-      "opis": "Niemiecki operator Telekom potwierdził czasowe blokowanie dostępu do skrzynek pocztowych T-Online z zagranicy przez protokoły IMAP i POP3. Osoby przebywające poza granicami Niemiec powinny korzystać z oficjalnej strony webowej poczty.",
-      "time": "Dzisiaj, 12:54",
-      "timestamp": 1795866876.858244,
-      "is_new": false,
-      "link": "https://www.golem.de/news/einschraenkungen-bei-t-online-mail-telekom-blockiert-imap-und-pop3-zugriffe-aus-dem-ausland-2611-215740.html"
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Großer Hallenbrand in Radom",
+      "opis": "In Radom in Polen kämpfen Einsatzkräfte seit mehreren Stunden gegen einen heftigen Brand in einer großen Halle. Die Bevölkerung in der Region wird zu Vorsicht aufgerufen.",
+      "time": "Heute, 12:55",
+      "timestamp": 1795953342.4033651,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/warszawa/news-potezny-pogzar-hali-w-radomiu-strazacy-walcza-z-ogniem-juz-ki,nIdn,1028142"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Deutlicher Kurseinbruch bei Kryptowegung",
+      "opis": "Der mit der Familie des US-Präsidenten verbundene Kryptotoken verlor innerhalb einer Nacht rund die Hälfte seines Wertes. Die internationalen Märkte zeigen sich davon weitgehend unbeeindruckt, während Anleger rechtliche Schritte einleiten.",
+      "time": "Heute, 12:55",
+      "timestamp": 1795953342.403366,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/token-world-liberty-financial-stracil-polowe-wartosci-w-jedna-noc-spolke-wspiera-rodzina-trumpa-st9363273"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
@@ -277,7 +288,7 @@
       "opis": "Knapp ein Drittel aller WordPress-Websites nutzt veraltetes PHP ohne offiziellen Support. Betroffene Webseitenbetreiber sollten dringend auf eine unterstützte Version aktualisieren, um Sicherheitsrisiken zu vermeiden.",
       "time": "Heute, 11:57",
       "timestamp": 1795949873.8369272,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/websicherheit-an-silvester-verlieren-viele-wordpress-sites-php-support-2611-215784.html"
     },
     {
@@ -288,7 +299,7 @@
       "opis": "Die Europäische Kommission hat eine verbindliche Verordnung erlassen, die den Import von Hybridfahrzeugen aus China ab Dezember auf knapp 192.000 Einheiten für einen Zeitraum von 200 Tagen limitiert. Damit soll der europäische Automobilmarkt vor plötzlichen Marktverzerrungen geschützt werden.",
       "time": "Heute, 11:57",
       "timestamp": 1795949873.8369288,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/UE-ogranicza-import-chinskich-hybryd-Jest-konkretny-limit-na-200-dni-9234403.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
     },
     {
@@ -299,7 +310,7 @@
       "opis": "Experten warnen auf einem europäischen Kongress vor potenziellen gleichzeitigen Cyberangriffen und physischen Sabotageakten auf kritische Energiesysteme. Die Sicherheitsbehörden beobachten die Lage an den Grenzen und in der Versorgung, es besteht jedoch aktuell keine akute Panik.",
       "time": "Heute, 11:57",
       "timestamp": 1795949873.83693,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-sabotaz-i-dezinformacja-eksperci-o-slabosciach-systemow-ot"
     },
     {
@@ -477,17 +488,6 @@
       "timestamp": 1795871080.6332054,
       "is_new": false,
       "link": "https://www.mimikama.org/putin-handschlag-maskierter-elitesoldat-video/?pk_campaign=feed&pk_kwd=putin-handschlag-maskierter-elitesoldat-video"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[DE] Keine neuen Gesetzesbeschlüsse im Berichtszeitraum",
-      "opis": "In Deutschland und Hessen wurden im Berichtszeitraum keine neuen relevanten Gesetze oder Verordnungen im Bereich Verkehr, Arbeit oder Soziales beschlossen.",
-      "time": "Heute, 12:54",
-      "timestamp": 1795866883.4397693,
-      "is_new": false,
-      "link": ""
     }
   ]
 }
