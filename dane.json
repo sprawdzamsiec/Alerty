@@ -1,8 +1,19 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 17:54",
-  "next_update": "~18:10",
+  "updated_at": "29.11.2026, 18:51",
+  "next_update": "~19:10",
   "PL": [
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[UE] Upadłość banku w Stanach Zjednoczonych",
+      "opis": "Amerykański regulator zamknął bank United Fidelity w stanie Indiana, co jest największą upadłością w tamtejszym sektorze od dwóch lat. Rynki finansowe w Europie i USA reagują spokojnie, a sytuacja nie wpływa na stabilność europejskich instytucji.",
+      "time": "Dzisiaj, 18:51",
+      "timestamp": 1795974727.3599918,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -11,7 +22,7 @@
       "opis": "W Polsce Rada Miasta Zakopane uchwaliła podwyższenie opłaty miejscowej dla turystów od 1 stycznia 2027 roku. Stawka wzrośnie z 2 do 5 zł za każdą dobę spędzoną na terenie miasta.",
       "time": "Dzisiaj, 17:54",
       "timestamp": 1795971305.7484689,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/Drozszy-pobyt-pod-Tatrami-Zakopane-siega-po-maksymalna-stawke-9235668.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
     },
     {
@@ -22,7 +33,7 @@
       "opis": "W internecie pojawiły się niepotwierdzone nagrania sugerujące rzekome przerzucanie rosyjskiej broni atomowej. Eksperci ds. bezpieczeństwa wskazują, że materiały te mają charakter dezinformacyjny i służą wywołaniu niepokoju.",
       "time": "Dzisiaj, 17:54",
       "timestamp": 1795971305.7484713,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/swiat/news-rosja-przerzuca-bron-atomowa-w-sieci-nieprzypadkowo-pojawilo,nIdn,1028178"
     },
     {
@@ -284,11 +295,44 @@
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
       "ikona": "⚡",
+      "tytul": "[PL] Groźny pożar hali w Radomiu",
+      "opis": "W Radomiu doszło do potężnego pożaru hali magazynowej, z którym strażacy walczyli przez kilka godzin. W przypadku zauważenia dużego zadymienia lub pożaru w okolicy, należy natychmiast opuścić zagrożony teren i powiadomić służby ratunkowe pod numerem alarmowym.",
+      "time": "Heute, 18:51",
+      "timestamp": 1795974732.464131,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/warszawa/news-potezny-pozar-hali-w-radomiu-strazacy-walczyli-z-ogniem-kilk,nIdn,1028142"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[EU] Propozycja zmian zasad emisji CO2 dla hybryd",
+      "opis": "Komisja Europejska zaproponowała odroczenie nowych zasad obliczania emisji dwutlenku węgla dla hybrydowych samochodów ładowanych z gniazdka do 1 stycznia 2030 roku. Producenci aut zyskują tym samym więcej czasu na dostosowanie swoich flot do unijnych wymogów środowiskowych.",
+      "time": "Heute, 18:51",
+      "timestamp": 1795974732.4641318,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/nowe-zasady-obliczania-emisji-co2-dla-producentow-samochodow-hybrydowych-komisja-europejska-proponuje-odroczenie-st9363401"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU/USA] Upadłość banku w USA i jej echa",
+      "opis": "Amerykański regulator zamknął bank United Fidelity ze stanu Indiana, co jest największą upadłością w tamtejszym sektorze bankowym od ponad dwóch lat. Sytuacja na rynkach finansowych pozostaje pod obserwacją inwestorów, jednak nie wywołała jeszcze paniki na głównych giełdach.",
+      "time": "Heute, 18:51",
+      "timestamp": 1795974732.4641323,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
       "tytul": "[PL] Starke Frostwelle und Glätte in Polen",
       "opis": "In Polen warnen die Meteorologen vor starkem Frost und gefährlicher Glätte auf den Straßen. Autofahrer sollten ihre Fahrweise an die winterlichen Bedingungen anpassen und vorsichtig fahren.",
       "time": "Heute, 17:54",
       "timestamp": 1795971309.9368744,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/pogoda/news-siarczysty-mroz-gololedz-na-drogach-niebezpiecznie-co-szykuj,nIdn,1028141"
     },
     {
@@ -299,7 +343,7 @@
       "opis": "Der Stadtrat in Zakopane hat beschlossen, die lokale Kurtaxe ab dem 1. Januar 2027 auf den Höchstsatz von 5 Zloty pro Übernachtung anzuheben. Reisende müssen sich somit auf höhere Zusatzkosten bei Urlaubsaufenthalten im polnischen Tourismusort einstellen.",
       "time": "Heute, 17:54",
       "timestamp": 1795971309.9368758,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/Drozszy-pobyt-pod-Tatrami-Zakopane-siega-po-maksymalna-stawke-9235668.html"
     },
     {
@@ -477,17 +521,6 @@
       "timestamp": 1795892306.2197838,
       "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/Wall-Street-podzielone-Co-robic-nie-wie-nawet-legenda-The-Big-Short-9236515.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Russische Desinformationskampagnen zielen auf EU-Außengrenzen",
-      "opis": "Russland baut in Nordafrika Strukturen auf, um über gezielte Falschinformationen die Migrationsströme in Richtung der Europäischen Union zu beeinflussen. An den EU-Grenzen herrscht trotz dieser Versuche eine stabile und kontrollierte Lage.",
-      "time": "Heute, 17:54",
-      "timestamp": 1795884929.4149647,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/to-moze-byc-kolejna-bron-kremla-przeciw-europie-stawka-presja-migracionna"
     }
   ]
 }
