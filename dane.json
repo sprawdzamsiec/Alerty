@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 18:51",
-  "next_update": "~19:10",
+  "updated_at": "29.11.2026, 19:58",
+  "next_update": "~20:10",
   "PL": [
     {
       "cat": "market",
@@ -11,7 +11,7 @@
       "opis": "Amerykański regulator zamknął bank United Fidelity w stanie Indiana, co jest największą upadłością w tamtejszym sektorze od dwóch lat. Rynki finansowe w Europie i USA reagują spokojnie, a sytuacja nie wpływa na stabilność europejskich instytucji.",
       "time": "Dzisiaj, 18:51",
       "timestamp": 1795974727.3599918,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529"
     },
     {
@@ -277,20 +277,31 @@
       "timestamp": 1795892301.2643986,
       "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/Wall-Street-podzielone-Co-robic-nie-wiet-nawet-legenda-The-Big-Short-9236515.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "⚡",
-      "tytul": "[PL] Awaria sieci ciepłowniczej w Gdańsku",
-      "opis": "W Gdańsku doszło do awarii, w wyniku której 120 budynków zostało pozbawionych ogrzewania i ciepłej wody. W przypadku spadków temperatury w mieszkaniach należy zadbać o ciepłą odzież i w miarę możliwości dogrzewać pomieszczenia bezpiecznymi urządzeniami.",
-      "time": "Dzisiaj, 18:51",
-      "timestamp": 1795888319.4303172,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Cyberangriff auf medizinischen Softwareanbieter",
+      "opis": "Beim Dienstleister drEryk gab es einen unberechtigten Zugriff auf Systeme, wodurch unter anderem die eRegistrierung abgeschaltet wurde. Betroffene Arztpraxen müssen prüfen, ob sensible Patientendaten wie Identifikationsnummern abgeflossen sind.",
+      "time": "Heute, 19:58",
+      "timestamp": 1795978720.7400827,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/atak-na-dostawce-oprogramowania-medycznego-co-musi-zrobic-placowka-ktorej-dane-przetwarza-ktoś-inny"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Sytuacja bezpieczeństwa i ataki na infrastrukturę",
+      "opis": "Ukraińskie ataki na rosyjskie rafinerie doprowadziły do braków paliwa na stacjach w Petersburgu, co zwiększa napięcia w regionie. W Polsce sytuacja pozostaje stabilna i nie ma bezpośredniego zagrożenia dla kraju.",
+      "time": "Heute, 19:58",
+      "timestamp": 1795978720.7400866,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/swiat/news-w-petersburgu-wyschly-dystrybutory-ukrainskie-uderzenia-spar,nIdn,1028183"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -299,7 +310,7 @@
       "opis": "W Radomiu doszło do potężnego pożaru hali magazynowej, z którym strażacy walczyli przez kilka godzin. W przypadku zauważenia dużego zadymienia lub pożaru w okolicy, należy natychmiast opuścić zagrożony teren i powiadomić służby ratunkowe pod numerem alarmowym.",
       "time": "Heute, 18:51",
       "timestamp": 1795974732.464131,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/warszawa/news-potezny-pozar-hali-w-radomiu-strazacy-walczyli-z-ogniem-kilk,nIdn,1028142"
     },
     {
@@ -310,7 +321,7 @@
       "opis": "Komisja Europejska zaproponowała odroczenie nowych zasad obliczania emisji dwutlenku węgla dla hybrydowych samochodów ładowanych z gniazdka do 1 stycznia 2030 roku. Producenci aut zyskują tym samym więcej czasu na dostosowanie swoich flot do unijnych wymogów środowiskowych.",
       "time": "Heute, 18:51",
       "timestamp": 1795974732.4641318,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/nowe-zasady-obliczania-emisji-co2-dla-producentow-samochodow-hybrydowych-komisja-europejska-proponuje-odroczenie-st9363401"
     },
     {
@@ -321,7 +332,7 @@
       "opis": "Amerykański regulator zamknął bank United Fidelity ze stanu Indiana, co jest największą upadłością w tamtejszym sektorze bankowym od ponad dwóch lat. Sytuacja na rynkach finansowych pozostaje pod obserwacją inwestorów, jednak nie wywołała jeszcze paniki na głównych giełdach.",
       "time": "Heute, 18:51",
       "timestamp": 1795974732.4641323,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529"
     },
     {
