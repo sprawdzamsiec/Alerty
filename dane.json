@@ -1,8 +1,19 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 06:12",
-  "next_update": "~07:10",
+  "updated_at": "29.11.2026, 08:17",
+  "next_update": "~09:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[DE] Rozbudowa niemieckiej obrony powietrznej",
+      "opis": "Niemcy kontynuują proces modernizacji i wzmacniania swojej naziemnej obrony powietrznej z wykorzystaniem systemów obronnych. Sytuacja militarna w regionie Europy pozostaje pod stałą, spokojną obserwacją służb sojuszniczych.",
+      "time": "Dzisiaj, 08:17",
+      "timestamp": 1795936704.0851579,
+      "is_new": true,
+      "link": "https://www.golem.de/news/defense-radar-wie-deutschland-seine-flugabwehr-neu-aufstellt-2611-215765.html"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Granice i bezpieczeństwo",
@@ -244,28 +255,6 @@
       "timestamp": 1795850548.6211023,
       "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[US/UE] Incydent bezpieczeństwa w chmurze wojskowej",
-      "opis": "Amerykańskie siły powietrzne padły ofiarą ataku hakerskiego na platformę chmurową, co wywołało dyskusję o bezpieczeństwie danych sojuszniczych. Służby analizują skalę naruszenia, jednak sytuacja na granicach NATO pozostaje stabilna.",
-      "time": "Dzisiaj, 07:06",
-      "timestamp": 1795846059.055462,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/atak-hakerski-na-us-air-force-zagrozenie-dla-wrazliwych-danych-wojskowych"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[PL/DE] Sprostowanie kłamstw o Ukrainie",
-      "opis": "Szef MSZ Radosław Sikorski zdementował wypowiedzi liderki AfD, która próbowała przedstawić wydarzenia na Ukrainie z 2014 roku jako zamach stanu. Jest to przykład dezinformacji powielającej rosyjską narrację historyczną.",
-      "time": "Dzisiaj, 07:06",
-      "timestamp": 1795846059.0554633,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/liderka-afd-alice-weidel-o-wojnie-w-ukrainie-i-wiktorze-janukowyczu-radoslaw-sikorski-dementuje-st9361047"
     }
   ],
   "DE": [
@@ -532,39 +521,6 @@
       "timestamp": 1795856260.7612453,
       "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/gra-w-statki-rozszerzenie-rosyjskiej-kampanii-przeciw-zegludze"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Meteorologen warnen vor starkem Frost am Wochenende",
-      "opis": "Das polnische Wetterinstitut hat Gefahrenprognosen wegen starker Fröste für das kommende Wochenende veröffentlicht. Bürger in den betroffenen Regionen sollten ihre Heizungen überprüfen und empfindliche Pflanzen oder Wasserleitungen schützen.",
-      "time": "Heute, 07:06",
-      "timestamp": 1795846066.2295778,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/prognoza/tu-w-weekend-ma-scisnac-najwiekszy-mroz-mozliwe-sa-ostrzezenia-imgw-st9362006?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "✈️",
-      "tytul": "[EU] Norwegische Fluggesellschaft Norse meldet Insolvenz an",
-      "opis": "Die norwegische Fluggesellschaft Norse hat Insolvenz angemeldet, alle Flüge abgesagt und den Ticketverkauf gestoppt. Betroffene Passagiere müssen sich umgehend um alternative Verbindungen kümmern.",
-      "time": "Heute, 07:06",
-      "timestamp": 1795846066.229579,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/norweskie-linie-lotnicze-norse-oglosily-upadlosc-wszystkie-loty-odwolane-st9361921?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Aktuelle Marktbewegungen und Finanznachrichten",
-      "opis": "Die internationalen Börsenindices zeigen normale wöchentliche Schwankungen ohne außergewöhnliche Einbrüche. Anleger sollten bestehende ETF-Sparpläne wie gewohnt unbeeindruckt weiterlaufen lassen.",
-      "time": "Heute, 07:06",
-      "timestamp": 1795846066.2295804,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/eurojackpot-wyniki-losowania-z-27-listopada-2026-padla-glowna-wygrana-jakie-liczby-wylosowano-st9362002?source=rss"
     }
   ]
 }
