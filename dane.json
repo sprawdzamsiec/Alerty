@@ -1,8 +1,19 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 20:59",
-  "next_update": "~21:10",
+  "updated_at": "29.11.2026, 21:55",
+  "next_update": "~22:10",
   "PL": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Pożar hali magazynowej w Radomiu",
+      "opis": "W Radomiu doszło do potężnego pożaru hali, z którym strażacy walczyli przez kilka godzin. Unikaj tego rejonu i stosuj się do poleceń służb ratunkowych.",
+      "time": "Dzisiaj, 21:55",
+      "timestamp": 1795985787.509576,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Aplikacje i sprzęt",
@@ -11,7 +22,7 @@
       "opis": "Polska Agencja Kosmiczna wydała nowy komunikat w sprawie zbliżającego się wejścia w atmosferę chińskiej rakiety Zhuque-2E. Fragmenty ważącego około pięć ton obiektu mogą przetrwać przelot przez atmosferę.",
       "time": "Dzisiaj, 20:59",
       "timestamp": 1795982398.6776426,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398?source=rss"
     },
     {
@@ -248,6 +259,17 @@
   ],
   "DE": [
     {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Luftangriff in der Ukraine und zeitweiliger Alarm",
+      "opis": "Infolge russischer Luftangriffe auf die Ukraine gab es in Polen vorübergehend Sicherheitswarnungen für die Woiwodschaften Lublin und Karpatenvorland, die inzwischen wieder aufgehoben wurden. Es bestand zu keinem Zeitpunkt eine direkte Gefahr für das polnische Staatsgebiet.",
+      "time": "Heute, 21:55",
+      "timestamp": 1795985791.9129372,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/news-rcb-atak-powietrzny-na-ukraine-zakonczony-brak-zagrozenia-na,nIdn,1028186"
+    },
+    {
       "cat": "market",
       "cat_label": "📈 Börse & ETFs",
       "ikona": "📈",
@@ -255,7 +277,7 @@
       "opis": "Die wichtigsten europäischen Indizes sowie der WIG20 verzeichneten im Berichtszeitraum keine außergewöhnlichen, markterschütternden Bewegungen. Die Geldpolitik der Zentralbanken verbleibt im Rahmen der erwarteten Parameter.",
       "time": "Heute, 20:59",
       "timestamp": 1795982403.3744528,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
