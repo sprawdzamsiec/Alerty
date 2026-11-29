@@ -1,8 +1,19 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 22:54",
-  "next_update": "~23:10",
+  "updated_at": "29.11.2026, 23:54",
+  "next_update": "~00:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🧣",
+      "tytul": "[PL] Ochrona przed mrozem i śliskie chodniki",
+      "opis": "Przypomnij najmłodszym o ciepłym ubraniu i czapkach przed wyjściem na zewnątrz. Uczul je na uważne stawianie kroków na oblodzonych chodnikach.",
+      "time": "Dzisiaj, 23:54",
+      "timestamp": 1795992889.576252,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +22,7 @@
       "opis": "W Tychach doszło do tragicznego wypadku w nieventylowanym pomieszczeniu z prowizorycznym paleniskiem. Upewnij się, że Twoje domowe systemy grzewcze i wentylacja działają prawidłowo.",
       "time": "Dzisiaj, 22:54",
       "timestamp": 1795989302.0449853,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +33,7 @@
       "opis": "W rosyjskim Petersburgu brakuje paliwa na stacjach benzynowych z powodu ukraińskich ataków na rafinerie. Sytuacja nie wpływa bezpośrednio na bezpieczeństwo w Polsce ani w Niemczech.",
       "time": "Dzisiaj, 22:54",
       "timestamp": 1795989302.044996,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/ukraina-atakuje-rosyjskie-rafinerie-na-stacjach-benzynowych-w-petersburgu-brakuje-paliwa-st9363813?source=rss"
     },
     {
@@ -33,7 +44,7 @@
       "opis": "[UE] W mediach społecznościowych masowo udostępniano stare nagrania z pustyni, błędnie podpisując je jako setki pojazdów bojowników Huti kierujących się na pozycje w Arabii Saudyjskiej. Serwisy weryfikacyjne potwierdziły, że materiał wideo nie przedstawia opisywanej ofensywy.",
       "time": "Dzisiaj, 22:54",
       "timestamp": 1795989302.0449975,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/to-nie-sceny-filmowe-z-nowego-mad-maxa-a-co-st9360508?source=rss"
     },
     {
