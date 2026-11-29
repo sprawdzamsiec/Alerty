@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 05:00",
-  "next_update": "~06:10",
+  "updated_at": "29.11.2026, 06:12",
+  "next_update": "~07:10",
   "PL": [
     {
       "cat": "other",
@@ -11,7 +11,7 @@
       "opis": "W Polsce Rządowe Centrum Bezpieczeństwa wydało, a następnie po kilkunastu minutach odwołało alert dla województwa lubelskiego związany z sytuacją za naszą wschodnią granicą. Obecnie sytuacja w regionie jest spokojna i nie ma bezpośredniego zagrożenia.",
       "time": "Dzisiaj, 05:00",
       "timestamp": 1795924874.8729541,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/alert-rcb-dla-wojewodztwa-lubelskiego-atak-na-ukraine-i-podniesiona-gotowosc-st9362962?source=rss"
     },
     {
@@ -565,39 +565,6 @@
       "timestamp": 1795846066.2295804,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/eurojackpot-wyniki-losowania-z-27-listopada-2026-padla-glowna-wygrana-jakie-liczby-wylosowano-st9362002?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "💻",
-      "tytul": "[DE] Aktualisierungen für Linux und Oracle",
-      "opis": "Für den Linux-Kern und die Datenbank von Oracle stehen wichtige Sicherheitsaktualisierungen bereit. Bitte spielen Sie diese zeitnah auf Ihren Systemen ein, um Angriffe abzuwehren.",
-      "time": "Heute, 06:06",
-      "timestamp": 1795842443.777285,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4623"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[US/PL] Sicherheitsvorfall in US-Luftwaffe und neue Militärsoftware",
-      "opis": "Unbekannte Täter verschafften sich Zugriff auf eine Cloud-Plattform der US-Luftwaffe, während Polen offiziell neue Software zur Entscheidungsunterstützung beschafft. Die Lage an den EU- und NATO-Grenzen bleibt davon unberührt und stabil.",
-      "time": "Heute, 06:06",
-      "timestamp": 1795842443.7772877,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/atak-hakerski-na-us-air-force-zagrozenie-dla-wrazliwych-danych-wojskowych"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Ruhige Handelswoche an den europäischen Börsen",
-      "opis": "Die wichtigsten europäischen Indizes zeigten zum Ende der Woche ein stabiles Verhalten ohne abrupte Ausschläge. Anleger sollten die anstehenden makroökonomischen Daten im Dezember für langfristige Anlageentscheidungen beobachten.",
-      "time": "Heute, 05:00",
-      "timestamp": 1795838475.4209538,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes"
     }
   ]
 }
