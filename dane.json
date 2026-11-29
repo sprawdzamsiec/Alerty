@@ -1,8 +1,41 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 21:55",
-  "next_update": "~22:10",
+  "updated_at": "29.11.2026, 22:54",
+  "next_update": "~23:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "⚠️",
+      "tytul": "[PL] Czad i zatrucia w ogrzewanych pomieszczeniach",
+      "opis": "W Tychach doszło do tragicznego wypadku w nieventylowanym pomieszczeniu z prowizorycznym paleniskiem. Upewnij się, że Twoje domowe systemy grzewcze i wentylacja działają prawidłowo.",
+      "time": "Dzisiaj, 22:54",
+      "timestamp": 1795989302.0449853,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "🇺🇦",
+      "tytul": "[PL/UA] Skutki ataków na rosyjską infrastrukturę",
+      "opis": "W rosyjskim Petersburgu brakuje paliwa na stacjach benzynowych z powodu ukraińskich ataków na rafinerie. Sytuacja nie wpływa bezpośrednio na bezpieczeństwo w Polsce ani w Niemczech.",
+      "time": "Dzisiaj, 22:54",
+      "timestamp": 1795989302.044996,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/ukraina-atakuje-rosyjskie-rafinerie-na-stacjach-benzynowych-w-petersburgu-brakuje-paliwa-st9363813?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[UE] Fałszywe nagrania z Bliskiego Wschodu",
+      "opis": "[UE] W mediach społecznościowych masowo udostępniano stare nagrania z pustyni, błędnie podpisując je jako setki pojazdów bojowników Huti kierujących się na pozycje w Arabii Saudyjskiej. Serwisy weryfikacyjne potwierdziły, że materiał wideo nie przedstawia opisywanej ofensywy.",
+      "time": "Dzisiaj, 22:54",
+      "timestamp": 1795989302.0449975,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/swiat/to-nie-sceny-filmowe-z-nowego-mad-maxa-a-co-st9360508?source=rss"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Żywność i awarie",
@@ -11,7 +44,7 @@
       "opis": "W Radomiu doszło do potężnego pożaru hali, z którym strażacy walczyli przez kilka godzin. Unikaj tego rejonu i stosuj się do poleceń służb ratunkowych.",
       "time": "Dzisiaj, 21:55",
       "timestamp": 1795985787.509576,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -266,7 +299,7 @@
       "opis": "Infolge russischer Luftangriffe auf die Ukraine gab es in Polen vorübergehend Sicherheitswarnungen für die Woiwodschaften Lublin und Karpatenvorland, die inzwischen wieder aufgehoben wurden. Es bestand zu keinem Zeitpunkt eine direkte Gefahr für das polnische Staatsgebiet.",
       "time": "Heute, 21:55",
       "timestamp": 1795985791.9129372,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/news-rcb-atak-powietrzny-na-ukraine-zakonczony-brak-zagrozenia-na,nIdn,1028186"
     },
     {
