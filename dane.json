@@ -1,8 +1,30 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 16:52",
-  "next_update": "~17:10",
+  "updated_at": "29.11.2026, 17:54",
+  "next_update": "~18:10",
   "PL": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Wyższa opłata miejscowa w Zakopanem",
+      "opis": "W Polsce Rada Miasta Zakopane uchwaliła podwyższenie opłaty miejscowej dla turystów od 1 stycznia 2027 roku. Stawka wzrośnie z 2 do 5 zł za każdą dobę spędzoną na terenie miasta.",
+      "time": "Dzisiaj, 17:54",
+      "timestamp": 1795971305.7484689,
+      "is_new": true,
+      "link": "https://www.bankier.pl/wiadomosc/Drozszy-pobyt-pod-Tatrami-Zakopane-siega-po-maksymalna-stawke-9235668.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[UE] Spekulacje wokół rosyjskiej broni atomowej",
+      "opis": "W internecie pojawiły się niepotwierdzone nagrania sugerujące rzekome przerzucanie rosyjskiej broni atomowej. Eksperci ds. bezpieczeństwa wskazują, że materiały te mają charakter dezinformacyjny i służą wywołaniu niepokoju.",
+      "time": "Dzisiaj, 17:54",
+      "timestamp": 1795971305.7484713,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/swiat/news-rosja-przerzuca-bron-atomowa-w-sieci-nieprzypadkowo-pojawilo,nIdn,1028178"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -255,20 +277,31 @@
       "timestamp": 1795888319.4303172,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🩺",
-      "tytul": "[PL] Ostrzeżenie o wyciekach danych medycznych",
-      "opis": "W Polsce doszło do poważnych wycieków wrażliwych danych medycznych pacjentów z mniejszych podmiotów i platform. Zaleca się zachowanie szczególnej ostrożności i monitorowanie swoich kont w systemach ochrony danych.",
-      "time": "Dzisiaj, 16:53",
-      "timestamp": 1795881218.906926,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Starke Frostwelle und Glätte in Polen",
+      "opis": "In Polen warnen die Meteorologen vor starkem Frost und gefährlicher Glätte auf den Straßen. Autofahrer sollten ihre Fahrweise an die winterlichen Bedingungen anpassen und vorsichtig fahren.",
+      "time": "Heute, 17:54",
+      "timestamp": 1795971309.9368744,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/pogoda/news-siarczysty-mroz-gololedz-na-drogach-niebezpiecznie-co-szykuj,nIdn,1028141"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Erhöhung der Kurtaxe in Zakopane",
+      "opis": "Der Stadtrat in Zakopane hat beschlossen, die lokale Kurtaxe ab dem 1. Januar 2027 auf den Höchstsatz von 5 Zloty pro Übernachtung anzuheben. Reisende müssen sich somit auf höhere Zusatzkosten bei Urlaubsaufenthalten im polnischen Tourismusort einstellen.",
+      "time": "Heute, 17:54",
+      "timestamp": 1795971309.9368758,
+      "is_new": true,
+      "link": "https://www.bankier.pl/wiadomosc/Drozszy-pobyt-pod-Tatrami-Zakopane-siega-po-maksymalna-stawke-9235668.html"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Gesetzesänderungen",
@@ -277,7 +310,7 @@
       "opis": "Die Europäische Kommission schlägt vor, neue Berechnungsregeln für die CO2-Emissionen bestimmter Plug-in-Hybridfahrzeuge auf den 1. Januar 2030 zu verschieben. Dies betrifft Autos, die rein elektrisch mindestens 80 Kilometer weit fahren können.",
       "time": "Heute, 16:52",
       "timestamp": 1795967567.1694438,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/nowe-zasady-obliczania-emisji-co2-dla-producentow-samochodow-hybrydowych-komisja-europejska-proponuje-odroczenie-st9363401?source=rss"
     },
     {
@@ -288,7 +321,7 @@
       "opis": "Der US-Bankenregulator hat die Schließung des sechs Milliarden Dollar schweren Instituts United Fidelity angekündigt. Dies stellt die größte derartige Bankenpleite in den Vereinigten Staaten seit mehr als zwei Jahren dar.",
       "time": "Heute, 16:52",
       "timestamp": 1795967567.169444,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529?source=rss"
     },
     {
