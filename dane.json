@@ -1,8 +1,19 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 19:58",
-  "next_update": "~20:10",
+  "updated_at": "29.11.2026, 20:59",
+  "next_update": "~21:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🚀",
+      "tytul": "[UE] Zagrożenie związane z wejściem chińskiej rakiety w atmosferę",
+      "opis": "Polska Agencja Kosmiczna wydała nowy komunikat w sprawie zbliżającego się wejścia w atmosferę chińskiej rakiety Zhuque-2E. Fragmenty ważącego około pięć ton obiektu mogą przetrwać przelot przez atmosferę.",
+      "time": "Dzisiaj, 20:59",
+      "timestamp": 1795982398.6776426,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398?source=rss"
+    },
     {
       "cat": "market",
       "cat_label": "📈 Giełda i ETF",
@@ -233,53 +244,20 @@
       "timestamp": 1795909795.184687,
       "is_new": false,
       "link": "https://www.golem.de/news/verbraucherpreise-festplatten-kosten-40-8-prozent-mehr-as-vor-einem-jahr-2611-215776.html"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "🍎",
-      "tytul": "[DE] Skargi na ekrany OLED w MacBookach",
-      "opis": "W niemieckich serwisach technologicznych użytkownicy nowych komputerów Apple zgłaszają dolegliwości fizyczne, takie jak bóle głowy czy mdłości. Osoby wrażliwe na migotanie ekranu powinny przetestować urządzenie przed zakupem.",
-      "time": "Dzisiaj, 20:57",
-      "timestamp": 1795895908.5526738,
-      "is_new": false,
-      "link": "https://www.golem.de/news/neues-macbook-pro-loest-apples-oled-display-koerperchmerzen-aus-2611-215779.html"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[UE] Ogromne wydatki konsumenckie podczas Black Friday",
-      "opis": "Amerykańscy klienci wydali w internecie ponad 13 miliardów dolarów w ramach Black Friday, co pokazuje dużą odporność handlu detalicznego na presję inflacyjną. Wyniki te napędzają optymizm na globalnych rynkach akcji i wśród funduszy ETF.",
-      "time": "Dzisiaj, 20:57",
-      "timestamp": 1795895908.5526776,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/handel/black-friday-2026-amerykanie-chetnie-kupowali-przez-internet-mogli-wydac-ponad-13-miliardow-dolarow-st9362358"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[DE] Nieprawdziwe materiały z archiwów Epsteina",
-      "opis": "W mediach społecznościowych powiązano nagranie przedstawiające osobę na noszach z tzw. akta Epsteina. Weryfikacja faktów wykazała, że oryginalny film pochodzi z występu grupy tanecznej w Kirgistanie.",
-      "time": "Dzisiaj, 20:57",
-      "timestamp": 1795895908.5526812,
-      "is_new": false,
-      "link": "https://www.mimikama.org/epstein-akten-video-trage-gruselspiel-bischkek/?pk_campaign=feed&pk_kwd=epstein-akten-video-trage-gruselspiel-bischkek"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[UE] Ogromna zmienność na amerykańskiej giełdzie",
-      "opis": "Amerykański indeks S&P 500 odnotował silne wahania, notując wcześniej głęboki spadek o niemal 9% w ujęciu tygodniowym. Sytuacja na rynkach wywołuje niepewność wśród inwestorów co do dalszego kierunku notowań.",
-      "time": "Dzisiaj, 19:57",
-      "timestamp": 1795892301.2643986,
-      "is_new": false,
-      "link": "https://www.bankier.pl/wiadomosc/Wall-Street-podzielone-Co-robic-nie-wiet-nawet-legenda-The-Big-Short-9236515.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
     }
   ],
   "DE": [
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Stabile Märkte und Finanzlage",
+      "opis": "Die wichtigsten europäischen Indizes sowie der WIG20 verzeichneten im Berichtszeitraum keine außergewöhnlichen, markterschütternden Bewegungen. Die Geldpolitik der Zentralbanken verbleibt im Rahmen der erwarteten Parameter.",
+      "time": "Heute, 20:59",
+      "timestamp": 1795982403.3744528,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -288,7 +266,7 @@
       "opis": "Beim Dienstleister drEryk gab es einen unberechtigten Zugriff auf Systeme, wodurch unter anderem die eRegistrierung abgeschaltet wurde. Betroffene Arztpraxen müssen prüfen, ob sensible Patientendaten wie Identifikationsnummern abgeflossen sind.",
       "time": "Heute, 19:58",
       "timestamp": 1795978720.7400827,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/atak-na-dostawce-oprogramowania-medycznego-co-musi-zrobic-placowka-ktorej-dane-przetwarza-ktoś-inny"
     },
     {
@@ -299,7 +277,7 @@
       "opis": "Ukraińskie ataki na rosyjskie rafinerie doprowadziły do braków paliwa na stacjach w Petersburgu, co zwiększa napięcia w regionie. W Polsce sytuacja pozostaje stabilna i nie ma bezpośredniego zagrożenia dla kraju.",
       "time": "Heute, 19:58",
       "timestamp": 1795978720.7400866,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/swiat/news-w-petersburgu-wyschly-dystrybutory-ukrainskie-uderzenia-spar,nIdn,1028183"
     },
     {
@@ -521,17 +499,6 @@
       "timestamp": 1795914988.990307,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/pogoda/news-silny-mroz-i-zamiecie-sniezne-ostrzezenia-imgw-dla-czterech-,nIdn,1028091"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Starke Schwankungen an den internationalen Börsen",
-      "opis": "Der US-amerikanische Index S&P 500 verzeichnete zuletzt erhebliche Kursbewegungen mit starken Verlusten und anschließenden Erholungsphasen. Marktbeobachter werten die aktuellen Entwicklungen als anhaltende Unsicherheit an den globalen Finanzmärkten.",
-      "time": "Heute, 19:57",
-      "timestamp": 1795892306.2197838,
-      "is_new": false,
-      "link": "https://www.bankier.pl/wiadomosc/Wall-Street-podzielone-Co-robic-nie-wie-nawet-legenda-The-Big-Short-9236515.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
     }
   ]
 }
