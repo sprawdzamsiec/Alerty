@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 00:49",
-  "next_update": "~01:10",
+  "updated_at": "29.11.2026, 02:15",
+  "next_update": "~03:10",
   "PL": [
     {
       "cat": "advice",
@@ -11,7 +11,7 @@
       "opis": "W Polsce wydano ostrzeżenia przed mrozem do -17 stopni i zawiejami, więc sprawdź stan techniczny samochodu i instalacji grzewczych. Unikaj podróży w regionach objętych najtrudniejszymi warunkami zimowymi.",
       "time": "Dzisiaj, 00:49",
       "timestamp": 1795909795.1846812,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +22,7 @@
       "opis": "W Niemczech urzędowe statystyki potwierdzają gwałtowny, roczny wzrost cen podzespołów komputerowych o ponad 40 procent. Warto odkupić lub zabezpieczyć potrzebny sprzęt magazynowy z wyprzedzeniem.",
       "time": "Dzisiaj, 00:49",
       "timestamp": 1795909795.184687,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/verbraucherpreise-festplatten-kosten-40-8-prozent-mehr-as-vor-einem-jahr-2611-215776.html"
     },
     {
@@ -255,20 +255,31 @@
       "timestamp": 1795846059.0554633,
       "is_new": false,
       "link": "https://tvn24.pl/polska/liderka-afd-alice-weidel-o-wojnie-w-ukrainie-i-wiktorze-janukowyczu-radoslaw-sikorski-dementuje-st9361047"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[UE] Rosyjskie ataki na żeglugę czarnomorską",
-      "opis": "W listopadzie Rosja po raz pierwszy na dużą skalę uderzyła w statki zmierzające do ukraińskich portów na wodach terytorialnych Rumunii należącej do NATO. Sytuacja na czarnym morzu wymaga stałego monitorowania ze względu na eskalację napięć w regionie.",
-      "time": "Dzisiaj, 00:56",
-      "timestamp": 1795823841.4453113,
-      "is_new": false,
-      "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/gra-w-statki-rozszerzenie-rosyjskiej-kampanii-przeg-zegludze"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "📌",
+      "tytul": "[DE] Hinweise auf gesundheitliche Probleme durch neue Displays",
+      "opis": "Nach dem Umstieg auf OLED-Bildschirme beim neuen Macbook Pro klagen Nutzer in Onlineforen vermehrt über Kopfschmerzen und Schwindel. Betroffene sollten die Helligkeit anpassen oder Pausen einlegen, um die Beschwerden zu verringern.",
+      "time": "Heute, 02:15",
+      "timestamp": 1795914988.9903064,
+      "is_new": true,
+      "link": "https://www.golem.de/news/neues-macbook-pro-loest-apples-oled-display-kopfschmerzen-aus-2611-215779.html"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Wetterwarnungen vor Frost und Schneeverwehungen",
+      "opis": "In vier polnischen Woiwodschaften wurden amtliche Warnungen vor starkem Frost und Schneeverwehungen herausgegeben. Bitte prüfen Sie lokale Wetterberichte und passen Sie Ihre Reisepläne an.",
+      "time": "Heute, 02:15",
+      "timestamp": 1795914988.990307,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/pogoda/news-silny-mroz-i-zamiecie-sniezne-ostrzezenia-imgw-dla-czterech-,nIdn,1028091"
+    },
     {
       "cat": "market",
       "cat_label": "📈 Börse & ETFs",
