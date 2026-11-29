@@ -1,8 +1,30 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 10:57",
-  "next_update": "~11:10",
+  "updated_at": "29.11.2026, 11:57",
+  "next_update": "~12:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🏥",
+      "tytul": "[PL] Atak na dostawcę oprogramowania medycznego",
+      "opis": "W Polsce firma drEryk poinformowała o nieuprawnionym dostępie do swoich systemów i wyłączeniu eRejestracji. Jeśli korzystasz z tej przychodni, sprawdź komunikaty placówki i monitoruj swoje dane.",
+      "time": "Dzisiaj, 11:57",
+      "timestamp": 1795949861.8592353,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Planowane wprowadzenie elektronicznej karty pacjenta",
+      "opis": "Polskie Ministerstwo Zdrowia skierowało do konsultacji projekt rozporządzenia wprowadzający elektroniczną kartę pacjenta z najważniejszymi danymi medycznymi. Nowe rozwiązanie ma usprawnić dostęp do historii leczenia w placówkach medycznych.",
+      "time": "Dzisiaj, 11:57",
+      "timestamp": 1795949861.8592463,
+      "is_new": true,
+      "link": "https://www.bankier.pl/wiadomosc/Po-e-recepcie-czas-na-karte-pacjenta-Polska-rozbudowuje-system-e-zdrowia-9235214.html"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +33,7 @@
       "opis": "W Polsce obowiązują zaostrzone przepisy i kary dla kierowców na przejazdach kolejowych. Zachowaj szczególną ostrożność i bezwzględnie zatrzymuj się przed znakami stop.",
       "time": "Dzisiaj, 10:57",
       "timestamp": 1795946280.3820317,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +44,7 @@
       "opis": "W Austrii 69-mężczyzna został oszukany metodą na fałszywego pracownika banku i ograbiony przy bankomacie. Nigdy nie wypłacaj pieniędzy na polecenie nieznanych osób kontaktujących się telefonicznie.",
       "time": "Dzisiaj, 10:57",
       "timestamp": 1795946280.382037,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/wien-floridsdorf-falscher-bankanruf-raub-bankomat/?pk_campaign=feed&pk_kwd=wien-floridsdorf-falscher-bankanruf-raub-bankomat"
     },
     {
@@ -33,7 +55,7 @@
       "opis": "W Niemczech do końca roku niemal jedna trzecia stron internetowych opartych na WordPressie straci oficjalne wsparcie dla języka PHP. Warto zaktualizować wersję oprogramowania na swoich stronach, aby uniknąć luk w zabezpieczeniach.",
       "time": "Dzisiaj, 10:57",
       "timestamp": 1795946280.3820407,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/websicherheit-an-silvester-verlieren- viele-wordpress-sites-php-support-2611-215784.html"
     },
     {
@@ -44,7 +66,7 @@
       "opis": "W Polsce setki milionów złotych dla Polskiej Agencji Żeglugi Powietrznej pozostają zablokowane z powodu międzynarodowego sporu prawnego. Rząd przygotował specjalny projekt ustawy, aby zapewnić ciągłość działania agencji i uniknąć problemów w ruchu lotniczym.",
       "time": "Dzisiaj, 10:57",
       "timestamp": 1795946280.3820417,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/setki-milionow-dla-pazp-wstrzymane-przez-spor-o-szczepionki-agencja-wzieta-za-zakladnika-st9363022?source=rss"
     },
     {
@@ -244,42 +266,42 @@
       "timestamp": 1795866876.858244,
       "is_new": false,
       "link": "https://www.golem.de/news/einschraenkungen-bei-t-online-mail-telekom-blockiert-imap-und-pop3-zugriffe-aus-dem-ausland-2611-215740.html"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "💬",
-      "tytul": "[DE] Nowe zabezpieczenia przed podglądaniem ekranu w Signal",
-      "opis": "Komunikator Signal wprowadził standardową blokadę wykonywania zrzutów ekranu w odpowiedzi na zagrożenia ze strony asystentów opartych na sztucznej inteligencji. Sprawdź ustawienia swojej aplikacji na telefonie.",
-      "time": "Dzisiaj, 11:56",
-      "timestamp": 1795863413.0094352,
-      "is_new": false,
-      "link": "https://www.heise.de/news/KI-Agenten-im-Betriebssystem-Datenschuetzer-schlagen-Alarm-wegen-Ueberwachung-11541373.html"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[UE] Operacje wpływające na presję migracyjną w Europie",
-      "opis": "Służby ostrzegają przed aktywnością sieci dezinformacyjnych w Afryce Północnej, które celowo rozpowszechniają fałszywe informacje o procedurach azylowych. Działania te mają na celu destabilizację sytuacji na południowych granicach Unii Europejskiej.",
-      "time": "Dzisiaj, 11:56",
-      "timestamp": 1795863413.0094385,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/to-moze-byc-kolejna-bron-kremla-przeciw-europie-stawka-presja-migracyjna"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Utrudnienia po obfitych opadach śniegu",
-      "opis": "Południowa Polska zmaga się z trudnymi warunkami pogodowymi i intensywnymi śnieżycami, które powodują lokalne utrudnienia. Kierujący pojazdami powinni zachować szczególną ostrożność na trasach wyjazdowych.",
-      "time": "Dzisiaj, 10:56",
-      "timestamp": 1795859849.9282923,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-28-listopada-2026-roku-st9362074?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "💻",
+      "tytul": "[DE] Veraltete Software-Versionen bei WordPress-Websites",
+      "opis": "Knapp ein Drittel aller WordPress-Websites nutzt veraltetes PHP ohne offiziellen Support. Betroffene Webseitenbetreiber sollten dringend auf eine unterstützte Version aktualisieren, um Sicherheitsrisiken zu vermeiden.",
+      "time": "Heute, 11:57",
+      "timestamp": 1795949873.8369272,
+      "is_new": true,
+      "link": "https://www.golem.de/news/websicherheit-an-silvester-verlieren-viele-wordpress-sites-php-support-2611-215784.html"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[EU] Neue Obergrenze für den Import chinesischer Hybridautos",
+      "opis": "Die Europäische Kommission hat eine verbindliche Verordnung erlassen, die den Import von Hybridfahrzeugen aus China ab Dezember auf knapp 192.000 Einheiten für einen Zeitraum von 200 Tagen limitiert. Damit soll der europäische Automobilmarkt vor plötzlichen Marktverzerrungen geschützt werden.",
+      "time": "Heute, 11:57",
+      "timestamp": 1795949873.8369288,
+      "is_new": true,
+      "link": "https://www.bankier.pl/wiadomosc/UE-ogranicza-import-chinskich-hybryd-Jest-konkretny-limit-na-200-dni-9234403.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Warnung vor kombinierten Cyberangriffen auf Infrastruktur",
+      "opis": "Experten warnen auf einem europäischen Kongress vor potenziellen gleichzeitigen Cyberangriffen und physischen Sabotageakten auf kritische Energiesysteme. Die Sicherheitsbehörden beobachten die Lage an den Grenzen und in der Versorgung, es besteht jedoch aktuell keine akute Panik.",
+      "time": "Heute, 11:57",
+      "timestamp": 1795949873.83693,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-sabotaz-i-dezinformacja-eksperci-o-slabosciach-systemow-ot"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -288,7 +310,7 @@
       "opis": "Das britische Ministerium für Arbeit und Pensionen musste nach einem Cyberangriff seine Online-Dienste vorübergehend abschalten. Nutzer sollten behördliche Online-Portale vorerst meiden und offizielle Mitteilungen beachten.",
       "time": "Heute, 10:57",
       "timestamp": 1795946286.2801948,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/wielka-brytania-cyberatak-na-departament-pracy-i-emerytur-st9363073?source=rss"
     },
     {
@@ -299,7 +321,7 @@
       "opis": "In Polen gelten verschärfte gesetzliche Verkehrsregeln an Bahnübergängen zur Erhöhung der Sicherheit von Autofahrern. Verkehrsteilnehmer sollten sich strikt an die neuen Vorfahrts- und Haltevorgaben an Gleisen halten.",
       "time": "Heute, 10:57",
       "timestamp": 1795946286.2801964,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/nadkomisarz-zbigniew-korytnicki-o-nowych-przepisach-drogowych-dotyczacych-przejazdow-kolejowych-st9363118?source=rss"
     },
     {
@@ -466,61 +488,6 @@
       "timestamp": 1795866883.4397693,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "💬",
-      "tytul": "[DE] Signal blockiert Screenshots zum Schutz vor KI-Spionage",
-      "opis": "Der Messenger Signal blockiert nun standardmäßig Screenshots, um Datenabfluss durch Betriebssystem-KI zu verhindern. Aktualisieren Sie die App auf die neueste Version, um von diesem Schutz zu profitieren.",
-      "time": "Heute, 11:56",
-      "timestamp": 1795863419.775297,
-      "is_new": false,
-      "link": "https://www.heise.de/news/KI-Agenten-im-Betriebssystem-Datenschuetzer-schlagen-Alarm-wegen-Ueberwachung-11541373.html"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[DE] Statistisches Bundesamt meldet starke Preissteigerungen bei Speichermedien",
-      "opis": "Amtlichen Zahlen zufolge kosten Festplatten in Deutschland aktuell rund 40 Prozent mehr als im Vorjahr. Berücksichtigen Sie diese Preisentwicklung bei eventuellen Neuanschaffungen für Ihren Heim-PC.",
-      "time": "Heute, 11:56",
-      "timestamp": 1795863419.7752979,
-      "is_new": false,
-      "link": "https://www.golem.de/news/verbraucherpreise-festplatten-kosten-40-8-prozent-mehr-als-vor-einem-jahr-2611-215776.html"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Poważny incydent kolejowy w Katowicach",
-      "opis": "W Katowicach doszło do niebezpiecznej sytuacji, w której dwa pociągi znalazły się na jednym torze. Podróżni korzystający z połączeń kolejowych powinni na bieżąco sprawdzać komunikaty przewoźników o utrudnieniach.",
-      "time": "Heute, 11:56",
-      "timestamp": 1795863419.775298,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/slaskie/news-dwa-pociagi-na-jednym-torze-chwile-grozy-w-katowicach"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[EU] Warnung vor gezielten Desinformationskampagnen zu Migrationsfragen",
-      "opis": "Es wird vor organisierten Kampagnen gewarnt, die über soziale Netzwerke falsche Informationen zu Asylverfahren verbreiten. Nutzen Sie ausschließlich offizielle Behördenkanäle als Informationsquelle.",
-      "time": "Heute, 11:56",
-      "timestamp": 1795863419.775301,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/to-moze-byc-kolejna-bron-kremla-przeciw-europie-stawka-presja-migracyjna"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "💻",
-      "tytul": "[DE] Linux Kernel und Standardsoftware: Sicherheitsupdates verfügbar",
-      "opis": "Für den Linux-Kernel sowie weitere verbreitete Programmierumgebungen wurden mehrere Sicherheitslücken gemeldet, die Angreifer für Systemabstürze oder das Ausführen von Schadcode ausnutzen könnten. Aktualisieren Sie Ihre Betriebssysteme und betroffenen Softwarepakete umgehend über die offiziellen Update-Kanäle.",
-      "time": "Heute, 10:56",
-      "timestamp": 1795859855.8861434,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852"
     }
   ]
 }
