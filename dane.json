@@ -1,8 +1,52 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 09:56",
-  "next_update": "~10:10",
+  "updated_at": "29.11.2026, 10:57",
+  "next_update": "~11:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🚗",
+      "tytul": "[PL] Nowe przepisy na przejazdach kolejowych",
+      "opis": "W Polsce obowiązują zaostrzone przepisy i kary dla kierowców na przejazdach kolejowych. Zachowaj szczególną ostrożność i bezwzględnie zatrzymuj się przed znakami stop.",
+      "time": "Dzisiaj, 10:57",
+      "timestamp": 1795946280.3820317,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[AT] Oszustwo finansowe metodą na fałszywy telefon z banku",
+      "opis": "W Austrii 69-mężczyzna został oszukany metodą na fałszywego pracownika banku i ograbiony przy bankomacie. Nigdy nie wypłacaj pieniędzy na polecenie nieznanych osób kontaktujących się telefonicznie.",
+      "time": "Dzisiaj, 10:57",
+      "timestamp": 1795946280.382037,
+      "is_new": true,
+      "link": "https://www.mimikama.org/wien-floridsdorf-falscher-bankanruf-raub-bankomat/?pk_campaign=feed&pk_kwd=wien-floridsdorf-falscher-bankanruf-raub-bankomat"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "💻",
+      "tytul": "[DE] Koniec wsparcia dla PHP w witrynach WordPress",
+      "opis": "W Niemczech do końca roku niemal jedna trzecia stron internetowych opartych na WordPressie straci oficjalne wsparcie dla języka PHP. Warto zaktualizować wersję oprogramowania na swoich stronach, aby uniknąć luk w zabezpieczeniach.",
+      "time": "Dzisiaj, 10:57",
+      "timestamp": 1795946280.3820407,
+      "is_new": true,
+      "link": "https://www.golem.de/news/websicherheit-an-silvester-verlieren- viele-wordpress-sites-php-support-2611-215784.html"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Zamrożone środki dla agencji żeglugi",
+      "opis": "W Polsce setki milionów złotych dla Polskiej Agencji Żeglugi Powietrznej pozostają zablokowane z powodu międzynarodowego sporu prawnego. Rząd przygotował specjalny projekt ustawy, aby zapewnić ciągłość działania agencji i uniknąć problemów w ruchu lotniczym.",
+      "time": "Dzisiaj, 10:57",
+      "timestamp": 1795946280.3820417,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/setki-milionow-dla-pazp-wstrzymane-przez-spor-o-szczepionki-agencja-wzieta-za-zakladnika-st9363022?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +55,7 @@
       "opis": "W Wielkiej Brytanii doszło do poważnego cyberataku na Departament Pracy i Emerytur, przez co musiano wyłączyć usługi online. Służby badają incydent i apelują o ostrożność przy korzystaniu z cyfrowych usług publicznych.",
       "time": "Dzisiaj, 09:56",
       "timestamp": 1795942636.410349,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/wielka-brytania-cyberatak-na-departament-pracy-i-emerytur-st9363073?source=rss"
     },
     {
@@ -233,31 +277,31 @@
       "timestamp": 1795859849.9282923,
       "is_new": false,
       "link": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-28-listopada-2026-roku-st9362074?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "🍎",
-      "tytul": "[UE] Spór prawny OpenAI i Apple",
-      "opis": "Amerykańskie spółki OpenAI oraz Apple wymieniły się wzajemnymi zarzutami dotyczącymi kradzieży tajemnic handlowych i technologii. Użytkownicy urządzeń firmy Apple powinni regularnie instalować oficjalne aktualizacje systemowe iOS.",
-      "time": "Dzisiaj, 09:57",
-      "timestamp": 1795856254.4280803,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/openai-pozywa-apple-oskarza-producenta-iphone-a-o-kradziez-tajemnic-handlowych-st9362127?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[USA] Skutki potężnej burzy w Ameryce",
-      "opis": "Wschodnie stany USA sprzątają po gwałtownej burzy, która pozbawiła prądu setki tysięcy domów. Sytuacja nie wpływa bezpośrednio na sieć energetyczną w Europie.",
-      "time": "Dzisiaj, 09:57",
-      "timestamp": 1795856254.4280815,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/swiat/sprzataja-po-poteznej-burzy-tysiace-domow-wciaz-bez-pradu-st9362081?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[EU] Cyberangriff auf britdischen Sozialdepartement",
+      "opis": "Das britische Ministerium für Arbeit und Pensionen musste nach einem Cyberangriff seine Online-Dienste vorübergehend abschalten. Nutzer sollten behördliche Online-Portale vorerst meiden und offizielle Mitteilungen beachten.",
+      "time": "Heute, 10:57",
+      "timestamp": 1795946286.2801948,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/wielka-brytania-cyberatak-na-departament-pracy-i-emerytur-st9363073?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Neue Vorschriften für Bahnübergänge",
+      "opis": "In Polen gelten verschärfte gesetzliche Verkehrsregeln an Bahnübergängen zur Erhöhung der Sicherheit von Autofahrern. Verkehrsteilnehmer sollten sich strikt an die neuen Vorfahrts- und Haltevorgaben an Gleisen halten.",
+      "time": "Heute, 10:57",
+      "timestamp": 1795946286.2801964,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/nadkomisarz-zbigniew-korytnicki-o-nowych-przepisach-drogowych-dotyczacych-przejazdow-kolejowych-st9363118?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
@@ -477,50 +521,6 @@
       "timestamp": 1795859855.8861434,
       "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Zerschlagung einer internationalen Bande für illegalen Medikamentenhandel",
-      "opis": "Das polnische Cyber-Polizeipräsidium hat eine Gruppe festgenommen, die verschlüsselte Dienste für den illegalen Vertrieb von Dopingmitteln nutzte. Seien Sie vorsichtig beim Online-Kauf von vermeintlichen Nahrungsergänzungsmitteln oder Medikamenten von unbekannten Anbietern.",
-      "time": "Heute, 09:57",
-      "timestamp": 1795856260.7612412,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/nielegalny-handel-sterydami-cbzc-rozbilo-miedzynarodowa-grupe"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Korruptionsverfahren bei Aufenthaltsgenehmigungen in Niederschlesien",
-      "opis": "Die polnischen Behörden haben mehrere Amtsträger im Zusammenhang mit Korruption bei der Legalisierung von Ausländeraufenthalten festgenommen. Betroffene Personen sollten offizielle behördliche Mitteilungen beachten und keine Vermittler für Visumangelegenheiten nutzen.",
-      "time": "Heute, 09:57",
-      "timestamp": 1795856260.761243,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/wroclaw/news-urzednicy-z-zarzutami-w-t-korupcja-przy-legalizacji-pobytu,nIdn,1028043"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[PL] Stabile Kraftstoffpreise zum Monatsbeginn",
-      "opis": "Analysten prognostizieren für die kommenden Tage stabile oder leicht rückläufige Kraftstoffpreise an den Tankstellen trotz anhaltender Marktschwankungen beim Rohöl. Anleger und Autofahrer können ihre Ausgaben entsprechend ohne kurzfristige Schocks planen.",
-      "time": "Heute, 09:57",
-      "timestamp": 1795856260.761244,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/ceny-na-stacjach-powinny-stopniowo-spadac-prognozy-na-poczatek-grudzien-st9362111"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Ausweitung militärischer Zwischenfälle im Schwarzen Meer",
-      "opis": "In den Hoheitsgewässern des NATO-Partners Rumänien ist es zu verstärkten Angriffen auf zivile Frachtschiffe gekommen. Trotz dieser Spannungen an der Schwarzmeer-Grenze besteht für mitteleuropäische Bürger keine unmittelbare physische Gefahr.",
-      "time": "Heute, 09:57",
-      "timestamp": 1795856260.7612453,
-      "is_new": false,
-      "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/gra-w-statki-rozszerzenie-rosyjskiej-kampanii-przeciw-zegludze"
     }
   ]
 }
