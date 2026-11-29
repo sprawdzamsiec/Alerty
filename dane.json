@@ -1,8 +1,19 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 03:56",
-  "next_update": "~04:10",
+  "updated_at": "29.11.2026, 05:00",
+  "next_update": "~06:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Odwołany alert RCB na Lubelszczyźnie",
+      "opis": "W Polsce Rządowe Centrum Bezpieczeństwa wydało, a następnie po kilkunastu minutach odwołało alert dla województwa lubelskiego związany z sytuacją za naszą wschodnią granicą. Obecnie sytuacja w regionie jest spokojna i nie ma bezpośredniego zagrożenia.",
+      "time": "Dzisiaj, 05:00",
+      "timestamp": 1795924874.8729541,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/alert-rcb-dla-wojewodztwa-lubelskiego-atak-na-ukraine-i-podniesiona-gotowosc-st9362962?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -587,17 +598,6 @@
       "timestamp": 1795838475.4209538,
       "is_new": false,
       "link": "https://tvn24.pl/biznes"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[EU] Falschbehauptungen über politische Umbrüche",
-      "opis": "Es kursieren verharmlosende Darstellungen über historische Regierungswechsel in Osteuropa, die von offiziellen Stellen als russische Propaganda zurückgewiesen wurden. Nutzen Sie ausschliesslich verifizierte Nachrichtenquellen zur Orientierung.",
-      "time": "Heute, 03:57",
-      "timestamp": 1795834701.4864645,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/liderka-afd-alice-weidel-o-wojnie-w-ukrainie-i-wiktorze-janukowyczu-radoslaw-sikorski-dementuje-st9361047?source=rss"
     }
   ]
 }
