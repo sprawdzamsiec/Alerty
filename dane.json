@@ -1,8 +1,30 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 12:55",
-  "next_update": "~13:10",
+  "updated_at": "29.11.2026, 14:04",
+  "next_update": "~15:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "💬",
+      "tytul": "[DE] Przejęcie konta na komunikatorze",
+      "opis": "W Niemczech przestępcy wykorzystali skradzione konto WhatsApp należące do znajomej, aby wyłudzić pieniądze na zakup laptopa. Zawsze potwierdzaj takie prośby osobiście lub dzwoniąc na znany numer telefonu.",
+      "time": "Dzisiaj, 14:04",
+      "timestamp": 1795957495.1940646,
+      "is_new": true,
+      "link": "https://www.mimikama.org/whatsapp-betrug-bonn-laptop-geld-freundin/?pk_campaign=feed&pk_kwd=whatsapp-betrug-bonn-laptop-geld-freundin"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Zagrożenia dla systemów przemysłowych",
+      "opis": "W Polsce eksperci ostrzegają przed rosnącym ryzykiem jednoczesnych cyberataków i sabotażu wymierzonych w instalacje energetyczne. Operatorzy infrastruktury krytycznej wdrażają dodatkowe środki ostrożności.",
+      "time": "Dzisiaj, 14:04",
+      "timestamp": 1795957495.194068,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpiecze24/cyberataki/cyberatak-sabotaz-i-dezinformacja-eksperci-o-slabosciach-systemow-ot"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Żywność i awarie",
@@ -11,7 +33,7 @@
       "opis": "Władze w Belgii wstrzymały nielegalną budowę nowego centrum danych firmy Google, mimo że stan surowy budynku był już gotowy. Służby nadzoru budowlanego interweniowały z powodu braku wymaganych zezwoleń środowiskowych.",
       "time": "Dzisiaj, 12:55",
       "timestamp": 1795953337.7406418,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/rechenzentrum-behoerden-stoppen-ungenehmigten-google-neubau-2611-215786.html"
     },
     {
@@ -259,6 +281,28 @@
   ],
   "DE": [
     {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[DE] Betrugsmasche über kompromittierte WhatsApp-Konten",
+      "opis": "Kriminelle übernehmen WhatsApp-Profile von Bekannten, um von Freunden finanzielle Hilfen zu erfordern. Bei ungewöhnlichen Geldforderungen über Messenger-Dienste sollte die Person immer telefonisch über eine bekannte Nummer kontaktiert werden.",
+      "time": "Heute, 14:04",
+      "timestamp": 1795957500.3020647,
+      "is_new": true,
+      "link": "https://www.mimikama.org/whatsapp-betrug-bonn-laptop-geld-freundin/?pk_campaign=feed&pk_kwd=whatsapp-betrug-bonn-laptop-geld-freundin"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Rządowe Centrum Bezpieczeństwa ostrzega przed sytuacją",
+      "opis": "Das polnische Rządowe Centrum Bezpieczeństwa hat im Zusammenhang mit aktuellen Angriffen in der Ukraine Warnungen ausgegeben. Bürger in den betroffenen Regionen werden gebeten, offizielle Verlautbarungen zu beachten.",
+      "time": "Heute, 14:04",
+      "timestamp": 1795957500.3020656,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/lublin/news-atak-rosji-na-ukraine-rzadowe-centrum-bezpieczenstwa-zaalarm,nIdn,1028129"
+    },
+    {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
       "ikona": "⚡",
@@ -266,7 +310,7 @@
       "opis": "In Radom in Polen kämpfen Einsatzkräfte seit mehreren Stunden gegen einen heftigen Brand in einer großen Halle. Die Bevölkerung in der Region wird zu Vorsicht aufgerufen.",
       "time": "Heute, 12:55",
       "timestamp": 1795953342.4033651,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/warszawa/news-potezny-pogzar-hali-w-radomiu-strazacy-walcza-z-ogniem-juz-ki,nIdn,1028142"
     },
     {
@@ -277,7 +321,7 @@
       "opis": "Der mit der Familie des US-Präsidenten verbundene Kryptotoken verlor innerhalb einer Nacht rund die Hälfte seines Wertes. Die internationalen Märkte zeigen sich davon weitgehend unbeeindruckt, während Anleger rechtliche Schritte einleiten.",
       "time": "Heute, 12:55",
       "timestamp": 1795953342.403366,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/token-world-liberty-financial-stracil-polowe-wartosci-w-jedna-noc-spolke-wspiera-rodzina-trumpa-st9363273"
     },
     {
