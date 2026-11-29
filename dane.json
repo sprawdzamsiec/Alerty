@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 02:15",
-  "next_update": "~03:10",
+  "updated_at": "29.11.2026, 03:56",
+  "next_update": "~04:10",
   "PL": [
     {
       "cat": "advice",
@@ -266,7 +266,7 @@
       "opis": "Nach dem Umstieg auf OLED-Bildschirme beim neuen Macbook Pro klagen Nutzer in Onlineforen vermehrt über Kopfschmerzen und Schwindel. Betroffene sollten die Helligkeit anpassen oder Pausen einlegen, um die Beschwerden zu verringern.",
       "time": "Heute, 02:15",
       "timestamp": 1795914988.9903064,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/neues-macbook-pro-loest-apples-oled-display-kopfschmerzen-aus-2611-215779.html"
     },
     {
@@ -277,7 +277,7 @@
       "opis": "In vier polnischen Woiwodschaften wurden amtliche Warnungen vor starkem Frost und Schneeverwehungen herausgegeben. Bitte prüfen Sie lokale Wetterberichte und passen Sie Ihre Reisepläne an.",
       "time": "Heute, 02:15",
       "timestamp": 1795914988.990307,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/pogoda/news-silny-mroz-i-zamiecie-sniezne-ostrzezenia-imgw-dla-czterech-,nIdn,1028091"
     },
     {
