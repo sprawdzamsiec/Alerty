@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "updated_at": "29.11.2026, 15:11",
-  "next_update": "~16:10",
+  "updated_at": "29.11.2026, 16:52",
+  "next_update": "~17:10",
   "PL": [
     {
       "cat": "advice",
@@ -11,7 +11,7 @@
       "opis": "Przypomnij nastolatkom, że dostanie wiadomości z prośbą o pożyczkę pieniędzy od rzekomego kolegi lub rodziny na WhatsAppie wymaga zawsze osobnego sprawdzenia. Uczul dzieci, by nigdy nie klikały w podejrzane linki wysyłane nawet przez znane im osoby.",
       "time": "Dzisiaj, 15:11",
       "timestamp": 1795961534.066298,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +22,7 @@
       "opis": "Wprowadzono zapowiedzi trzech nowych modeli urządzeń Apple planowanych na początek 2027 roku. Aktualnie brak nowych krytycznych aktualizacji bezpieczeństwa dla domowego sprzętu mobilnego.",
       "time": "Dzisiaj, 15:11",
       "timestamp": 1795961534.066304,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/iphone-18-18e-und-air-2-gleich-drei-neue-iphones-stehen-in-den-startloechern-2611-215790.html"
     },
     {
@@ -33,7 +33,7 @@
       "opis": "Austriacki minister edukacji zapowiedział wprowadzenie całkowitego zakazu używania okularów z funkcją nagrywania w szkołach od 2027 roku. Nowe przepisy mają chronić prywatność uczniów przed potajemnym rejestrowaniem lekcji.",
       "time": "Dzisiaj, 15:11",
       "timestamp": 1795961534.0663064,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/datenschutz-smart-glasses-sollen-in-oesterreichs-schulen-verboten-werden-2611-215789.html"
     },
     {
@@ -44,7 +44,7 @@
       "opis": "Prezydent Polski zawetował ustawę dotyczącą kluczowych zmian w systemie podatkowym. Decyzja ta wywołała szeroką debatę polityczną i prawną wśród parlamentarzystów.",
       "time": "Dzisiaj, 15:11",
       "timestamp": 1795961534.0663068,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/prezydent-karol-nawrocki-zawetowal-ustawe-dotyczaca-zmian-w-podatkach-komentarze-politykow-st9363284?source=rss"
     },
     {
@@ -270,6 +270,28 @@
   ],
   "DE": [
     {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[EU] Geplante Neuregelung für Hybridfahrzeuge",
+      "opis": "Die Europäische Kommission schlägt vor, neue Berechnungsregeln für die CO2-Emissionen bestimmter Plug-in-Hybridfahrzeuge auf den 1. Januar 2030 zu verschieben. Dies betrifft Autos, die rein elektrisch mindestens 80 Kilometer weit fahren können.",
+      "time": "Heute, 16:52",
+      "timestamp": 1795967567.1694438,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/nowe-zasady-obliczania-emisji-co2-dla-producentow-samochodow-hybrydowych-komisja-europejska-proponuje-odroczenie-st9363401?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[US] Größte Bankenpleite seit zwei Jahren in den USA",
+      "opis": "Der US-Bankenregulator hat die Schließung des sechs Milliarden Dollar schweren Instituts United Fidelity angekündigt. Dies stellt die größte derartige Bankenpleite in den Vereinigten Staaten seit mehr als zwei Jahren dar.",
+      "time": "Heute, 16:52",
+      "timestamp": 1795967567.169444,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529?source=rss"
+    },
+    {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
       "ikona": "⚡",
@@ -277,7 +299,7 @@
       "opis": "In Polen sind wegen eines langjährigen Rechtsstreits über Impfstoffe rund 600 Millionen Złoty für die Flugsicherungsagentur blockiert. Die Regierung hat ein neues Gesetz vorbereitet, um die finanzielle Liquidität der Agentur zu sichern.",
       "time": "Heute, 15:11",
       "timestamp": 1795961538.7799504,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/setki-milionow-dla-pazp-wstrzymane-przez-spor-o-szczepionki-agencja-wzieta-za-zakladnika-st9363022?source=rss"
     },
     {
@@ -288,7 +310,7 @@
       "opis": "In sozialen Netzwerken kursieren alte oder manipulierte Aufnahmen angeblicher Militärkonvois, die fälschlicherweise als aktuelle Offensiven dargestellt werden. Solche Inhalte sollten vor dem Teilen immer durch seriöse Nachrichtenquellen überprüft werden.",
       "time": "Heute, 15:11",
       "timestamp": 1795961538.7799532,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/to-nie-sceny-filmowe-z-new-mad-maxa-a-co-st9360508?source=rss"
     },
     {
@@ -433,17 +455,6 @@
       "timestamp": 1795884929.4149647,
       "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/to-moze-byc-kolejna-bron-kremla-przeciw-europie-stawka-presja-migracionna"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Keine Pflichtimpfungen gegen HPV ab Januar",
-      "opis": "Entgegen vorheriger Planungen wird es in Polen ab Januar keine allgemeine Pflichtimpfung gegen humane Papillomviren (HPV) geben. Die Entscheidung ändert jedoch nichts an der generellen Empfehlung und Verfügbarkeit der Impfstoffe im Gesundheitssystem.",
-      "time": "Heute, 16:00",
-      "timestamp": 1795878047.1225102,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-nie-bedzie-obowiazku-szczepien-przeciw-hpv-od-stycznia,nIdn,1028080"
     }
   ]
 }
