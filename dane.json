@@ -1,8 +1,63 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 07:23",
-  "next_update": "~08:10",
+  "updated_at": "30.11.2026, 09:52",
+  "next_update": "~10:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🔐",
+      "tytul": "[DE] Cyberatak na menedżer haseł pCloud Pass",
+      "opis": "Użytkownicy w Niemczech otrzymali powiadomienia o nowych logowaniach z nieznanych urządzeń. Zmień natychmiast swoje główne hasło i włącz weryfikację dwuetapową.",
+      "time": "Dzisiaj, 09:52",
+      "timestamp": 1796028752.0801032,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "💳",
+      "tytul": "[PL] Rozbita grupa oszustów wyłudzających pieniądze",
+      "opis": "W Polsce zatrzymano nastolatka kierującego gangiem oszustw na kod BLIK i fałszywe towary. Zawsze dokładnie weryfikuj sprzedawców w portalach ogłoszeniowych przed dokonaniem płatności.",
+      "time": "Dzisiaj, 09:52",
+      "timestamp": 1796028752.0801036,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[PL] Wyciek danych z systemu MedicalData w Gdyni",
+      "opis": "Baza Pogotowia Ratunkowego w Gdyni zawierająca dane ponad 300 tysięcy pacjentów mogła zostać wykradziona. Trwa weryfikacja skali zagrożenia i dotkniętych osób.",
+      "time": "Dzisiaj, 09:52",
+      "timestamp": 1796028752.0801075,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Nowe zasady segregacji odpadów organicznych",
+      "opis": "W Polsce weszły w życie zmienione przepisy dotyczące wyrzucania bioodpadów. Sprawdź lokalny regulamin utrzymania czystości, aby poprawnie sortować śmieci i unikać kar.",
+      "time": "Dzisiaj, 09:52",
+      "timestamp": 1796028752.0801105,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-nowe-zasady-wyrzucania-bioodpadow-zmiany-juz-od-1-grudnia,nIdn,1028205"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[PL] Główny Urząd Statystyczny publikuje dane o inflacji",
+      "opis": "W Polsce roczna inflacja w listopadzie wyniosła 3,1 procent, co oznacza spadek w porównaniu do 3,5 procent w październiku. Odczyt ten pokazuje stabilizację tempa wzrostu cen towarów i usług konsumpcyjnych.",
+      "time": "Dzisiaj, 09:52",
+      "timestamp": 1796028752.080111,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-listopadzie-2026-roku-szybki-szacunek-glownego-urzedu-statystycznego-st9363720?source=rss"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Żywność i awarie",
@@ -266,20 +321,97 @@
       "timestamp": 1795942636.410349,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/wielka-brytania-cyberatak-na-departament-pracy-i-emerytur-st9363073?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[DE] Rozbudowa niemieckiej obrony powietrznej",
-      "opis": "Niemcy kontynuują proces modernizacji i wzmacniania swojej naziemnej obrony powietrznej z wykorzystaniem systemów obronnych. Sytuacja militarna w regionie Europy pozostaje pod stałą, spokojną obserwacją służb sojuszniczych.",
-      "time": "Dzisiaj, 08:17",
-      "timestamp": 1795936704.0851579,
-      "is_new": false,
-      "link": "https://www.golem.de/news/defense-radar-wie-deutschland-seine-flugabwehr-neu-aufstellt-2611-215765.html"
     }
   ],
   "DE": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "🚨",
+      "tytul": "[PL] Medizinischer Datenleck-Vorfall",
+      "opis": "Ändern Sie Ihre Passwörter und prüfen Sie medizinische Online-Dienste auf verdächtige Aktivitäten. Achten Sie besonders auf Phishing-Nachrichten, die sich auf den Vorfall beziehen.",
+      "time": "Heute, 09:52",
+      "timestamp": 1796028759.3697333,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Kinder & Jugendliche",
+      "ikona": "📱",
+      "tytul": "[DE] Vorsicht bei Geldforderungen im Chat",
+      "opis": "Wenn Freunde oder Verwandte im Chat plötzlich nach Geld fragen, schreib ihnen nicht einfach zurück. Ruf sie kurz auf ihrer echten Handynummer an, um zu fragen, ob das wirklich stimmt.",
+      "time": "Heute, 09:52",
+      "timestamp": 1796028759.3697364,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🔐",
+      "tytul": "[DE] Cyberangriff auf pCloud Pass",
+      "opis": "Nutzer des Passwortmanagers pCloud Pass erhielten unerwartete Warnungen vor neuen Geräteverbindungen wegen eines Hackerangriffs. Ändern Sie umgehend Ihr Master-Passwort und prüfen Sie die verknüpften Geräte.",
+      "time": "Heute, 09:52",
+      "timestamp": 1796028759.3697376,
+      "is_new": true,
+      "link": "https://www.golem.de/news/passwortmanager-verdaechtige-anmeldungen-bei-pcloud-pass-verunsichern-nutzer-2611-215794.html"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "📞",
+      "tytul": "[AT] Betrugswelle durch falsche Bankmitarbeiter",
+      "opis": "Betrüger erbeuten nach manipulierten Telefonaten an Geldautomaten Bargeld von ahnungslosen Opfern. Befolgen Sie niemals telefonische Anweisungen zum Testen von Bankkarten oder Konten.",
+      "time": "Heute, 09:52",
+      "timestamp": 1796028759.3697386,
+      "is_new": true,
+      "link": "https://www.mimikama.org/wien-floridsdorf-falscher-bankanruf-raub-bankomat/?pk_campaign=feed&pk_kwd=wien-floridsdorf-falscher-bankanruf-raub-bankomat"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Zerschlagung einer Betrügerbande in Łódź",
+      "opis": "Eine kriminelle Vereinigung nutzte gefälschte Bankcodes und Online-Handelsbetrügereien für illegale Transaktionen. Die Staatsanwaltschaft hat dem mutmaßlichen Anführer über 100 Anklagepunkte vorgeworfen.",
+      "time": "Heute, 09:52",
+      "timestamp": 1796028759.3697388,
+      "is_new": true,
+      "link": "https://tvn24.pl/lodz/lodz-118-zarzutow-dla-19-latka-mial-kierowac-gangiem-oszustow-st9363999?source=rss"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🌐",
+      "tytul": "[DE] Wireshark 4.6.10",
+      "opis": "Aktualisieren Sie das Netzwerkanalysetool Wireshark sofort auf die Version 4.6.10, um zahlreiche kritische Sicherheitslücken zu schließen. Angreifer können diese Schwachstellen sonst für Angriffe ausnutzen.",
+      "time": "Heute, 09:52",
+      "timestamp": 1796028759.3697393,
+      "is_new": true,
+      "link": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Starker Wintereinbruch und amtliche Frostwarnungen",
+      "opis": "In mehreren Woiwodschaften Polens herrschen extreme Minustemperaturen von teilweise unter -20 Grad Celsius. Der Wetterdienst warnt vor anhaltendem Frost und schwierigen Bedingungen.",
+      "time": "Heute, 09:52",
+      "timestamp": 1796028759.3697395,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/polska/siarczysty-mroz-na-koniec-listopada-na-termometrach-mniej-niz-20-stopni-st9363970?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[PL] Aktuelle Inflationsdaten in Polen veröffentlicht",
+      "opis": "Das Statistische Amt meldete für November einen Rückgang der Verbraucherpreisinflation auf 3,1 Prozent im Jahresvergleich. Die Märkte beobachten diese Entwicklung im Hinblick auf kommende geldpolitische Entscheidungen.",
+      "time": "Heute, 09:52",
+      "timestamp": 1796028759.36974,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-listopadzie-2026-roku-szybki-szacunek-glownego-urzedu-statystycznego-st9363720?source=rss"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Gesetzesänderungen",
@@ -288,7 +420,7 @@
       "opis": "In Polen wurde eine Anpassung der Grundsteuer ab dem Jahr 2027 beschlossen, wobei die Belastungen je nach Region und Objektart unterschiedlich ausfallen werden. Eigentümer sollten sich auf gegebene Anpassungen ihrer Abgaben einstellen.",
       "time": "Heute, 07:23",
       "timestamp": 1796019847.5497541,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/ekonomia/news-podatek-od-nieruchomosci-w-gore-od-2027-roku-nie-wszyscy-zap,nIdn,1028203"
     },
     {
