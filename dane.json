@@ -1,8 +1,30 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "30.11.2026, 23:04",
-  "next_update": "~00:10",
+  "date": "2026-12-01",
+  "updated_at": "01.12.2026, 00:17",
+  "next_update": "~01:10",
   "PL": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "💧",
+      "tytul": "[PL] Próby cyberataków na sieć wodociągową w Polsce",
+      "opis": "Władze w Polsce poinformowały o zablokowaniu licznych prób cyberataków wymierzonych w krajowy sektor wodociągowy. Służby zapewniają, że infrastruktura krytyczna w kraju jest stale monitorowana i chroniona.",
+      "time": "Dzisiaj, 00:17",
+      "timestamp": 1796080694.7232618,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[UE] Potężna burza Argos sparaliżowała Grecję",
+      "opis": "Grecja zmaga się z skutkami burzy Argos, która przyniosła wiatr osiągający w porywach ponad 160 kilometrów na godzinę. W samej Attyce powalonych zostało ponad tysiąc drzew, co wywołało lokalne braki w dostawach prądu.",
+      "time": "Dzisiaj, 00:17",
+      "timestamp": 1796080694.7232635,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/swiat/grecja-argos-ne-odpuszcza-wiatr-powalil-ponad-tysiac-drzew-st9365468?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +33,7 @@
       "opis": "Brytyjski premier poinformował o cyberataku wykorzystującym sztuczną inteligencję, który sparaliżował systemy tamtejszego ministerstwa pracy i emerytur. Warto zachować szczególną ostrożność przy logowaniu do rządowych i bankowych portali online.",
       "time": "Dzisiaj, 23:04",
       "timestamp": 1796076300.9589388,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/premier-byl-to-atak-z-pomocaa-sztucznej-inteligencji-st9365557?source=rss"
     },
     {
@@ -277,17 +299,6 @@
       "timestamp": 1796013059.8932817,
       "is_new": false,
       "link": "https://www.rmf24.pl/regiony/news-rcb-atak-powietrzny-na-ukraine-zakonczony-brak-zagrozenia-na,nIdn,1028186"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🧣",
-      "tytul": "[PL] Ochrona przed mrozem i śliskie chodniki",
-      "opis": "Przypomnij najmłodszym o ciepłym ubraniu i czapkach przed wyjściem na zewnątrz. Uczul je na uważne stawianie kroków na oblodzonych chodnikach.",
-      "time": "Dzisiaj, 23:54",
-      "timestamp": 1795992889.576252,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
@@ -299,7 +310,7 @@
       "opis": "Brytyjski premier poinformował o cyberataku wykorzystującym sztuczną inteligencję, który wywołał awarię systemów ministerstwa pracy i emerytur. Miliony obywateli straciły czasowo dostęp do internetowych usług i świadczeń socjalnych.",
       "time": "Heute, 23:04",
       "timestamp": 1796076307.3568466,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/premier-byl-to-atak-z-pomoca-sztucznej-inteligencji-st9365557?source=rss"
     },
     {
@@ -310,7 +321,7 @@
       "opis": "Zgodnie z obowiązującymi przepisami tegoroczna Wigilia będzie dniem wolnym od pracy, co zapewni czterodniową przerwę handlową od 24 do 27 grudnia. Pracownicy zyskają dodatkowy dzień wolny, a zakupy należy zaplanować z wyprzedzeniem.",
       "time": "Heute, 23:04",
       "timestamp": 1796076307.3568494,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/dla-pracownika/24-grudnia-2026-czy-wigilia-jest-dniem-wolnym-od-pracy-st9365206?source=rss"
     },
     {
@@ -321,7 +332,7 @@
       "opis": "Główne indeksy giełdowe notują standardowe, codzienne wahania bez gwałtownych ruchów kapitałowych. Inwestorzy oczekują na nadchodzące komunikaty banków centralnych dotyczące przyszłej polityki stóp procentowych.",
       "time": "Heute, 23:04",
       "timestamp": 1796076307.35685,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes"
     },
     {
@@ -332,7 +343,7 @@
       "opis": "Prokuratura generalna w Stuttgarcie zdecydowała o wydaniu Polsce dwóch obywateli Turcji podejrzanych o podpalenie stacji Starlink we wrześniu. Sytuacja na granicy i w regionie pozostaje pod stałą kontrolą służb bezpieczeństwa.",
       "time": "Heute, 23:04",
       "timestamp": 1796076307.3568513,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/podpalenie-stacji-starlink-w-woli-krobowskiej-jest-decyzja-o-ekstradycji-dwoch-obywateli-turcji-st9365455?source=rss"
     },
     {
@@ -343,7 +354,7 @@
       "opis": "Estonia zamknęła wszystkie drogowe przejścia graniczne z Rosją w odpowiedzi na rosnące zagrożenie sabotażem i prowokacjami ze strony rosyjskich służb. Służby graniczne w regionie monitorują sytuację, która nie stwarza bezpośredniego zagrożenia dla państw zachodnich.",
       "time": "Heute, 23:04",
       "timestamp": 1796076307.3568518,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201?source=rss"
     },
     {
