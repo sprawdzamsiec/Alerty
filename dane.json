@@ -1,8 +1,52 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 18:11",
-  "next_update": "~19:10",
+  "updated_at": "30.11.2026, 20:14",
+  "next_update": "~21:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🎮",
+      "tytul": "[PL] Ostrożność przy klikaniu w reklamy w sieci",
+      "opis": "Uczul dzieci i młodzież, aby nigdy nie klikały w atrakcyjne reklamy obiecujące darmowe nagrody, vouchery czy bony. Takie strony często służą oszustom do kradzieży danych wrażliwych.",
+      "time": "Dzisiaj, 20:14",
+      "timestamp": 1796066081.3900266,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] – Praca i Czas Wolny",
+      "opis": "Zgodnie z obowiązującymi przepisami w Polsce, tegoroczna Wigilia (24 grudnia) będzie dniem wolnym od pracy. Sklepy pozostaną zamknięte nieprzerwanie aż do niedzieli.",
+      "time": "Dzisiaj, 20:14",
+      "timestamp": 1796066081.3900378,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/dla-pracownika/24-grudnia-2026-czy-wigilia-jest-dniem-wolnym-od-pracy-st9365206?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "✈️",
+      "tytul": "[PL] Ekstradycja podejrzanych o sabotaż stacji Starlink",
+      "opis": "Niemiecka prokuratura zdecydowała o wydaniu Polsce dwóch obywateli Turcji podejrzanych o podpalenie stacji Starlink na zlecenie rosyjskich służb. Do aktu sabotażu doszło wcześniej we wrześniu.",
+      "time": "Dzisiaj, 20:14",
+      "timestamp": 1796066081.390041,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/podpalenie-stacji-starlink-w-woli-krobowskiej-jest-decyzja-o-ekstradycji-dwoch-obywateli-turcji-st9365455?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[PL] Sprostowanie nagrania z Ukrainy",
+      "opis": "Analitycy zweryfikowali krążące w sieci nagranie rzekomo przedstawiające ukraińskich żołnierzy zostawiających granat na drzwiach piwnicy z rodziną. Materiał okazał się elementem dezinformacji niemającym poparcia w faktach.",
+      "time": "Dzisiaj, 20:14",
+      "timestamp": 1796066081.390042,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/swiat/granat-na-drzwiach-rodzina-w-piwnicy-nagranie-ma-obciazac-ukrainskich-zolnierzy-st9359224?source=rss"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Żywność i awarie",
@@ -11,7 +55,7 @@
       "opis": "W Europie gwałtowny atak zimy w Bułgarii i Rumunii spowodował przerwy w dostawach prądu oraz poważne utrudnienia na kolei i lotniskach. W Polsce autostrada A4 koło Zgorzelca została zablokowana po tragicznym wypadku na granicy.",
       "time": "Dzisiaj, 18:11",
       "timestamp": 1796058696.0613525,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/swiat/bulgaria-chaos-na-lotnisku-i-kolei-po-ataku-zimy-st9365318?source=rss"
     },
     {
@@ -22,7 +66,7 @@
       "opis": "W Polsce wojsko zaapelowało do mieszkańców Mazowsza po tym, jak żołnierz zgubił granatnik podczas ćwiczeń terenowych. W razie odnalezienia przedmiotów wojskowych nie dotykaj ich i natychmiast powiadom policję.",
       "time": "Dzisiaj, 18:11",
       "timestamp": 1796058696.0613542,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/warszawa/news-zolnierz-zgubil-granatnik-podczas-cwiczen-wojsko-apeluje-do-,nIdn,1028322"
     },
     {
@@ -277,20 +321,42 @@
       "timestamp": 1795982398.6776426,
       "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[UE] Upadłość banku w Stanach Zjednoczonych",
-      "opis": "Amerykański regulator zamknął bank United Fidelity w stanie Indiana, co jest największą upadłością w tamtejszym sektorze od dwóch lat. Rynki finansowe w Europie i USA reagują spokojnie, a sytuacja nie wpływa na stabilność europejskich instytucji.",
-      "time": "Dzisiaj, 18:51",
-      "timestamp": 1795974727.3599918,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Betrugswelle mit gefälschten Tankgutscheinen",
+      "opis": "Kriminelle versuchen derzeit über betrügerische Online-Werbung, die den Tankstellenbetreiber Orlen imitieren, sensible Zahlungsdaten abzufangen. Nutzen Sie keine vermeintlichen Online-Gutscheine und geben Sie niemals Ihre mobilen Bezahldaten auf unbekannten Webseiten ein.",
+      "time": "Heute, 20:14",
+      "timestamp": 1796066087.5691385,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/falszywe-bony-na-paliwo-kusza-kierowcow-oszusci-podszywaja-sie-pad-orlen"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Neue Regeln für den Rettungsdienst eingeführt",
+      "opis": "Seit heute müssen Disponenten die genaue Adresse beim Notruf zwingend bestätigen und können unter bestimmten Bedingungen Einsätze abbrechen. Bitte beachten Sie die genauen Anweisungen des Personals am Telefon.",
+      "time": "Heute, 20:14",
+      "timestamp": 1796066087.569144,
+      "is_new": true,
+      "link": "https://tvn24.pl/zdrowie/nowe-zasady-wzywania-karetki-to-bedzie-musial-zrobic-dyspozytor-st9365314?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Europäische Kommission setzt auf Stärkung der technologischen Unabhängigkeit",
+      "opis": "Neue strategische Empfehlungen zur Förderung industrieller Zukunftstechnologien in Europa sollen die wirtschaftliche Unabhängigkeit stärken. An den internationalen Leitbörsen und Rentenmärkten gab es im Zuge dieser politischen Initiativen keine nennenswerten Sonderschwankungen.",
+      "time": "Heute, 20:14",
+      "timestamp": 1796066087.5691469,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/przemyslowa-ai-szansa-na-technologiczna-niezaleznosc-europy"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Sicherheitslage Grenzen",
@@ -299,7 +365,7 @@
       "opis": "In Online-Netzwerken tauchen gezielt gefälschte Videos und Aufnahmen auf, die angeblich ukrainische Soldaten bei Übergriffen zeigen sollen. Fachleute stufen diese Inhalte als koordinierte Desinformation ein, weshalb solche Berichte stets kritisch hinterfragt werden sollten.",
       "time": "Heute, 18:11",
       "timestamp": 1796058702.1169498,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/granat-na-drzwiach-rodzina-w-piwnicy-nagranie-ma-obciazac-ukrainskich-zolnierzy-st9359224?source=rss"
     },
     {
@@ -310,7 +376,7 @@
       "opis": "Während einer Militärübung in der Woiwodschaft Masowien hat ein Soldat einen Granatwerfer verloren, woraufhin das Militär die Anwohner eindringlich zur Vorsicht aufgerufen hat. Die Region bleibt trotz dieses Vorfalls sicher, die Suche nach dem Gegenstand läuft.",
       "time": "Heute, 18:11",
       "timestamp": 1796058702.11695,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/warszawa/news-zolnierz-zgubil-granatnik-podczas-cwiczen-wojsko-apeluje-do-,nIdn,1028322"
     },
     {
@@ -576,61 +642,6 @@
       "timestamp": 1795982403.3744528,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Cyberangriff auf medizinischen Softwareanbieter",
-      "opis": "Beim Dienstleister drEryk gab es einen unberechtigten Zugriff auf Systeme, wodurch unter anderem die eRegistrierung abgeschaltet wurde. Betroffene Arztpraxen müssen prüfen, ob sensible Patientendaten wie Identifikationsnummern abgeflossen sind.",
-      "time": "Heute, 19:58",
-      "timestamp": 1795978720.7400827,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/atak-na-dostawce-oprogramowania-medycznego-co-musi-zrobic-placowka-ktorej-dane-przetwarza-ktoś-inny"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Sytuacja bezpieczeństwa i ataki na infrastrukturę",
-      "opis": "Ukraińskie ataki na rosyjskie rafinerie doprowadziły do braków paliwa na stacjach w Petersburgu, co zwiększa napięcia w regionie. W Polsce sytuacja pozostaje stabilna i nie ma bezpośredniego zagrożenia dla kraju.",
-      "time": "Heute, 19:58",
-      "timestamp": 1795978720.7400866,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/swiat/news-w-petersburgu-wyschly-dystrybutory-ukrainskie-uderzenia-spar,nIdn,1028183"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Groźny pożar hali w Radomiu",
-      "opis": "W Radomiu doszło do potężnego pożaru hali magazynowej, z którym strażacy walczyli przez kilka godzin. W przypadku zauważenia dużego zadymienia lub pożaru w okolicy, należy natychmiast opuścić zagrożony teren i powiadomić służby ratunkowe pod numerem alarmowym.",
-      "time": "Heute, 18:51",
-      "timestamp": 1795974732.464131,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/warszawa/news-potezny-pozar-hali-w-radomiu-strazacy-walczyli-z-ogniem-kilk,nIdn,1028142"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[EU] Propozycja zmian zasad emisji CO2 dla hybryd",
-      "opis": "Komisja Europejska zaproponowała odroczenie nowych zasad obliczania emisji dwutlenku węgla dla hybrydowych samochodów ładowanych z gniazdka do 1 stycznia 2030 roku. Producenci aut zyskują tym samym więcej czasu na dostosowanie swoich flot do unijnych wymogów środowiskowych.",
-      "time": "Heute, 18:51",
-      "timestamp": 1795974732.4641318,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/nowe-zasady-obliczania-emisji-co2-dla-producentow-samochodow-hybrydowych-komisja-europejska-proponuje-odroczenie-st9363401"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU/USA] Upadłość banku w USA i jej echa",
-      "opis": "Amerykański regulator zamknął bank United Fidelity ze stanu Indiana, co jest największą upadłością w tamtejszym sektorze bankowym od ponad dwóch lat. Sytuacja na rynkach finansowych pozostaje pod obserwacją inwestorów, jednak nie wywołała jeszcze paniki na głównych giełdach.",
-      "time": "Heute, 18:51",
-      "timestamp": 1795974732.4641323,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529"
     }
   ]
 }
