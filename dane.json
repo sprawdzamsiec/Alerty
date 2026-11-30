@@ -1,8 +1,19 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 21:55",
-  "next_update": "~22:10",
+  "updated_at": "30.11.2026, 23:04",
+  "next_update": "~00:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[UE] Cyberatak z użyciem sztucznej inteligencji w Wielkiej Brytanii",
+      "opis": "Brytyjski premier poinformował o cyberataku wykorzystującym sztuczną inteligencję, który sparaliżował systemy tamtejszego ministerstwa pracy i emerytur. Warto zachować szczególną ostrożność przy logowaniu do rządowych i bankowych portali online.",
+      "time": "Dzisiaj, 23:04",
+      "timestamp": 1796076300.9589388,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/tech/premier-byl-to-atak-z-pomocaa-sztucznej-inteligencji-st9365557?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +22,7 @@
       "opis": "W Polsce krążą fałszywe reklamy bonów na paliwo podszywające się pod Orlen. Nie klikaj w podejrzane linki i nie podawaj swoich danych ani kodu BLIK na nieznanych stronach.",
       "time": "Dzisiaj, 21:55",
       "timestamp": 1796072136.8574271,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -277,53 +288,64 @@
       "timestamp": 1795992889.576252,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "⚠️",
-      "tytul": "[PL] Czad i zatrucia w ogrzewanych pomieszczeniach",
-      "opis": "W Tychach doszło do tragicznego wypadku w nieventylowanym pomieszczeniu z prowizorycznym paleniskiem. Upewnij się, że Twoje domowe systemy grzewcze i wentylacja działają prawidłowo.",
-      "time": "Dzisiaj, 22:54",
-      "timestamp": 1795989302.0449853,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "🇺🇦",
-      "tytul": "[PL/UA] Skutki ataków na rosyjską infrastrukturę",
-      "opis": "W rosyjskim Petersburgu brakuje paliwa na stacjach benzynowych z powodu ukraińskich ataków na rafinerie. Sytuacja nie wpływa bezpośrednio na bezpieczeństwo w Polsce ani w Niemczech.",
-      "time": "Dzisiaj, 22:54",
-      "timestamp": 1795989302.044996,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/ukraina-atakuje-rosyjskie-rafinerie-na-stacjach-benzynowych-w-petersburgu-brakuje-paliwa-st9363813?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[UE] Fałszywe nagrania z Bliskiego Wschodu",
-      "opis": "[UE] W mediach społecznościowych masowo udostępniano stare nagrania z pustyni, błędnie podpisując je jako setki pojazdów bojowników Huti kierujących się na pozycje w Arabii Saudyjskiej. Serwisy weryfikacyjne potwierdziły, że materiał wideo nie przedstawia opisywanej ofensywy.",
-      "time": "Dzisiaj, 22:54",
-      "timestamp": 1795989302.0449975,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/swiat/to-nie-sceny-filmowe-z-nowego-mad-maxa-a-co-st9360508?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Pożar hali magazynowej w Radomiu",
-      "opis": "W Radomiu doszło do potężnego pożaru hali, z którym strażacy walczyli przez kilka godzin. Unikaj tego rejonu i stosuj się do poleceń służb ratunkowych.",
-      "time": "Dzisiaj, 21:55",
-      "timestamp": 1795985787.509576,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[EU] Cyberatak z użyciem sztucznej inteligencji na urzędy w Wielkiej Brytanii",
+      "opis": "Brytyjski premier poinformował o cyberataku wykorzystującym sztuczną inteligencję, który wywołał awarię systemów ministerstwa pracy i emerytur. Miliony obywateli straciły czasowo dostęp do internetowych usług i świadczeń socjalnych.",
+      "time": "Heute, 23:04",
+      "timestamp": 1796076307.3568466,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/tech/premier-byl-to-atak-z-pomoca-sztucznej-inteligencji-st9365557?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Wolna Wigilia i nowe zasady czasu pracy",
+      "opis": "Zgodnie z obowiązującymi przepisami tegoroczna Wigilia będzie dniem wolnym od pracy, co zapewni czterodniową przerwę handlową od 24 do 27 grudnia. Pracownicy zyskają dodatkowy dzień wolny, a zakupy należy zaplanować z wyprzedzeniem.",
+      "time": "Heute, 23:04",
+      "timestamp": 1796076307.3568494,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/dla-pracownika/24-grudnia-2026-czy-wigilia-jest-dniem-wolnym-od-pracy-st9365206?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Stabilne notowania na europejskich rynkach finansowych",
+      "opis": "Główne indeksy giełdowe notują standardowe, codzienne wahania bez gwałtownych ruchów kapitałowych. Inwestorzy oczekują na nadchodzące komunikaty banków centralnych dotyczące przyszłej polityki stóp procentowych.",
+      "time": "Heute, 23:04",
+      "timestamp": 1796076307.35685,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Ekstradycja podejrzanych o sabotaż Starlinków",
+      "opis": "Prokuratura generalna w Stuttgarcie zdecydowała o wydaniu Polsce dwóch obywateli Turcji podejrzanych o podpalenie stacji Starlink we wrześniu. Sytuacja na granicy i w regionie pozostaje pod stałą kontrolą służb bezpieczeństwa.",
+      "time": "Heute, 23:04",
+      "timestamp": 1796076307.3568513,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/podpalenie-stacji-starlink-w-woli-krobowskiej-jest-decyzja-o-ekstradycji-dwoch-obywateli-turcji-st9365455?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Estonia zamyka przejścia graniczne z Rosją",
+      "opis": "Estonia zamknęła wszystkie drogowe przejścia graniczne z Rosją w odpowiedzi na rosnące zagrożenie sabotażem i prowokacjami ze strony rosyjskich służb. Służby graniczne w regionie monitorują sytuację, która nie stwarza bezpośredniego zagrożenia dla państw zachodnich.",
+      "time": "Heute, 23:04",
+      "timestamp": 1796076307.3568518,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -332,7 +354,7 @@
       "opis": "Nach einem Sicherheitsvorfall beim System MedicalData sind möglicherweise vertrauliche Gesundheitsdaten von Hunderttausenden Patienten betroffen, darunter Daten des Rettungsdienstes in Gdynia. Betroffene Personen sollten besonders wachsam bezüglich verdächtiger Kontaktaufnahmen sein.",
       "time": "Heute, 21:55",
       "timestamp": 1796072141.9136057,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
     },
     {
@@ -631,17 +653,6 @@
       "timestamp": 1796001819.0648346,
       "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Luftangriff in der Ukraine und zeitweiliger Alarm",
-      "opis": "Infolge russischer Luftangriffe auf die Ukraine gab es in Polen vorübergehend Sicherheitswarnungen für die Woiwodschaften Lublin und Karpatenvorland, die inzwischen wieder aufgehoben wurden. Es bestand zu keinem Zeitpunkt eine direkte Gefahr für das polnische Staatsgebiet.",
-      "time": "Heute, 21:55",
-      "timestamp": 1795985791.9129372,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/news-rcb-atak-powietrzny-na-ukraine-zakonczony-brak-zagrozenia-na,nIdn,1028186"
     }
   ]
 }
