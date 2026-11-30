@@ -1,8 +1,74 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 09:52",
-  "next_update": "~10:10",
+  "updated_at": "30.11.2026, 11:29",
+  "next_update": "~12:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🚗",
+      "tytul": "[PL] Mandaty i zasady skrobania szyb zimą",
+      "opis": "W Polsce pamiętaj o wyłączaniu silnika podczas postoju i skrobania szyb, aby uniknąć mandatu do 3 tysięcy złotych. Zwracaj też uwagę na nowe odcinkowe pomiary prędkości na drogach.",
+      "time": "Dzisiaj, 11:29",
+      "timestamp": 1796034596.2885814,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🏫",
+      "tytul": "[PL] Próbne ewakuacje w placówkach",
+      "opis": "W polskich szkołach odbywają się próbne ewakuacje na wypadek zagrożeń z powietrza. Przypomnij dzieciom, aby zawsze spokojnie słuchały poleceń nauczycieli.",
+      "time": "Dzisiaj, 11:29",
+      "timestamp": 1796034596.2885828,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🌐",
+      "tytul": "[DE] Aktualizacje bezpieczeństwa programu Wireshark",
+      "opis": "Niemieckie służby bezpieczeństwa informują o wydaniu pilnej aktualizacji dla narzędzia Wireshark, która łata kilkadziesiąt poważnych błędów. Należy jak najszybciej pobrać najnowszą wersję oprogramowania na swoich urządzeniach.",
+      "time": "Dzisiaj, 11:29",
+      "timestamp": 1796034596.288591,
+      "is_new": true,
+      "link": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Intensywne opady śniegu i silny mróz",
+      "opis": "W Polsce IMGW wydało ostrzeżenia przed dotkliwym mrozem, a lokalne stacje notują temperatury poniżej -20 stopni Celsjusza. Sprawdzaj stan ogrzewania domowego i unikaj wychodzenia w czasie największych mrozów.",
+      "time": "Dzisiaj, 11:29",
+      "timestamp": 1796034596.2885916,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/prognoza/alerty-imgw-dotkliwy-mroz-i-silne-podmuchy-st9362006?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Rosyjskie prowokacje i działania służb",
+      "opis": "W Polsce ABW ujawniła mechanizm opłacanych przez rosyjskie służby prowokacji z udziałem młodych osób. Służby monitorują sytuację, a granice pozostają pod stałą kontrolą bez bezpośredniego zagrożenia militarnego.",
+      "time": "Dzisiaj, 11:29",
+      "timestamp": 1796034596.288594,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/napisy-na-pomnikach-abw-jacek-dobrzynski-o-rosyjskich-prowokacjach-w-polsce-st9364129?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[DE] Sprostowanie fałszywych informacji o normie Euro 7",
+      "opis": "W mediach społecznościowych w Niemczech krążą nieprawdziwe doniesienia o rzekomych czterech stopniach blokad i natychmiastowych startsperrach dla aut. W rzeczywistości unijne przepisy nie wprowadzają tak drastycznych i natychmiastowych restrykcji dla kierowców.",
+      "time": "Dzisiaj, 11:29",
+      "timestamp": 1796034596.288595,
+      "is_new": true,
+      "link": "https://www.mimikama.org/euro-7-startsperre-vier-stufen-faktencheck/?pk_campaign=feed&pk_kwd=euro-7-startsperre-vier-stufen-faktencheck"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +77,7 @@
       "opis": "Użytkownicy w Niemczech otrzymali powiadomienia o nowych logowaniach z nieznanych urządzeń. Zmień natychmiast swoje główne hasło i włącz weryfikację dwuetapową.",
       "time": "Dzisiaj, 09:52",
       "timestamp": 1796028752.0801032,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +88,7 @@
       "opis": "W Polsce zatrzymano nastolatka kierującego gangiem oszustw na kod BLIK i fałszywe towary. Zawsze dokładnie weryfikuj sprzedawców w portalach ogłoszeniowych przed dokonaniem płatności.",
       "time": "Dzisiaj, 09:52",
       "timestamp": 1796028752.0801036,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +99,7 @@
       "opis": "Baza Pogotowia Ratunkowego w Gdyni zawierająca dane ponad 300 tysięcy pacjentów mogła zostać wykradziona. Trwa weryfikacja skali zagrożenia i dotkniętych osób.",
       "time": "Dzisiaj, 09:52",
       "timestamp": 1796028752.0801075,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
     },
     {
@@ -44,7 +110,7 @@
       "opis": "W Polsce weszły w życie zmienione przepisy dotyczące wyrzucania bioodpadów. Sprawdź lokalny regulamin utrzymania czystości, aby poprawnie sortować śmieci i unikać kar.",
       "time": "Dzisiaj, 09:52",
       "timestamp": 1796028752.0801105,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-nowe-zasady-wyrzucania-bioodpadow-zmiany-juz-od-1-grudnia,nIdn,1028205"
     },
     {
@@ -55,7 +121,7 @@
       "opis": "W Polsce roczna inflacja w listopadzie wyniosła 3,1 procent, co oznacza spadek w porównaniu do 3,5 procent w październiku. Odczyt ten pokazuje stabilizację tempa wzrostu cen towarów i usług konsumpcyjnych.",
       "time": "Dzisiaj, 09:52",
       "timestamp": 1796028752.080111,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-listopadzie-2026-roku-szybki-szacunek-glownego-urzedu-statystycznego-st9363720?source=rss"
     },
     {
@@ -266,64 +332,53 @@
       "timestamp": 1795949861.8592463,
       "is_new": false,
       "link": "https://www.bankier.pl/wiadomosc/Po-e-recepcie-czas-na-karte-pacjenta-Polska-rozbudowuje-system-e-zdrowia-9235214.html"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🚗",
-      "tytul": "[PL] Nowe przepisy na przejazdach kolejowych",
-      "opis": "W Polsce obowiązują zaostrzone przepisy i kary dla kierowców na przejazdach kolejowych. Zachowaj szczególną ostrożność i bezwzględnie zatrzymuj się przed znakami stop.",
-      "time": "Dzisiaj, 10:57",
-      "timestamp": 1795946280.3820317,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[AT] Oszustwo finansowe metodą na fałszywy telefon z banku",
-      "opis": "W Austrii 69-mężczyzna został oszukany metodą na fałszywego pracownika banku i ograbiony przy bankomacie. Nigdy nie wypłacaj pieniędzy na polecenie nieznanych osób kontaktujących się telefonicznie.",
-      "time": "Dzisiaj, 10:57",
-      "timestamp": 1795946280.382037,
-      "is_new": false,
-      "link": "https://www.mimikama.org/wien-floridsdorf-falscher-bankanruf-raub-bankomat/?pk_campaign=feed&pk_kwd=wien-floridsdorf-falscher-bankanruf-raub-bankomat"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "💻",
-      "tytul": "[DE] Koniec wsparcia dla PHP w witrynach WordPress",
-      "opis": "W Niemczech do końca roku niemal jedna trzecia stron internetowych opartych na WordPressie straci oficjalne wsparcie dla języka PHP. Warto zaktualizować wersję oprogramowania na swoich stronach, aby uniknąć luk w zabezpieczeniach.",
-      "time": "Dzisiaj, 10:57",
-      "timestamp": 1795946280.3820407,
-      "is_new": false,
-      "link": "https://www.golem.de/news/websicherheit-an-silvester-verlieren- viele-wordpress-sites-php-support-2611-215784.html"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Zamrożone środki dla agencji żeglugi",
-      "opis": "W Polsce setki milionów złotych dla Polskiej Agencji Żeglugi Powietrznej pozostają zablokowane z powodu międzynarodowego sporu prawnego. Rząd przygotował specjalny projekt ustawy, aby zapewnić ciągłość działania agencji i uniknąć problemów w ruchu lotniczym.",
-      "time": "Dzisiaj, 10:57",
-      "timestamp": 1795946280.3820417,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/setki-milionow-dla-pazp-wstrzymane-przez-spor-o-szczepionki-agencja-wzieta-za-zakladnika-st9363022?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[UE] Cyberatak na brytyjski departament pracy",
-      "opis": "W Wielkiej Brytanii doszło do poważnego cyberataku na Departament Pracy i Emerytur, przez co musiano wyłączyć usługi online. Służby badają incydent i apelują o ostrożność przy korzystaniu z cyfrowych usług publicznych.",
-      "time": "Dzisiaj, 09:56",
-      "timestamp": 1795942636.410349,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/wielka-brytania-cyberatak-na-departament-pracy-i-emerytur-st9363073?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Intensywne opady śniegu i silne mrozy",
+      "opis": "Instytut Meteorologii i Gospodarki Wodnej wydał alarmy przed dotkliwym mrozem w kilku województwach. Zabezpiecz instalacje wodne przed zamarzaniem i unikaj długiego przebywania na mrozie.",
+      "time": "Heute, 11:29",
+      "timestamp": 1796034605.6279516,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/prognoza/alerty-imgw-dotkliwy-mroz-i-silne-podmuchy-st9362006?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Najdłuższy odcinkowy pomiar prędkości",
+      "opis": "W Polsce uruchomiono najdłuższy w kraju odcinkowy pomiar prędkości monitorujący kierowców na trasie. Przestrzegaj ograniczeń prędkości, aby uniknąć wysokich mandatów i utraty prawa jazdy.",
+      "time": "Heute, 11:29",
+      "timestamp": 1796034605.6279523,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/lodz/news-dzis-rusza-najdluzszy-odcinkowy-pomiar-predkosci-41-po,nIdn,1028230"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Polnisches Ministerium warnt vor russischen Angriffen auf Wasserinfrastruktur",
+      "opis": "Das polnische Digitalisierungsministerium verzeichnete im laufenden Jahr über 100 Angriffe auf den Wasser- und Abwassersektor durch das russische Geheimdienstmilieu GRU. Die zuständigen Behörden betonen jedoch, dass die Wasserversorgung in Polen durch entsprechende Sicherheitsmaßnahmen geschützt ist.",
+      "time": "Heute, 11:29",
+      "timestamp": 1796034605.6279533,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/bezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[EU] Falschbehauptungen über angebliche Stufen-Startsperren bei Euro 7",
+      "opis": "In sozialen Medien kursierende Berichte über drastische Startsperren und vier Stufen der EU-Abgasnorm Euro 7 entsprechen nicht den Tatsachen. Verlassen Sie sich bei neuen Gesetzen nur auf offizielle behördliche Mitteilungen.",
+      "time": "Heute, 11:29",
+      "timestamp": 1796034605.627955,
+      "is_new": true,
+      "link": "https://www.mimikama.org/euro-7-startsperre-vier-stufen-faktencheck/?pk_campaign=feed&pk_kwd=euro-7-startsperre-vier-stufen-faktencheck"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Erwachsene",
@@ -332,7 +387,7 @@
       "opis": "Ändern Sie Ihre Passwörter und prüfen Sie medizinische Online-Dienste auf verdächtige Aktivitäten. Achten Sie besonders auf Phishing-Nachrichten, die sich auf den Vorfall beziehen.",
       "time": "Heute, 09:52",
       "timestamp": 1796028759.3697333,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -343,7 +398,7 @@
       "opis": "Wenn Freunde oder Verwandte im Chat plötzlich nach Geld fragen, schreib ihnen nicht einfach zurück. Ruf sie kurz auf ihrer echten Handynummer an, um zu fragen, ob das wirklich stimmt.",
       "time": "Heute, 09:52",
       "timestamp": 1796028759.3697364,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -354,7 +409,7 @@
       "opis": "Nutzer des Passwortmanagers pCloud Pass erhielten unerwartete Warnungen vor neuen Geräteverbindungen wegen eines Hackerangriffs. Ändern Sie umgehend Ihr Master-Passwort und prüfen Sie die verknüpften Geräte.",
       "time": "Heute, 09:52",
       "timestamp": 1796028759.3697376,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/passwortmanager-verdaechtige-anmeldungen-bei-pcloud-pass-verunsichern-nutzer-2611-215794.html"
     },
     {
@@ -365,7 +420,7 @@
       "opis": "Betrüger erbeuten nach manipulierten Telefonaten an Geldautomaten Bargeld von ahnungslosen Opfern. Befolgen Sie niemals telefonische Anweisungen zum Testen von Bankkarten oder Konten.",
       "time": "Heute, 09:52",
       "timestamp": 1796028759.3697386,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/wien-floridsdorf-falscher-bankanruf-raub-bankomat/?pk_campaign=feed&pk_kwd=wien-floridsdorf-falscher-bankanruf-raub-bankomat"
     },
     {
@@ -376,7 +431,7 @@
       "opis": "Eine kriminelle Vereinigung nutzte gefälschte Bankcodes und Online-Handelsbetrügereien für illegale Transaktionen. Die Staatsanwaltschaft hat dem mutmaßlichen Anführer über 100 Anklagepunkte vorgeworfen.",
       "time": "Heute, 09:52",
       "timestamp": 1796028759.3697388,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/lodz/lodz-118-zarzutow-dla-19-latka-mial-kierowac-gangiem-oszustow-st9363999?source=rss"
     },
     {
@@ -387,7 +442,7 @@
       "opis": "Aktualisieren Sie das Netzwerkanalysetool Wireshark sofort auf die Version 4.6.10, um zahlreiche kritische Sicherheitslücken zu schließen. Angreifer können diese Schwachstellen sonst für Angriffe ausnutzen.",
       "time": "Heute, 09:52",
       "timestamp": 1796028759.3697393,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html"
     },
     {
@@ -398,7 +453,7 @@
       "opis": "In mehreren Woiwodschaften Polens herrschen extreme Minustemperaturen von teilweise unter -20 Grad Celsius. Der Wetterdienst warnt vor anhaltendem Frost und schwierigen Bedingungen.",
       "time": "Heute, 09:52",
       "timestamp": 1796028759.3697395,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/polska/siarczysty-mroz-na-koniec-listopada-na-termometrach-mniej-niz-20-stopni-st9363970?source=rss"
     },
     {
@@ -409,7 +464,7 @@
       "opis": "Das Statistische Amt meldete für November einen Rückgang der Verbraucherpreisinflation auf 3,1 Prozent im Jahresvergleich. Die Märkte beobachten diese Entwicklung im Hinblick auf kommende geldpolitische Entscheidungen.",
       "time": "Heute, 09:52",
       "timestamp": 1796028759.36974,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-listopadzie-2026-roku-szybki-szacunek-glownego-urzedu-statystycznego-st9363720?source=rss"
     },
     {
@@ -664,28 +719,6 @@
       "timestamp": 1795949873.83693,
       "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-sabotaz-i-dezinformacja-eksperci-o-slabosciach-systemow-ot"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[EU] Cyberangriff auf britdischen Sozialdepartement",
-      "opis": "Das britische Ministerium für Arbeit und Pensionen musste nach einem Cyberangriff seine Online-Dienste vorübergehend abschalten. Nutzer sollten behördliche Online-Portale vorerst meiden und offizielle Mitteilungen beachten.",
-      "time": "Heute, 10:57",
-      "timestamp": 1795946286.2801948,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/wielka-brytania-cyberatak-na-departament-pracy-i-emerytur-st9363073?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Neue Vorschriften für Bahnübergänge",
-      "opis": "In Polen gelten verschärfte gesetzliche Verkehrsregeln an Bahnübergängen zur Erhöhung der Sicherheit von Autofahrern. Verkehrsteilnehmer sollten sich strikt an die neuen Vorfahrts- und Haltevorgaben an Gleisen halten.",
-      "time": "Heute, 10:57",
-      "timestamp": 1795946286.2801964,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/nadkomisarz-zbigniew-korytnicki-o-nowych-przepisach-drogowych-dotyczacych-przejazdow-kolejowych-st9363118?source=rss"
     }
   ]
 }
