@@ -1,8 +1,19 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 20:14",
-  "next_update": "~21:10",
+  "updated_at": "30.11.2026, 21:55",
+  "next_update": "~22:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🚨",
+      "tytul": "[PL] Fałszywe bony na paliwo w Polsce",
+      "opis": "W Polsce krążą fałszywe reklamy bonów na paliwo podszywające się pod Orlen. Nie klikaj w podejrzane linki i nie podawaj swoich danych ani kodu BLIK na nieznanych stronach.",
+      "time": "Dzisiaj, 21:55",
+      "timestamp": 1796072136.8574271,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -11,7 +22,7 @@
       "opis": "Uczul dzieci i młodzież, aby nigdy nie klikały w atrakcyjne reklamy obiecujące darmowe nagrody, vouchery czy bony. Takie strony często służą oszustom do kradzieży danych wrażliwych.",
       "time": "Dzisiaj, 20:14",
       "timestamp": 1796066081.3900266,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +33,7 @@
       "opis": "Zgodnie z obowiązującymi przepisami w Polsce, tegoroczna Wigilia (24 grudnia) będzie dniem wolnym od pracy. Sklepy pozostaną zamknięte nieprzerwanie aż do niedzieli.",
       "time": "Dzisiaj, 20:14",
       "timestamp": 1796066081.3900378,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/dla-pracownika/24-grudnia-2026-czy-wigilia-jest-dniem-wolnym-od-pracy-st9365206?source=rss"
     },
     {
@@ -33,7 +44,7 @@
       "opis": "Niemiecka prokuratura zdecydowała o wydaniu Polsce dwóch obywateli Turcji podejrzanych o podpalenie stacji Starlink na zlecenie rosyjskich służb. Do aktu sabotażu doszło wcześniej we wrześniu.",
       "time": "Dzisiaj, 20:14",
       "timestamp": 1796066081.390041,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/podpalenie-stacji-starlink-w-woli-krobowskiej-jest-decyzja-o-ekstradycji-dwoch-obywateli-turcji-st9365455?source=rss"
     },
     {
@@ -44,7 +55,7 @@
       "opis": "Analitycy zweryfikowali krążące w sieci nagranie rzekomo przedstawiające ukraińskich żołnierzy zostawiających granat na drzwiach piwnicy z rodziną. Materiał okazał się elementem dezinformacji niemającym poparcia w faktach.",
       "time": "Dzisiaj, 20:14",
       "timestamp": 1796066081.390042,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/granat-na-drzwiach-rodzina-w-piwnicy-nagranie-ma-obciazac-ukrainskich-zolnierzy-st9359224?source=rss"
     },
     {
@@ -310,20 +321,20 @@
       "timestamp": 1795985787.509576,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "🚀",
-      "tytul": "[UE] Zagrożenie związane z wejściem chińskiej rakiety w atmosferę",
-      "opis": "Polska Agencja Kosmiczna wydała nowy komunikat w sprawie zbliżającego się wejścia w atmosferę chińskiej rakiety Zhuque-2E. Fragmenty ważącego około pięć ton obiektu mogą przetrwać przelot przez atmosferę.",
-      "time": "Dzisiaj, 20:59",
-      "timestamp": 1795982398.6776426,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "📌",
+      "tytul": "[PL] Großes Datenleck bei medizinischem Dienstleister",
+      "opis": "Nach einem Sicherheitsvorfall beim System MedicalData sind möglicherweise vertrauliche Gesundheitsdaten von Hunderttausenden Patienten betroffen, darunter Daten des Rettungsdienstes in Gdynia. Betroffene Personen sollten besonders wachsam bezüglich verdächtiger Kontaktaufnahmen sein.",
+      "time": "Heute, 21:55",
+      "timestamp": 1796072141.9136057,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -332,7 +343,7 @@
       "opis": "Kriminelle versuchen derzeit über betrügerische Online-Werbung, die den Tankstellenbetreiber Orlen imitieren, sensible Zahlungsdaten abzufangen. Nutzen Sie keine vermeintlichen Online-Gutscheine und geben Sie niemals Ihre mobilen Bezahldaten auf unbekannten Webseiten ein.",
       "time": "Heute, 20:14",
       "timestamp": 1796066087.5691385,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/falszywe-bony-na-paliwo-kusza-kierowcow-oszusci-podszywaja-sie-pad-orlen"
     },
     {
@@ -343,7 +354,7 @@
       "opis": "Seit heute müssen Disponenten die genaue Adresse beim Notruf zwingend bestätigen und können unter bestimmten Bedingungen Einsätze abbrechen. Bitte beachten Sie die genauen Anweisungen des Personals am Telefon.",
       "time": "Heute, 20:14",
       "timestamp": 1796066087.569144,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/zdrowie/nowe-zasady-wzywania-karetki-to-bedzie-musial-zrobic-dyspozytor-st9365314?source=rss"
     },
     {
@@ -354,7 +365,7 @@
       "opis": "Neue strategische Empfehlungen zur Förderung industrieller Zukunftstechnologien in Europa sollen die wirtschaftliche Unabhängigkeit stärken. An den internationalen Leitbörsen und Rentenmärkten gab es im Zuge dieser politischen Initiativen keine nennenswerten Sonderschwankungen.",
       "time": "Heute, 20:14",
       "timestamp": 1796066087.5691469,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/przemyslowa-ai-szansa-na-technologiczna-niezaleznosc-europy"
     },
     {
@@ -631,17 +642,6 @@
       "timestamp": 1795985791.9129372,
       "is_new": false,
       "link": "https://www.rmf24.pl/regiony/news-rcb-atak-powietrzny-na-ukraine-zakonczony-brak-zagrozenia-na,nIdn,1028186"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Stabile Märkte und Finanzlage",
-      "opis": "Die wichtigsten europäischen Indizes sowie der WIG20 verzeichneten im Berichtszeitraum keine außergewöhnlichen, markterschütternden Bewegungen. Die Geldpolitik der Zentralbanken verbleibt im Rahmen der erwarteten Parameter.",
-      "time": "Heute, 20:59",
-      "timestamp": 1795982403.3744528,
-      "is_new": false,
-      "link": ""
     }
   ]
 }
