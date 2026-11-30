@@ -1,8 +1,19 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 04:08",
-  "next_update": "~05:10",
+  "updated_at": "30.11.2026, 05:30",
+  "next_update": "~06:10",
   "PL": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Atak powietrzny w regionie i alerty RCB",
+      "opis": "W Polsce Rządowe Centrum Bezpieczeństwa wydało, a następnie odwołało alerty dla województwa lubelskiego i podkarpackiego w związku z atakiem na Ukrainę.",
+      "time": "Dzisiaj, 05:30",
+      "timestamp": 1796013059.8932817,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/news-rcb-atak-powietrzny-na-ukraine-zakonczony-brak-zagrozenia-na,nIdn,1028186"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -266,17 +277,6 @@
       "timestamp": 1795936704.0851579,
       "is_new": false,
       "link": "https://www.golem.de/news/defense-radar-wie-deutschland-seine-flugabwehr-neu-aufstellt-2611-215765.html"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[PL] Odwołany alert RCB na Lubelszczyźnie",
-      "opis": "W Polsce Rządowe Centrum Bezpieczeństwa wydało, a następnie po kilkunastu minutach odwołało alert dla województwa lubelskiego związany z sytuacją za naszą wschodnią granicą. Obecnie sytuacja w regionie jest spokojna i nie ma bezpośredniego zagrożenia.",
-      "time": "Dzisiaj, 05:00",
-      "timestamp": 1795924874.8729541,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/alert-rcb-dla-wojewodztwa-lubelskiego-atak-na-ukraine-i-podniesiona-gotowosc-st9362962?source=rss"
     }
   ],
   "DE": [
@@ -288,7 +288,7 @@
       "opis": "Bei den vorgezogenen Parlamentswahlen in Spanien konnte die konservative Partei die meisten Sitze erringen. In Polen verfolgt die Regierung die Entwicklungen und deren Auswirkungen auf die europäische Politik genau.",
       "time": "Heute, 04:08",
       "timestamp": 1796008134.4402878,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/wybory-w-hiszpanii-sa-sondazowe-wyniki-st9363854?source=rss"
     },
     {
