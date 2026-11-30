@@ -1,8 +1,19 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 11:29",
-  "next_update": "~12:10",
+  "updated_at": "30.11.2026, 13:09",
+  "next_update": "~14:10",
   "PL": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Decyzja w sprawie podatków i stóp procentowych",
+      "opis": "W Polsce rząd zapowiada powrót do projektów podnoszących progi podatkowe po prezydenckim wecie. Rada Polityki Pieniężnej podejmie w tym tygodniu kluczową decyzję odnośnie poziomu stóp procentowych w kraju.",
+      "time": "Dzisiaj, 13:09",
+      "timestamp": 1796040629.8909116,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/andrzej-domanski-o-wecie-ustawy-podatkowej-prezydent-karol-nawrocki-stanal-po-stronie-wielkich-koncernow-st9364256?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +22,7 @@
       "opis": "W Polsce pamiętaj o wyłączaniu silnika podczas postoju i skrobania szyb, aby uniknąć mandatu do 3 tysięcy złotych. Zwracaj też uwagę na nowe odcinkowe pomiary prędkości na drogach.",
       "time": "Dzisiaj, 11:29",
       "timestamp": 1796034596.2885814,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +33,7 @@
       "opis": "W polskich szkołach odbywają się próbne ewakuacje na wypadek zagrożeń z powietrza. Przypomnij dzieciom, aby zawsze spokojnie słuchały poleceń nauczycieli.",
       "time": "Dzisiaj, 11:29",
       "timestamp": 1796034596.2885828,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +44,7 @@
       "opis": "Niemieckie służby bezpieczeństwa informują o wydaniu pilnej aktualizacji dla narzędzia Wireshark, która łata kilkadziesiąt poważnych błędów. Należy jak najszybciej pobrać najnowszą wersję oprogramowania na swoich urządzeniach.",
       "time": "Dzisiaj, 11:29",
       "timestamp": 1796034596.288591,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html"
     },
     {
@@ -44,7 +55,7 @@
       "opis": "W Polsce IMGW wydało ostrzeżenia przed dotkliwym mrozem, a lokalne stacje notują temperatury poniżej -20 stopni Celsjusza. Sprawdzaj stan ogrzewania domowego i unikaj wychodzenia w czasie największych mrozów.",
       "time": "Dzisiaj, 11:29",
       "timestamp": 1796034596.2885916,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/prognoza/alerty-imgw-dotkliwy-mroz-i-silne-podmuchy-st9362006?source=rss"
     },
     {
@@ -55,7 +66,7 @@
       "opis": "W Polsce ABW ujawniła mechanizm opłacanych przez rosyjskie służby prowokacji z udziałem młodych osób. Służby monitorują sytuację, a granice pozostają pod stałą kontrolą bez bezpośredniego zagrożenia militarnego.",
       "time": "Dzisiaj, 11:29",
       "timestamp": 1796034596.288594,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/napisy-na-pomnikach-abw-jacek-dobrzynski-o-rosyjskich-prowokacjach-w-polsce-st9364129?source=rss"
     },
     {
@@ -66,7 +77,7 @@
       "opis": "W mediach społecznościowych w Niemczech krążą nieprawdziwe doniesienia o rzekomych czterech stopniach blokad i natychmiastowych startsperrach dla aut. W rzeczywistości unijne przepisy nie wprowadzają tak drastycznych i natychmiastowych restrykcji dla kierowców.",
       "time": "Dzisiaj, 11:29",
       "timestamp": 1796034596.288595,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/euro-7-startsperre-vier-stufen-faktencheck/?pk_campaign=feed&pk_kwd=euro-7-startsperre-vier-stufen-faktencheck"
     },
     {
@@ -299,42 +310,31 @@
       "timestamp": 1795957495.194068,
       "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpiecze24/cyberataki/cyberatak-sabotaz-i-dezinformacja-eksperci-o-slabosciach-systemow-ot"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[DE] Wstrzymanie budowy centrum danych Google w Belgii",
-      "opis": "Władze w Belgii wstrzymały nielegalną budowę nowego centrum danych firmy Google, mimo że stan surowy budynku był już gotowy. Służby nadzoru budowlanego interweniowały z powodu braku wymaganych zezwoleń środowiskowych.",
-      "time": "Dzisiaj, 12:55",
-      "timestamp": 1795953337.7406418,
-      "is_new": false,
-      "link": "https://www.golem.de/news/rechenzentrum-behoerden-stoppen-ungenehmigten-google-neubau-2611-215786.html"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🏥",
-      "tytul": "[PL] Atak na dostawcę oprogramowania medycznego",
-      "opis": "W Polsce firma drEryk poinformowała o nieuprawnionym dostępie do swoich systemów i wyłączeniu eRejestracji. Jeśli korzystasz z tej przychodni, sprawdź komunikaty placówki i monitoruj swoje dane.",
-      "time": "Dzisiaj, 11:57",
-      "timestamp": 1795949861.8592353,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Planowane wprowadzenie elektronicznej karty pacjenta",
-      "opis": "Polskie Ministerstwo Zdrowia skierowało do konsultacji projekt rozporządzenia wprowadzający elektroniczną kartę pacjenta z najważniejszymi danymi medycznymi. Nowe rozwiązanie ma usprawnić dostęp do historii leczenia w placówkach medycznych.",
-      "time": "Dzisiaj, 11:57",
-      "timestamp": 1795949861.8592463,
-      "is_new": false,
-      "link": "https://www.bankier.pl/wiadomosc/Po-e-recepcie-czas-na-karte-pacjenta-Polska-rozbudowuje-system-e-zdrowia-9235214.html"
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Neue Kraftstoffpreise an Tankstellen",
+      "opis": "An polnischen Tankstellen gelten neue Höchstpreise für Benzin und Diesel, die zu leichten Steigerungen führen. Autofahrer sollten geplante Tankstopps entsprechend einkalkulieren.",
+      "time": "Heute, 13:09",
+      "timestamp": 1796040635.6835918,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/ekonomia/news-we-wtorek-drozej-sa-nowe-maksymalne-ceny-paliw,nIdn,1028263"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Erhöhte Cyber-Wachsamkeit an der polnischen Grenze",
+      "opis": "Angesichts wiederkehrender digitaler Sabotageversuche gegen kritische Infrastrukturen in Polen bleiben die Sicherheitsbehörden in permanenter Alarmbereitschaft. Für Bürger besteht trotz der geopolitischen Spannungen aktuell keine unmittelbare physische Gefahr im Alltag.",
+      "time": "Heute, 13:09",
+      "timestamp": 1796040635.6835947,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -343,7 +343,7 @@
       "opis": "Instytut Meteorologii i Gospodarki Wodnej wydał alarmy przed dotkliwym mrozem w kilku województwach. Zabezpiecz instalacje wodne przed zamarzaniem i unikaj długiego przebywania na mrozie.",
       "time": "Heute, 11:29",
       "timestamp": 1796034605.6279516,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/prognoza/alerty-imgw-dotkliwy-mroz-i-silne-podmuchy-st9362006?source=rss"
     },
     {
@@ -354,7 +354,7 @@
       "opis": "W Polsce uruchomiono najdłuższy w kraju odcinkowy pomiar prędkości monitorujący kierowców na trasie. Przestrzegaj ograniczeń prędkości, aby uniknąć wysokich mandatów i utraty prawa jazdy.",
       "time": "Heute, 11:29",
       "timestamp": 1796034605.6279523,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/lodz/news-dzis-rusza-najdluzszy-odcinkowy-pomiar-predkosci-41-po,nIdn,1028230"
     },
     {
@@ -365,7 +365,7 @@
       "opis": "Das polnische Digitalisierungsministerium verzeichnete im laufenden Jahr über 100 Angriffe auf den Wasser- und Abwassersektor durch das russische Geheimdienstmilieu GRU. Die zuständigen Behörden betonen jedoch, dass die Wasserversorgung in Polen durch entsprechende Sicherheitsmaßnahmen geschützt ist.",
       "time": "Heute, 11:29",
       "timestamp": 1796034605.6279533,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/bezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
     },
     {
@@ -376,7 +376,7 @@
       "opis": "In sozialen Medien kursierende Berichte über drastische Startsperren und vier Stufen der EU-Abgasnorm Euro 7 entsprechen nicht den Tatsachen. Verlassen Sie sich bei neuen Gesetzen nur auf offizielle behördliche Mitteilungen.",
       "time": "Heute, 11:29",
       "timestamp": 1796034605.627955,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/euro-7-startsperre-vier-stufen-faktencheck/?pk_campaign=feed&pk_kwd=euro-7-startsperre-vier-stufen-faktencheck"
     },
     {
@@ -664,61 +664,6 @@
       "timestamp": 1795957500.3020656,
       "is_new": false,
       "link": "https://www.rmf24.pl/regiony/lublin/news-atak-rosji-na-ukraine-rzadowe-centrum-bezpieczenstwa-zaalarm,nIdn,1028129"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Großer Hallenbrand in Radom",
-      "opis": "In Radom in Polen kämpfen Einsatzkräfte seit mehreren Stunden gegen einen heftigen Brand in einer großen Halle. Die Bevölkerung in der Region wird zu Vorsicht aufgerufen.",
-      "time": "Heute, 12:55",
-      "timestamp": 1795953342.4033651,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/warszawa/news-potezny-pogzar-hali-w-radomiu-strazacy-walcza-z-ogniem-juz-ki,nIdn,1028142"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Deutlicher Kurseinbruch bei Kryptowegung",
-      "opis": "Der mit der Familie des US-Präsidenten verbundene Kryptotoken verlor innerhalb einer Nacht rund die Hälfte seines Wertes. Die internationalen Märkte zeigen sich davon weitgehend unbeeindruckt, während Anleger rechtliche Schritte einleiten.",
-      "time": "Heute, 12:55",
-      "timestamp": 1795953342.403366,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/token-world-liberty-financial-stracil-polowe-wartosci-w-jedna-noc-spolke-wspiera-rodzina-trumpa-st9363273"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "💻",
-      "tytul": "[DE] Veraltete Software-Versionen bei WordPress-Websites",
-      "opis": "Knapp ein Drittel aller WordPress-Websites nutzt veraltetes PHP ohne offiziellen Support. Betroffene Webseitenbetreiber sollten dringend auf eine unterstützte Version aktualisieren, um Sicherheitsrisiken zu vermeiden.",
-      "time": "Heute, 11:57",
-      "timestamp": 1795949873.8369272,
-      "is_new": false,
-      "link": "https://www.golem.de/news/websicherheit-an-silvester-verlieren-viele-wordpress-sites-php-support-2611-215784.html"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[EU] Neue Obergrenze für den Import chinesischer Hybridautos",
-      "opis": "Die Europäische Kommission hat eine verbindliche Verordnung erlassen, die den Import von Hybridfahrzeugen aus China ab Dezember auf knapp 192.000 Einheiten für einen Zeitraum von 200 Tagen limitiert. Damit soll der europäische Automobilmarkt vor plötzlichen Marktverzerrungen geschützt werden.",
-      "time": "Heute, 11:57",
-      "timestamp": 1795949873.8369288,
-      "is_new": false,
-      "link": "https://www.bankier.pl/wiadomosc/UE-ogranicza-import-chinskich-hybryd-Jest-konkretny-limit-na-200-dni-9234403.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Warnung vor kombinierten Cyberangriffen auf Infrastruktur",
-      "opis": "Experten warnen auf einem europäischen Kongress vor potenziellen gleichzeitigen Cyberangriffen und physischen Sabotageakten auf kritische Energiesysteme. Die Sicherheitsbehörden beobachten die Lage an den Grenzen und in der Versorgung, es besteht jedoch aktuell keine akute Panik.",
-      "time": "Heute, 11:57",
-      "timestamp": 1795949873.83693,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-sabotaz-i-dezinformacja-eksperci-o-slabosciach-systemow-ot"
     }
   ]
 }
