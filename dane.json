@@ -1,8 +1,30 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 13:09",
-  "next_update": "~14:10",
+  "updated_at": "30.11.2026, 14:36",
+  "next_update": "~15:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "⚡",
+      "tytul": "[PL] Awaria ciepłownicza w Płocku",
+      "opis": "W części Płocka nastąpiła duża awaria ciepłownicza pozbawiająca mieszkańców ogrzewania i ciepłej wody. Warto śledzić komunikaty lokalnego dostawcy ciepła i w razie przedłużającej się przerwy zadbać o alternatywne źródło ogrzewania w mieszkaniu.",
+      "time": "Dzisiaj, 14:36",
+      "timestamp": 1796045836.9211335,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "📱",
+      "tytul": "[UE] Uproszczenie zgłaszania treści w Meta",
+      "opis": "Komisja Europejska poinformowała, że koncern Meta uprości procedurę zgłaszania nielegalnych treści na Facebooku i Instagramie. Użytkownicy zyskają łatwiejszy dostęp do formularzy zgłoszeniowych i odwołań od decyzji platformy.",
+      "time": "Dzisiaj, 14:36",
+      "timestamp": 1796045836.9211388,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/tech/facebook-i-instagram-zmieniaja-zasady-zglaszania-nielegalnych-tresci-st9364774?source=rss"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -11,7 +33,7 @@
       "opis": "W Polsce rząd zapowiada powrót do projektów podnoszących progi podatkowe po prezydenckim wecie. Rada Polityki Pieniężnej podejmie w tym tygodniu kluczową decyzję odnośnie poziomu stóp procentowych w kraju.",
       "time": "Dzisiaj, 13:09",
       "timestamp": 1796040629.8909116,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/andrzej-domanski-o-wecie-ustawy-podatkowej-prezydent-karol-nawrocki-stanal-po-stronie-wielkich-koncernow-st9364256?source=rss"
     },
     {
@@ -288,31 +310,42 @@
       "timestamp": 1795961534.0663068,
       "is_new": false,
       "link": "https://tvn24.pl/polska/prezydent-karol-nawrocki-zawetowal-ustawe-dotyczaca-zmian-w-podatkach-komentarze-politykow-st9363284?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "💬",
-      "tytul": "[DE] Przejęcie konta na komunikatorze",
-      "opis": "W Niemczech przestępcy wykorzystali skradzione konto WhatsApp należące do znajomej, aby wyłudzić pieniądze na zakup laptopa. Zawsze potwierdzaj takie prośby osobiście lub dzwoniąc na znany numer telefonu.",
-      "time": "Dzisiaj, 14:04",
-      "timestamp": 1795957495.1940646,
-      "is_new": false,
-      "link": "https://www.mimikama.org/whatsapp-betrug-bonn-laptop-geld-freundin/?pk_campaign=feed&pk_kwd=whatsapp-betrug-bonn-laptop-geld-freundin"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Zagrożenia dla systemów przemysłowych",
-      "opis": "W Polsce eksperci ostrzegają przed rosnącym ryzykiem jednoczesnych cyberataków i sabotażu wymierzonych w instalacje energetyczne. Operatorzy infrastruktury krytycznej wdrażają dodatkowe środki ostrożności.",
-      "time": "Dzisiaj, 14:04",
-      "timestamp": 1795957495.194068,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpiecze24/cyberataki/cyberatak-sabotaz-i-dezinformacja-eksperci-o-slabosciach-systemow-ot"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "💻",
+      "tytul": "[DE] Sicherheitsupdates für Homebrew und Linux",
+      "opis": "Für Paketmanager wie Homebrew sowie den Linux-Kernel wurden neue Sicherheitsupdates veröffentlicht, um Programmfehler und potenzielle Systemrisiken zu beheben. Bitte aktualisieren Sie Ihre Systeme zeitnah auf die neuesten Versionen.",
+      "time": "Heute, 14:36",
+      "timestamp": 1796045855.9363701,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4874"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "📱",
+      "tytul": "[EU] Vereinfachte Meldung illegaler Inhalte auf Meta-Plattformen",
+      "opis": "Die EU hat Meta verpflichtet, die Meldung illegaler Inhalte auf Facebook und Instagram zu vereinfachen. Nutzer können nun schneller gegen die Löschung eigener Beiträge Einspruch einlegen.",
+      "time": "Heute, 14:36",
+      "timestamp": 1796045855.9363706,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/tech/facebook-i-instagram-zmieniaja-zasady-zglaszania-nielegalnych-tresci-st9364774"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Fernwärmeausfall in Płock",
+      "opis": "In Płock kam es zu einem großflächigen Ausfall der Wärme- und Warmwasserversorgung. Die Reparaturarbeiten dauern voraussichtlich bis Dienstag an.",
+      "time": "Heute, 14:36",
+      "timestamp": 1796045855.936371,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnwarszawa/okolice/plock-awaria-cieplownicza-w-plocku-kiedy-bedzie-cieplo-st9364782"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -321,7 +354,7 @@
       "opis": "An polnischen Tankstellen gelten neue Höchstpreise für Benzin und Diesel, die zu leichten Steigerungen führen. Autofahrer sollten geplante Tankstopps entsprechend einkalkulieren.",
       "time": "Heute, 13:09",
       "timestamp": 1796040635.6835918,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/ekonomia/news-we-wtorek-drozej-sa-nowe-maksymalne-ceny-paliw,nIdn,1028263"
     },
     {
@@ -332,7 +365,7 @@
       "opis": "Angesichts wiederkehrender digitaler Sabotageversuche gegen kritische Infrastrukturen in Polen bleiben die Sicherheitsbehörden in permanenter Alarmbereitschaft. Für Bürger besteht trotz der geopolitischen Spannungen aktuell keine unmittelbare physische Gefahr im Alltag.",
       "time": "Heute, 13:09",
       "timestamp": 1796040635.6835947,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
     },
     {
@@ -642,28 +675,6 @@
       "timestamp": 1795961538.7799532,
       "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/to-nie-sceny-filmowe-z-new-mad-maxa-a-co-st9360508?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[DE] Betrugsmasche über kompromittierte WhatsApp-Konten",
-      "opis": "Kriminelle übernehmen WhatsApp-Profile von Bekannten, um von Freunden finanzielle Hilfen zu erfordern. Bei ungewöhnlichen Geldforderungen über Messenger-Dienste sollte die Person immer telefonisch über eine bekannte Nummer kontaktiert werden.",
-      "time": "Heute, 14:04",
-      "timestamp": 1795957500.3020647,
-      "is_new": false,
-      "link": "https://www.mimikama.org/whatsapp-betrug-bonn-laptop-geld-freundin/?pk_campaign=feed&pk_kwd=whatsapp-betrug-bonn-laptop-geld-freundin"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Rządowe Centrum Bezpieczeństwa ostrzega przed sytuacją",
-      "opis": "Das polnische Rządowe Centrum Bezpieczeństwa hat im Zusammenhang mit aktuellen Angriffen in der Ukraine Warnungen ausgegeben. Bürger in den betroffenen Regionen werden gebeten, offizielle Verlautbarungen zu beachten.",
-      "time": "Heute, 14:04",
-      "timestamp": 1795957500.3020656,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/lublin/news-atak-rosji-na-ukraine-rzadowe-centrum-bezpieczenstwa-zaalarm,nIdn,1028129"
     }
   ]
 }
