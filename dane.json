@@ -1,8 +1,30 @@
 {
   "date": "2026-11-30",
-  "updated_at": "30.11.2026, 16:14",
-  "next_update": "~17:10",
+  "updated_at": "30.11.2026, 18:11",
+  "next_update": "~19:10",
   "PL": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "❄️",
+      "tytul": "[UE] Atak zimy i trudne warunki w Europie",
+      "opis": "W Europie gwałtowny atak zimy w Bułgarii i Rumunii spowodował przerwy w dostawach prądu oraz poważne utrudnienia na kolei i lotniskach. W Polsce autostrada A4 koło Zgorzelca została zablokowana po tragicznym wypadku na granicy.",
+      "time": "Dzisiaj, 18:11",
+      "timestamp": 1796058696.0613525,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/swiat/bulgaria-chaos-na-lotnisku-i-kolei-po-ataku-zimy-st9365318?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "🛡️",
+      "tytul": "[PL] Zgubiony granatnik podczas ćwiczeń na Mazowszu",
+      "opis": "W Polsce wojsko zaapelowało do mieszkańców Mazowsza po tym, jak żołnierz zgubił granatnik podczas ćwiczeń terenowych. W razie odnalezienia przedmiotów wojskowych nie dotykaj ich i natychmiast powiadom policję.",
+      "time": "Dzisiaj, 18:11",
+      "timestamp": 1796058696.0613542,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/warszawa/news-zolnierz-zgubil-granatnik-podczas-cwiczen-wojsko-apeluje-do-,nIdn,1028322"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Granice i bezpieczeństwo",
@@ -11,7 +33,7 @@
       "opis": "[UE] Władze Estonii podjęły decyzję o całkowitym zamknięciu drogowych przejść granicznych z Rosją ze względów bezpieczeństwa i obawy przed sabotażem. Ruch zostanie wstrzymany 30 listopada o godzinie 19:00 czasu lokalnego.",
       "time": "Dzisiaj, 16:14",
       "timestamp": 1796051677.8062844,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201?source=rss"
     },
     {
@@ -22,7 +44,7 @@
       "opis": "[PL] Polskie dowództwo operacyjne ostrzega przed możliwymi dużymi atakami rakietowymi ze strony Rosji w pobliżu polskiej granicy. Służby pozostają w stanie podwyższonej gotowości w związku z sytuacją za wschodnią granicą.",
       "time": "Dzisiaj, 16:14",
       "timestamp": 1796051677.806286,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/alerty-rcb-dla-lubelszczyzny-i-podkarpacia-duzy-rosyjski-atak-moze-nadejsc-w-kilka-dni-st9363944?source=rss"
     },
     {
@@ -266,31 +288,31 @@
       "timestamp": 1795974727.3599918,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Wyższa opłata miejscowa w Zakopanem",
-      "opis": "W Polsce Rada Miasta Zakopane uchwaliła podwyższenie opłaty miejscowej dla turystów od 1 stycznia 2027 roku. Stawka wzrośnie z 2 do 5 zł za każdą dobę spędzoną na terenie miasta.",
-      "time": "Dzisiaj, 17:54",
-      "timestamp": 1795971305.7484689,
-      "is_new": false,
-      "link": "https://www.bankier.pl/wiadomosc/Drozszy-pobyt-pod-Tatrami-Zakopane-siega-po-maksymalna-stawke-9235668.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[UE] Spekulacje wokół rosyjskiej broni atomowej",
-      "opis": "W internecie pojawiły się niepotwierdzone nagrania sugerujące rzekome przerzucanie rosyjskiej broni atomowej. Eksperci ds. bezpieczeństwa wskazują, że materiały te mają charakter dezinformacyjny i służą wywołaniu niepokoju.",
-      "time": "Dzisiaj, 17:54",
-      "timestamp": 1795971305.7484713,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/swiat/news-rosja-przerzuca-bron-atomowa-w-sieci-nieprzypadkowo-pojawilo,nIdn,1028178"
     }
   ],
   "DE": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Manipulation von Bildmaterial im Kontext des Konflikts",
+      "opis": "In Online-Netzwerken tauchen gezielt gefälschte Videos und Aufnahmen auf, die angeblich ukrainische Soldaten bei Übergriffen zeigen sollen. Fachleute stufen diese Inhalte als koordinierte Desinformation ein, weshalb solche Berichte stets kritisch hinterfragt werden sollten.",
+      "time": "Heute, 18:11",
+      "timestamp": 1796058702.1169498,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/swiat/granat-na-drzwiach-rodzina-w-piwnicy-nagranie-ma-obciazac-ukrainskich-zolnierzy-st9359224?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Verlorener Granatwerfer bei Militärübungen in Masowien",
+      "opis": "Während einer Militärübung in der Woiwodschaft Masowien hat ein Soldat einen Granatwerfer verloren, woraufhin das Militär die Anwohner eindringlich zur Vorsicht aufgerufen hat. Die Region bleibt trotz dieses Vorfalls sicher, die Suche nach dem Gegenstand läuft.",
+      "time": "Heute, 18:11",
+      "timestamp": 1796058702.11695,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/warszawa/news-zolnierz-zgubil-granatnik-podczas-cwiczen-wojsko-apeluje-do-,nIdn,1028322"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -299,7 +321,7 @@
       "opis": "In Płock kam es zu einer schweren Havarie im Wärmenetz, wodurch zeitweise etwa 40.000 Menschen ohne Heizung und Warmwasser waren. Die Reparaturarbeiten liefen auf Hochtouren, um die Versorgung schrittweise wiederherzustellen.",
       "time": "Heute, 16:14",
       "timestamp": 1796051683.9804223,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnwarszawa/okolice/plock-awaria-cieplownicza-w-plocku-kiedy-bedzie-cieplo-st9364782?source=rss"
     },
     {
@@ -310,7 +332,7 @@
       "opis": "Ab Dezember gelten in Polen neue, angepasste Hinzuverdienstgrenzen für Frührentner und Bezieher von Erwerbsminderungsrenten. Betroffene können dadurch höhere Beträge dazuverdienen, ohne eine Kürzung oder Aussetzung ihrer Leistungen durch den Rentenversicherungsträger zu riskieren.",
       "time": "Heute, 16:14",
       "timestamp": 1796051683.9804235,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/dorabianie-emerytow-i-rencistow-nowe-limity-st9365135?source=rss"
     },
     {
@@ -609,50 +631,6 @@
       "timestamp": 1795974732.4641323,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Starke Frostwelle und Glätte in Polen",
-      "opis": "In Polen warnen die Meteorologen vor starkem Frost und gefährlicher Glätte auf den Straßen. Autofahrer sollten ihre Fahrweise an die winterlichen Bedingungen anpassen und vorsichtig fahren.",
-      "time": "Heute, 17:54",
-      "timestamp": 1795971309.9368744,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/pogoda/news-siarczysty-mroz-gololedz-na-drogach-niebezpiecznie-co-szykuj,nIdn,1028141"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Erhöhung der Kurtaxe in Zakopane",
-      "opis": "Der Stadtrat in Zakopane hat beschlossen, die lokale Kurtaxe ab dem 1. Januar 2027 auf den Höchstsatz von 5 Zloty pro Übernachtung anzuheben. Reisende müssen sich somit auf höhere Zusatzkosten bei Urlaubsaufenthalten im polnischen Tourismusort einstellen.",
-      "time": "Heute, 17:54",
-      "timestamp": 1795971309.9368758,
-      "is_new": false,
-      "link": "https://www.bankier.pl/wiadomosc/Drozszy-pobyt-pod-Tatrami-Zakopane-siega-po-maksymalna-stawke-9235668.html"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[EU] Geplante Neuregelung für Hybridfahrzeuge",
-      "opis": "Die Europäische Kommission schlägt vor, neue Berechnungsregeln für die CO2-Emissionen bestimmter Plug-in-Hybridfahrzeuge auf den 1. Januar 2030 zu verschieben. Dies betrifft Autos, die rein elektrisch mindestens 80 Kilometer weit fahren können.",
-      "time": "Heute, 16:52",
-      "timestamp": 1795967567.1694438,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/nowe-zasady-obliczania-emisji-co2-dla-producentow-samochodow-hybrydowych-komisja-europejska-proponuje-odroczenie-st9363401?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[US] Größte Bankenpleite seit zwei Jahren in den USA",
-      "opis": "Der US-Bankenregulator hat die Schließung des sechs Milliarden Dollar schweren Instituts United Fidelity angekündigt. Dies stellt die größte derartige Bankenpleite in den Vereinigten Staaten seit mehr als zwei Jahren dar.",
-      "time": "Heute, 16:52",
-      "timestamp": 1795967567.169444,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/upadlosc-banku-united-fidelity-w-usa-najwieksze-zamkniecie-od-kwietnia-2024-roku-st9363529?source=rss"
     }
   ]
 }
