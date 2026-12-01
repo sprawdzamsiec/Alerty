@@ -1,8 +1,63 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 16:19",
-  "next_update": "~17:10",
+  "updated_at": "01.12.2026, 19:02",
+  "next_update": "~20:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "💳",
+      "tytul": "[PL] Wyciek danych kart płatniczych",
+      "opis": "Sklep Smartspot potwierdził wyciek danych kart klientów kupujących w połowie listopada. Sprawdź wyciągi z konta i w razie podejrzanych transakcji natychmiast zastrzeż kartę w banku.",
+      "time": "Dzisiaj, 19:02",
+      "timestamp": 1796148246.8940842,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🎮",
+      "tytul": "[PL] Bezpieczeństwo podczas korzystania ze smartfonów",
+      "opis": "Przypomnij dzieciom, że aplikacje rządowe i bankowe w telefonach służą wyłącznie dorosłym i nie należy instalować na nich nieznanych gier z niepewnych źródeł. Uczul najmłodszych, aby w przypadku znalezienia porzuconego telefonu lub dziwnego sprzętu elektronicznego natychmiast powiadomili rodziców.",
+      "time": "Dzisiaj, 19:02",
+      "timestamp": 1796148246.8940933,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[PL] Innowacje w bankowości",
+      "opis": "mBank zapowiedział wdrożenie asystenta AI w swojej aplikacji mobilnej, co ma wpłynąć na sposób zarządzania finansami osobistymi. Zmiana ta jest częścią szerszej strategii cyfryzacji sektora bankowego w Polsce.",
+      "time": "Dzisiaj, 19:02",
+      "timestamp": 1796148246.894102,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/biznes-i-finanse/finansowy-spokoj-dzieki-aplikacji-bankowej-mbank-wyznacza-nowy-kierunek-bankowosci-mobilnej"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Przechwycenie rosyjskiego samolotu koło Ustki",
+      "opis": "W Polsce ministerstwo obrony poinformowało o profesjonalnym przechwyceniu rosyjskiego samolotu przez polskie myśliwce w odległości 50 km od Ustki. Sytuacja w polskiej przestrzeni powietrznej jest w pełni kontrolowana przez siły zbrojne NATO.",
+      "time": "Dzisiaj, 19:02",
+      "timestamp": 1796148246.8941038,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-szef-mon-rosyjski-samolot-przechwycony-przez-polskie-mysliwc,nIdn,1028519"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[PL] Fake newsy naukowe",
+      "opis": "W sieci pojawiają się sensacyjne doniesienia o rzekomym rozwiązaniu wielkich problemów matematycznych przez AI. Traktuj takie informacje z dystansem, dopóki nie zostaną potwierdzone przez środowiska akademickie.",
+      "time": "Dzisiaj, 19:02",
+      "timestamp": 1796148246.8941097,
+      "is_new": true,
+      "link": "https://sekurak.pl/kim-jest-peter-shor-gdzie-jest-gora-a-gdzie-dol-czy-pnp-oraz-dlaczego-sekurak-dolaczyl-do-grupy-sprawdzajacej-grupe-sprawdzajaca/"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +66,7 @@
       "opis": "W Grecji i Czechach doszło do cyberataków na systemy rządowe oraz portale obywatelskie. Lokalne służby w obu krajach pracują nad pełnym przywróceniem bezpieczeństwa i dostępności usług.",
       "time": "Dzisiaj, 16:19",
       "timestamp": 1796138394.430254,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-czeska-administracje-sluzby-badaja-incydent"
     },
     {
@@ -22,7 +77,7 @@
       "opis": "W Polsce odnotowano masową wysyłkę oszukańczych wiadomości SMS podszywających się pod Inspekcję Transportu Drogowego oraz firm kurierskich. Przestępcy próbują wyłudzić dane i pieniądze, dlatego nie należy klikać w przesyłane linki.",
       "time": "Dzisiaj, 16:19",
       "timestamp": 1796138394.4302552,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/falszywe-sms-y-o-paczkach-i-mandatach-nie-dajmy-sie-poniesc-presji-czasu-st9366315?source=rss"
     },
     {
@@ -33,7 +88,7 @@
       "opis": "Polscy naukowcy po raz pierwszy potwierdzili obecność materiału genetycznego wirusa Zachodniego Nilu w komarach odłowionych we Wrocławiu. Patogen ten może wywoływać zapalenie opon mózgowych, dlatego warto stosować środki ochrony przed ukąszeniami.",
       "time": "Dzisiaj, 16:19",
       "timestamp": 1796138394.4302588,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/zdrowie/grozny-wirus-w-polsce-naukowcy-po-raz-pierwszy-wykryli-wirusa-zachodniego-nilu-u-komarow-z-wroclawia-st9366685?source=rss"
     },
     {
@@ -44,7 +99,7 @@
       "opis": "Ministerstwo Finansów uruchomiło portal informacyjny poświęcony Osobistym Kontom Inwestycyjnym, które zaczną działać od 1 stycznia 2027 roku. Nowe rozwiązanie pozwoli dorosłym na oszczędzanie i inwestowanie na preferencyjnych zasadach podatkowych.",
       "time": "Dzisiaj, 16:19",
       "timestamp": 1796138394.4302595,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/osobiste-konto-inwestycyjne-od-2027-roku-jaki-limit-inwestycji-podatek-od-zyskow-zasady-oki-st9366615?source=rss"
     },
     {
@@ -288,31 +343,86 @@
       "timestamp": 1796066081.390042,
       "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/granat-na-drzwiach-rodzina-w-piwnicy-nagranie-ma-obciazac-ukrainskich-zolnierzy-st9359224?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "❄️",
-      "tytul": "[UE] Atak zimy i trudne warunki w Europie",
-      "opis": "W Europie gwałtowny atak zimy w Bułgarii i Rumunii spowodował przerwy w dostawach prądu oraz poważne utrudnienia na kolei i lotniskach. W Polsce autostrada A4 koło Zgorzelca została zablokowana po tragicznym wypadku na granicy.",
-      "time": "Dzisiaj, 18:11",
-      "timestamp": 1796058696.0613525,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/swiat/bulgaria-chaos-na-lotnisku-i-kolei-po-ataku-zimy-st9365318?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "🛡️",
-      "tytul": "[PL] Zgubiony granatnik podczas ćwiczeń na Mazowszu",
-      "opis": "W Polsce wojsko zaapelowało do mieszkańców Mazowsza po tym, jak żołnierz zgubił granatnik podczas ćwiczeń terenowych. W razie odnalezienia przedmiotów wojskowych nie dotykaj ich i natychmiast powiadom policję.",
-      "time": "Dzisiaj, 18:11",
-      "timestamp": 1796058696.0613542,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/warszawa/news-zolnierz-zgubil-granatnik-podczas-cwiczen-wojsko-apeluje-do-,nIdn,1028322"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Datenzugriff bei Straftäter-Handy",
+      "opis": "Ermittler konnten Sicherheitsvorkehrungen an einem Mobiltelefon eines Täters in Krakau teilweise umgehen. Dies unterstreicht die Bedeutung starker Verschlüsselung für private Endgeräte.",
+      "time": "Heute, 19:02",
+      "timestamp": 1796148266.2013485,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/krakow/news-biegli-uzyskali-czesciowy-dostep-do-telefonu-zamachowca-z-kr,nIdn,1028438"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🌐",
+      "tytul": "[PL] Aktualisierung für Mikrotik-Router erforderlich",
+      "opis": "In der Software von Mikrotik-Routern wurde eine Schwachstelle bei der Netzwerkverifizierung gefunden. Installieren Sie zeitnah die vom Hersteller bereitgestellte Systemaktualisierung.",
+      "time": "Heute, 19:02",
+      "timestamp": 1796148266.2013574,
+      "is_new": true,
+      "link": "https://cert.pl/posts/2026/12/CVE-2026-67280/"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "📱",
+      "tytul": "[PL] Einschränkungen bei der mObywatel-App",
+      "opis": "Ältere Smartphone-Modelle verlieren in Kürze die Unterstützung für die staatliche mObywatel-App. Prüfen Sie, ob Ihr Gerät die aktuellen Systemanforderungen noch erfüllt.",
+      "time": "Heute, 19:02",
+      "timestamp": 1796148266.201358,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-masz-tego-smartfona-wkrotce-stracisz-dostep-do-mobywatela,nIdn,1028422"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[CZ] Störung im tschechischen Bürgerportal",
+      "opis": "Das tschechische Bürgerportal und digitale Dokumente waren nach einem Abwehrversuch vorübergehend nicht erreichbar. Die zuständigen Behörden arbeiten an der vollständigen Wiederherstellung der Dienste.",
+      "time": "Heute, 19:02",
+      "timestamp": 1796148266.201359,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-czeska-administracje-sluzby-badaja-incydent"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "🇬🇷",
+      "tytul": "[GR] Cybervorfall bei griechischen Ministerien",
+      "opis": "Griechische Regierungsbehörden wurden Ziel eines digitalen Angriffs auf interne Netzwerke. Es wurden keine Einschränkungen für den Reiseverkehr oder Bürger bekannt.",
+      "time": "Heute, 19:02",
+      "timestamp": 1796148266.20136,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-greckie-ministerstwa-podejrzenia-padaja-na-chinskich-hakerow"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Gefahrstoffaustritt in Schwimmbad",
+      "opis": "In einem Schwimmbad in Skierniewice kam es zu einem gefährlichen Leck, das eine Evakuierung erforderte. Meiden Sie bei entsprechenden Warnungen der Behörden betroffene öffentliche Einrichtungen.",
+      "time": "Heute, 19:02",
+      "timestamp": 1796148266.2013605,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/lodz/news-niebezpieczny-wyciek-na-basenie-w-skierniewicach-ewakuacja-i,nIdn,1028527"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Änderungen im Bahnverkehr",
+      "opis": "Ab dem 13. Dezember treten in Polen neue Fahrpläne mit zusätzlichen Verbindungen und reaktivierten Strecken in Kraft. Informieren Sie sich vor Reiseantritt über die neuen Abfahrtszeiten.",
+      "time": "Heute, 19:02",
+      "timestamp": 1796148266.2013624,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-wiecej-pociagow-nowe-przystanki-i-powrot-na-nieczynne-trasy-,nIdn,1028468"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Kinder & Jugendliche",
@@ -321,7 +431,7 @@
       "opis": "Klicke niemals auf Links in SMS von unbekannten Absendern, die von dir Geld oder Daten fordern. Zeige solche Nachrichten sofort deinen Eltern.",
       "time": "Heute, 16:19",
       "timestamp": 1796138402.3211734,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -332,7 +442,7 @@
       "opis": "Betrüger versenden in Polen massenhaft gefälschte Textnachrichten im Namen von Transportbehörden und Paketdiensten. Ignorieren Sie Aufforderungen zur schnellen Begleichung angeblicher Gebühren.",
       "time": "Heute, 16:19",
       "timestamp": 1796138402.321176,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/falszywe-sms-y-o-paczkach-i-mandatach-nie-dajmy-sie-poniesc-presji-czasu-st9366315?source=rss"
     },
     {
@@ -343,7 +453,7 @@
       "opis": "Wissenschaftler haben in Polen erstmals das genetische Material des West-Nil-Virus bei Mücken in Breslau nachgewiesen. Schützen Sie sich in der warmen Jahreszeit wirksam vor Mückenstichen.",
       "time": "Heute, 16:19",
       "timestamp": 1796138402.3211782,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/zdrowie/grozny-wirus-w-polsce-naukowcy-po-raz-pierwszy-wykryli-wirusa-zachodniego-nilu-u-komarow-z-wroclawia-st9366685?source=rss"
     },
     {
@@ -354,7 +464,7 @@
       "opis": "Das polnische Finanzministerium hat ein Portal für neue, steuerlich begünstigte Anlagekonten gestartet, die ab Januar 2027 verfügbar sein werden. Informieren Sie sich rechtzeitig über die konkreten Freigrenzen und Bedingungen.",
       "time": "Heute, 16:19",
       "timestamp": 1796138402.3211787,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/osobiste-konto-inwestycyjne-od-2027-roku-jaki-limit-inwestycji-podatek-od-zyskow-zasady-oki-st9366615?source=rss"
     },
     {
@@ -365,7 +475,7 @@
       "opis": "Der Bundestag hat den Bundeshaushalt für das Jahr 2027 mit einem Volumen von rund 555,9 Milliarden Euro verabschiedet. Die steigenden Ausgaben sind vor allem auf höhere Verteidigungsausgaben und wachsende Schuldenkosten zurückzuführen.",
       "time": "Heute, 16:19",
       "timestamp": 1796138402.321179,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt"
     },
     {
@@ -664,28 +774,6 @@
       "timestamp": 1796066087.5691469,
       "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/przemyslowa-ai-szansa-na-technologiczna-niezaleznosc-europy"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Manipulation von Bildmaterial im Kontext des Konflikts",
-      "opis": "In Online-Netzwerken tauchen gezielt gefälschte Videos und Aufnahmen auf, die angeblich ukrainische Soldaten bei Übergriffen zeigen sollen. Fachleute stufen diese Inhalte als koordinierte Desinformation ein, weshalb solche Berichte stets kritisch hinterfragt werden sollten.",
-      "time": "Heute, 18:11",
-      "timestamp": 1796058702.1169498,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/swiat/granat-na-drzwiach-rodzina-w-piwnicy-nagranie-ma-obciazac-ukrainskich-zolnierzy-st9359224?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Verlorener Granatwerfer bei Militärübungen in Masowien",
-      "opis": "Während einer Militärübung in der Woiwodschaft Masowien hat ein Soldat einen Granatwerfer verloren, woraufhin das Militär die Anwohner eindringlich zur Vorsicht aufgerufen hat. Die Region bleibt trotz dieses Vorfalls sicher, die Suche nach dem Gegenstand läuft.",
-      "time": "Heute, 18:11",
-      "timestamp": 1796058702.11695,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/warszawa/news-zolnierz-zgubil-granatnik-podczas-cwiczen-wojsko-apeluje-do-,nIdn,1028322"
     }
   ]
 }
