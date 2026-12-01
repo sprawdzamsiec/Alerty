@@ -1,8 +1,41 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 19:02",
-  "next_update": "~20:10",
+  "updated_at": "01.12.2026, 21:03",
+  "next_update": "~22:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "❄️",
+      "tytul": "[PL] Ostrzeżenia przed śliskością i mgłami",
+      "opis": "Instytut Meteorologii i Gospodarki Wodnej ostrzega przed opadami marznącymi w Polsce, które tworzą gołoledź na drogach. Zachowaj szczególną ostrożność podczas jazdy i spacerów w najbliższych dniach.",
+      "time": "Dzisiaj, 21:03",
+      "timestamp": 1796155449.007313,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🏊",
+      "tytul": "[PL] Niebezpieczny wyciek na pływalni w Skierniewicach",
+      "opis": "W wyniku awarii i trudności z oddychaniem na basenie w Skierniewicach hospitalizowano pięć osób. Unikaj korzystania z obiektów, w których zgłoszono problemy z wentylacją lub jakością wody.",
+      "time": "Dzisiaj, 21:03",
+      "timestamp": 1796155449.0073135,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[PL] Decyzja KNF wobec menedżerów LPP",
+      "opis": "Komisja Nadzoru Finansowego nałożyła kary finansowe na członków zarządu spółki LPP za uchybienia w raportach rocznych. Informacja ta ma istotne znaczenie dla inwestorów na krajowym rynku kapitałowym.",
+      "time": "Dzisiaj, 21:03",
+      "timestamp": 1796155449.0073287,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/knf-nalozyla-kary-na-prezesa-i-menedzerow-lpp-za-naruszenie-obowiazkow-informacyjnych-st9367115?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +44,7 @@
       "opis": "Sklep Smartspot potwierdził wyciek danych kart klientów kupujących w połowie listopada. Sprawdź wyciągi z konta i w razie podejrzanych transakcji natychmiast zastrzeż kartę w banku.",
       "time": "Dzisiaj, 19:02",
       "timestamp": 1796148246.8940842,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +55,7 @@
       "opis": "Przypomnij dzieciom, że aplikacje rządowe i bankowe w telefonach służą wyłącznie dorosłym i nie należy instalować na nich nieznanych gier z niepewnych źródeł. Uczul najmłodszych, aby w przypadku znalezienia porzuconego telefonu lub dziwnego sprzętu elektronicznego natychmiast powiadomili rodziców.",
       "time": "Dzisiaj, 19:02",
       "timestamp": 1796148246.8940933,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +66,7 @@
       "opis": "mBank zapowiedział wdrożenie asystenta AI w swojej aplikacji mobilnej, co ma wpłynąć na sposób zarządzania finansami osobistymi. Zmiana ta jest częścią szerszej strategii cyfryzacji sektora bankowego w Polsce.",
       "time": "Dzisiaj, 19:02",
       "timestamp": 1796148246.894102,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/finansowy-spokoj-dzieki-aplikacji-bankowej-mbank-wyznacza-nowy-kierunek-bankowosci-mobilnej"
     },
     {
@@ -44,7 +77,7 @@
       "opis": "W Polsce ministerstwo obrony poinformowało o profesjonalnym przechwyceniu rosyjskiego samolotu przez polskie myśliwce w odległości 50 km od Ustki. Sytuacja w polskiej przestrzeni powietrznej jest w pełni kontrolowana przez siły zbrojne NATO.",
       "time": "Dzisiaj, 19:02",
       "timestamp": 1796148246.8941038,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-szef-mon-rosyjski-samolot-przechwycony-przez-polskie-mysliwc,nIdn,1028519"
     },
     {
@@ -55,7 +88,7 @@
       "opis": "W sieci pojawiają się sensacyjne doniesienia o rzekomym rozwiązaniu wielkich problemów matematycznych przez AI. Traktuj takie informacje z dystansem, dopóki nie zostaną potwierdzone przez środowiska akademickie.",
       "time": "Dzisiaj, 19:02",
       "timestamp": 1796148246.8941097,
-      "is_new": true,
+      "is_new": false,
       "link": "https://sekurak.pl/kim-jest-peter-shor-gdzie-jest-gora-a-gdzie-dol-czy-pnp-oraz-dlaczego-sekurak-dolaczyl-do-grupy-sprawdzajacej-grupe-sprawdzajaca/"
     },
     {
@@ -299,53 +332,42 @@
       "timestamp": 1796072136.8574271,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🎮",
-      "tytul": "[PL] Ostrożność przy klikaniu w reklamy w sieci",
-      "opis": "Uczul dzieci i młodzież, aby nigdy nie klikały w atrakcyjne reklamy obiecujące darmowe nagrody, vouchery czy bony. Takie strony często służą oszustom do kradzieży danych wrażliwych.",
-      "time": "Dzisiaj, 20:14",
-      "timestamp": 1796066081.3900266,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] – Praca i Czas Wolny",
-      "opis": "Zgodnie z obowiązującymi przepisami w Polsce, tegoroczna Wigilia (24 grudnia) będzie dniem wolnym od pracy. Sklepy pozostaną zamknięte nieprzerwanie aż do niedzieli.",
-      "time": "Dzisiaj, 20:14",
-      "timestamp": 1796066081.3900378,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/dla-pracownika/24-grudnia-2026-czy-wigilia-jest-dniem-wolnym-od-pracy-st9365206?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "✈️",
-      "tytul": "[PL] Ekstradycja podejrzanych o sabotaż stacji Starlink",
-      "opis": "Niemiecka prokuratura zdecydowała o wydaniu Polsce dwóch obywateli Turcji podejrzanych o podpalenie stacji Starlink na zlecenie rosyjskich służb. Do aktu sabotażu doszło wcześniej we wrześniu.",
-      "time": "Dzisiaj, 20:14",
-      "timestamp": 1796066081.390041,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/podpalenie-stacji-starlink-w-woli-krobowskiej-jest-decyzja-o-ekstradycji-dwoch-obywateli-turcji-st9365455?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[PL] Sprostowanie nagrania z Ukrainy",
-      "opis": "Analitycy zweryfikowali krążące w sieci nagranie rzekomo przedstawiające ukraińskich żołnierzy zostawiających granat na drzwiach piwnicy z rodziną. Materiał okazał się elementem dezinformacji niemającym poparcia w faktach.",
-      "time": "Dzisiaj, 20:14",
-      "timestamp": 1796066081.390042,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/swiat/granat-na-drzwiach-rodzina-w-piwnicy-nagranie-ma-obciazac-ukrainskich-zolnierzy-st9359224?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "📌",
+      "tytul": "[DE] Sicherheitsupdates für Foxit PDF Reader und Editor",
+      "opis": "Für den weit verbreiteten Foxit PDF Reader wurden mehrere Schwachstellen entdeckt, die Angreifer für Datenzugriffe ausnutzen können. Installieren Sie umgehend die aktuellen Aktualisierungen für Ihre PDF-Software.",
+      "time": "Heute, 21:03",
+      "timestamp": 1796155455.13722,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4904"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇪🇺",
+      "tytul": "[EU] Neue strenge Regulierungen für Künstliche Intelligenz treten in Kraft",
+      "opis": "Die Europäische Union verschärft die Vorschriften für den Einsatz von Künstlicher Intelligenz und verbietet unter anderem bestimmte missbräuchliche Bildbearbeitungsanwendungen. Anbieter von KI-Inhalten müssen generierte Materialien ab sofort zwingend als solche kennzeichnen.",
+      "time": "Heute, 21:03",
+      "timestamp": 1796155455.137221,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/tech/nowe-przepisy-o-ai-od-2-grudnia-co-sie-zmienia-st9366986?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "✈️",
+      "tytul": "[PL/EU] Abfangen eines russischen Aufklärungsflugzeugs über der Ostsee",
+      "opis": "Polnische Kampfjets fingen 50 Kilometer nördlich von Ustka über internationalen Gewässern der Ostsee ein russisches Aufklärungsflugzeug ab. Es gab dabei keine Verletzung des polnischen Luftraums, die Sicherheitslage an der NATO-Ostflanke bleibt stabil.",
+      "time": "Heute, 21:03",
+      "timestamp": 1796155455.1372223,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/przechwycono-rosyjski-samolot-rozpoznawczy-il-20-50-kilometrow-od-ustki-szef-mon-wladyslaw-kosiniak-kamysz-o-szczegolach-st9367073?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -354,7 +376,7 @@
       "opis": "Ermittler konnten Sicherheitsvorkehrungen an einem Mobiltelefon eines Täters in Krakau teilweise umgehen. Dies unterstreicht die Bedeutung starker Verschlüsselung für private Endgeräte.",
       "time": "Heute, 19:02",
       "timestamp": 1796148266.2013485,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/krakow/news-biegli-uzyskali-czesciowy-dostep-do-telefonu-zamachowca-z-kr,nIdn,1028438"
     },
     {
@@ -365,7 +387,7 @@
       "opis": "In der Software von Mikrotik-Routern wurde eine Schwachstelle bei der Netzwerkverifizierung gefunden. Installieren Sie zeitnah die vom Hersteller bereitgestellte Systemaktualisierung.",
       "time": "Heute, 19:02",
       "timestamp": 1796148266.2013574,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cert.pl/posts/2026/12/CVE-2026-67280/"
     },
     {
@@ -376,7 +398,7 @@
       "opis": "Ältere Smartphone-Modelle verlieren in Kürze die Unterstützung für die staatliche mObywatel-App. Prüfen Sie, ob Ihr Gerät die aktuellen Systemanforderungen noch erfüllt.",
       "time": "Heute, 19:02",
       "timestamp": 1796148266.201358,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-masz-tego-smartfona-wkrotce-stracisz-dostep-do-mobywatela,nIdn,1028422"
     },
     {
@@ -387,7 +409,7 @@
       "opis": "Das tschechische Bürgerportal und digitale Dokumente waren nach einem Abwehrversuch vorübergehend nicht erreichbar. Die zuständigen Behörden arbeiten an der vollständigen Wiederherstellung der Dienste.",
       "time": "Heute, 19:02",
       "timestamp": 1796148266.201359,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-czeska-administracje-sluzby-badaja-incydent"
     },
     {
@@ -398,7 +420,7 @@
       "opis": "Griechische Regierungsbehörden wurden Ziel eines digitalen Angriffs auf interne Netzwerke. Es wurden keine Einschränkungen für den Reiseverkehr oder Bürger bekannt.",
       "time": "Heute, 19:02",
       "timestamp": 1796148266.20136,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-greckie-ministerstwa-podejrzenia-padaja-na-chinskich-hakerow"
     },
     {
@@ -409,7 +431,7 @@
       "opis": "In einem Schwimmbad in Skierniewice kam es zu einem gefährlichen Leck, das eine Evakuierung erforderte. Meiden Sie bei entsprechenden Warnungen der Behörden betroffene öffentliche Einrichtungen.",
       "time": "Heute, 19:02",
       "timestamp": 1796148266.2013605,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/lodz/news-niebezpieczny-wyciek-na-basenie-w-skierniewicach-ewakuacja-i,nIdn,1028527"
     },
     {
@@ -420,7 +442,7 @@
       "opis": "Ab dem 13. Dezember treten in Polen neue Fahrpläne mit zusätzlichen Verbindungen und reaktivierten Strecken in Kraft. Informieren Sie sich vor Reiseantritt über die neuen Abfahrtszeiten.",
       "time": "Heute, 19:02",
       "timestamp": 1796148266.2013624,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-wiecej-pociagow-nowe-przystanki-i-powrot-na-nieczynne-trasy-,nIdn,1028468"
     },
     {
@@ -741,39 +763,6 @@
       "timestamp": 1796072141.9136057,
       "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Betrugswelle mit gefälschten Tankgutscheinen",
-      "opis": "Kriminelle versuchen derzeit über betrügerische Online-Werbung, die den Tankstellenbetreiber Orlen imitieren, sensible Zahlungsdaten abzufangen. Nutzen Sie keine vermeintlichen Online-Gutscheine und geben Sie niemals Ihre mobilen Bezahldaten auf unbekannten Webseiten ein.",
-      "time": "Heute, 20:14",
-      "timestamp": 1796066087.5691385,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/falszywe-bony-na-paliwo-kusza-kierowcow-oszusci-podszywaja-sie-pad-orlen"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Neue Regeln für den Rettungsdienst eingeführt",
-      "opis": "Seit heute müssen Disponenten die genaue Adresse beim Notruf zwingend bestätigen und können unter bestimmten Bedingungen Einsätze abbrechen. Bitte beachten Sie die genauen Anweisungen des Personals am Telefon.",
-      "time": "Heute, 20:14",
-      "timestamp": 1796066087.569144,
-      "is_new": false,
-      "link": "https://tvn24.pl/zdrowie/nowe-zasady-wzywania-karetki-to-bedzie-musial-zrobic-dyspozytor-st9365314?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Europäische Kommission setzt auf Stärkung der technologischen Unabhängigkeit",
-      "opis": "Neue strategische Empfehlungen zur Förderung industrieller Zukunftstechnologien in Europa sollen die wirtschaftliche Unabhängigkeit stärken. An den internationalen Leitbörsen und Rentenmärkten gab es im Zuge dieser politischen Initiativen keine nennenswerten Sonderschwankungen.",
-      "time": "Heute, 20:14",
-      "timestamp": 1796066087.5691469,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/przemyslowa-ai-szansa-na-technologiczna-niezaleznosc-europy"
     }
   ]
 }
