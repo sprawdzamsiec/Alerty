@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 02:49",
-  "next_update": "~03:10",
+  "updated_at": "01.12.2026, 05:06",
+  "next_update": "~06:10",
   "PL": [
     {
       "cat": "advice",
@@ -11,7 +11,7 @@
       "opis": "W obliczu rosnących zagrożeń sabotażem i cyberatakami na infrastrukturę krytyczną, zachowaj czujność podczas podróży. W razie awarii sieci lub prądu w domu, sprawdź zapasy wody oraz naładuj powerbanki.",
       "time": "Dzisiaj, 02:49",
       "timestamp": 1796089800.53956,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -313,6 +313,17 @@
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[EU] Schwere Winterstürme in Griechenland und Bulgarien",
+      "opis": "Heftige Schneefälle und Orkanböen haben in Griechenland und Bulgarien zu Stromausfällen sowie massiven Verkehrsbehinderungen im Bahn- und Flugverkehr geführt. Reisende sollten Verbindungen vorab prüfen und Notvorräte bereithalten.",
+      "time": "Heute, 05:06",
+      "timestamp": 1796098013.4998648,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/swiat/grecja-argos-nie-odpuszcza-wiatr-powalil-ponad-tysiac-drzew-st9365468?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -653,17 +664,6 @@
       "timestamp": 1796019847.5497541,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/ekonomia/news-podatek-od-nieruchomosci-w-gore-od-2027-roku-nie-wszyscy-zap,nIdn,1028203"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Parlamentswahlen in Spanien und politische Reaktionen",
-      "opis": "Bei den vorgezogenen Parlamentswahlen in Spanien konnte die konservative Partei die meisten Sitze erringen. In Polen verfolgt die Regierung die Entwicklungen und deren Auswirkungen auf die europäische Politik genau.",
-      "time": "Heute, 04:08",
-      "timestamp": 1796008134.4402878,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/wybory-w-hiszpanii-sa-sondazowe-wyniki-st9363854?source=rss"
     }
   ]
 }
