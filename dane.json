@@ -1,8 +1,41 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 05:06",
-  "next_update": "~06:10",
+  "updated_at": "01.12.2026, 07:25",
+  "next_update": "~08:10",
   "PL": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[DE] Brak lokalnych ostrzeżeń o żywności i awariach",
+      "opis": "W Niemczech i regionie Hesja nie odnotowano dziś żadnych oficjalnych wycofani żywności ze sklepów ani poważnych awarii infrastrukturalnych. Służby nie wydały żadnych nowych komunikatów ostrzegawczych.",
+      "time": "Dzisiaj, 07:25",
+      "timestamp": 1796106372.985393,
+      "is_new": true,
+      "link": "https://tvn24.pl"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Weto prezydenta w sprawie podatków i aborcji",
+      "opis": "Prezydent Polski Karol Nawrocki zawetował ustawę wprowadzającą nową stawkę podatkową oraz ustawy liberalizujące prawo aborcyjne. Odrzucone przepisy nie wejdą obecnie w życie w zapowiadanym kształcie.",
+      "time": "Dzisiaj, 07:25",
+      "timestamp": 1796106372.9853952,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/w-kogo-uderza-prezydenckie-weto-ustawy-wprowadzajacej-nowa-stawke-podatkowa-st9365627?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[UE] Stabilne rynki finansowe i europejska sztuczna inteligencja",
+      "opis": "Główne indeksy giełdowe notują standardowe, spokojne sesje bez gwałtownych załamań. Unia Europejska zapowiedziała jednocześnie nowe inwestycje w bezpieczny rozwój technologii przemysłowych.",
+      "time": "Dzisiaj, 07:25",
+      "timestamp": 1796106372.9853964,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -299,20 +332,20 @@
       "timestamp": 1796028752.080111,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-listopadzie-2026-roku-szybki-szacunek-glownego-urzedu-statystycznego-st9363720?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Atak powietrzny w regionie i alerty RCB",
-      "opis": "W Polsce Rządowe Centrum Bezpieczeństwa wydało, a następnie odwołało alerty dla województwa lubelskiego i podkarpackiego w związku z atakiem na Ukrainę.",
-      "time": "Dzisiaj, 05:30",
-      "timestamp": 1796013059.8932817,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/news-rcb-atak-powietrzny-na-ukraine-zakonczony-brak-zagrozenia-na,nIdn,1028186"
     }
   ],
   "DE": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[DE] Umfangreiche deutsche Finanzhilfen für Ukraine",
+      "opis": "Nach aktuellen Regierungsangaben belaufen sich die bisherigen deutschen Ausgaben für zivile Hilfe und Flüchtlinge auf über 45,7 Milliarden Euro. Die zugesicherte militärische Unterstützung für die kommenden Jahre beträgt zudem 57,8 Milliarden Euro.",
+      "time": "Heute, 07:25",
+      "timestamp": 1796106379.4427114,
+      "is_new": true,
+      "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-30/miedzy-deklaracjami-a-przelewami-niemiecka-pomoc-dla-ukrainy"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -321,7 +354,7 @@
       "opis": "Heftige Schneefälle und Orkanböen haben in Griechenland und Bulgarien zu Stromausfällen sowie massiven Verkehrsbehinderungen im Bahn- und Flugverkehr geführt. Reisende sollten Verbindungen vorab prüfen und Notvorräte bereithalten.",
       "time": "Heute, 05:06",
       "timestamp": 1796098013.4998648,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/swiat/grecja-argos-nie-odpuszcza-wiatr-powalil-ponad-tysiac-drzew-st9365468?source=rss"
     },
     {
@@ -653,17 +686,6 @@
       "timestamp": 1796028759.36974,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-listopadzie-2026-roku-szybki-szacunek-glownego-urzedu-statystycznego-st9363720?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Neue Regelung für die Grundsteuer ab 2027",
-      "opis": "In Polen wurde eine Anpassung der Grundsteuer ab dem Jahr 2027 beschlossen, wobei die Belastungen je nach Region und Objektart unterschiedlich ausfallen werden. Eigentümer sollten sich auf gegebene Anpassungen ihrer Abgaben einstellen.",
-      "time": "Heute, 07:23",
-      "timestamp": 1796019847.5497541,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-podatek-od-nieruchomosci-w-gore-od-2027-roku-nie-wszyscy-zap,nIdn,1028203"
     }
   ]
 }
