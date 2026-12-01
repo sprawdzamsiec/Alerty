@@ -1,8 +1,52 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 13:20",
-  "next_update": "~14:10",
+  "updated_at": "01.12.2026, 16:19",
+  "next_update": "~17:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🌐",
+      "tytul": "[UE] Cyberataki na administrację w Europie",
+      "opis": "W Grecji i Czechach doszło do cyberataków na systemy rządowe oraz portale obywatelskie. Lokalne służby w obu krajach pracują nad pełnym przywróceniem bezpieczeństwa i dostępności usług.",
+      "time": "Dzisiaj, 16:19",
+      "timestamp": 1796138394.430254,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-czeska-administracje-sluzby-badaja-incydent"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[PL] Fala fałszywych SMS-ów o mandatach",
+      "opis": "W Polsce odnotowano masową wysyłkę oszukańczych wiadomości SMS podszywających się pod Inspekcję Transportu Drogowego oraz firm kurierskich. Przestępcy próbują wyłudzić dane i pieniądze, dlatego nie należy klikać w przesyłane linki.",
+      "time": "Dzisiaj, 16:19",
+      "timestamp": 1796138394.4302552,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/falszywe-sms-y-o-paczkach-i-mandatach-nie-dajmy-sie-poniesc-presji-czasu-st9366315?source=rss"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "🦠",
+      "tytul": "[PL] Wirus Zachodniego Nilu w Polsce",
+      "opis": "Polscy naukowcy po raz pierwszy potwierdzili obecność materiału genetycznego wirusa Zachodniego Nilu w komarach odłowionych we Wrocławiu. Patogen ten może wywoływać zapalenie opon mózgowych, dlatego warto stosować środki ochrony przed ukąszeniami.",
+      "time": "Dzisiaj, 16:19",
+      "timestamp": 1796138394.4302588,
+      "is_new": true,
+      "link": "https://tvn24.pl/zdrowie/grozny-wirus-w-polsce-naukowcy-po-raz-pierwszy-wykryli-wirusa-zachodniego-nilu-u-komarow-z-wroclawia-st9366685?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Nowe zasady Osobistych Kont Inwestycyjnych",
+      "opis": "Ministerstwo Finansów uruchomiło portal informacyjny poświęcony Osobistym Kontom Inwestycyjnym, które zaczną działać od 1 stycznia 2027 roku. Nowe rozwiązanie pozwoli dorosłym na oszczędzanie i inwestowanie na preferencyjnych zasadach podatkowych.",
+      "time": "Dzisiaj, 16:19",
+      "timestamp": 1796138394.4302595,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/osobiste-konto-inwestycyjne-od-2027-roku-jaki-limit-inwestycji-podatek-od-zyskow-zasady-oki-st9366615?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +55,7 @@
       "opis": "W oficjalnym sklepie Apple wykryto włoskie oprogramowanie szpiegowskie, które przez miesiące zbierało dane użytkowników. Warto przejrzeć zainstalowane programy i usunąć podejrzane pozycje.",
       "time": "Dzisiaj, 13:20",
       "timestamp": 1796127640.8776171,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/aplikacja-szpiegujaca-w-app-store-przeszla-weryfikacje-apple"
     },
     {
@@ -22,7 +66,7 @@
       "opis": "W Niemczech wykryto podatności w programach Foxit PDF Reader i Editor. Należy jak najszybciej zaktualizować oprogramowanie do najnowszej wersji.",
       "time": "Dzisiaj, 13:20",
       "timestamp": 1796127640.8776205,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4904"
     },
     {
@@ -33,7 +77,7 @@
       "opis": "Niemieckie służby zgłosiły podatności w przełącznikach i routerach marki Zyxel. Zaleca się niezwłoczne wgranie najnowszych aktualizacji bezpieczeństwa.",
       "time": "Dzisiaj, 13:20",
       "timestamp": 1796127640.8776214,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4898"
     },
     {
@@ -44,7 +88,7 @@
       "opis": "W Polsce uruchomiono kolejne odcinkowe pomiary prędkości m.in. na autostradzie A2 oraz obwodnicy Warszawy. Kierowcy muszą ściśle przestrzegać limitów, aby uniknąć wysokich mandatów.",
       "time": "Dzisiaj, 13:20",
       "timestamp": 1796127640.8776245,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-do-70kmh-na-a2-oficjalnie-rusza-odcinkowy-pomiar-predkosci,nIdn,1028444"
     },
     {
@@ -55,7 +99,7 @@
       "opis": "W Niemczech Bundestag uchwalił rekordowy budżet federalny na 2027 rok z wydatkami sięgającymi 555,9 mld euro. Zwiększone nakłady skierowano przede wszystkim na obronność oraz obsługę długu publicznego.",
       "time": "Dzisiaj, 13:20",
       "timestamp": 1796127640.8776248,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt"
     },
     {
@@ -66,7 +110,7 @@
       "opis": "W Polsce podpisano umowę na wykorzystanie nowoczesnych narzędzi analitycznych ze sztuczną inteligencją w Siłach Zbrojnych. Przedstawiciele MON zapewniają, że proces odbywa się w pełni legalnie.",
       "time": "Dzisiaj, 13:20",
       "timestamp": 1796127640.8776257,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/palantir-w-wojsku-polskim-tomczyk-wszystko-odbywa-se-zgodnie-z-prawem"
     },
     {
@@ -77,7 +121,7 @@
       "opis": "W Polsce Sztab Generalny poinformował o gotowości do natychmiastowego udzielenia wsparcia w przypadku agresji na któregokolwiek członka NATO. Sytuacja przy granicach pozostaje pod stałą kontrolą służb.",
       "time": "Dzisiaj, 13:20",
       "timestamp": 1796127640.8776262,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-co-w-przypadku-agresji-na-czlonka-nato-polska-od-razo-udziel,nIdn,1028453"
     },
     {
@@ -266,53 +310,64 @@
       "timestamp": 1796058696.0613542,
       "is_new": false,
       "link": "https://www.rmf24.pl/regiony/warszawa/news-zolnierz-zgubil-granatnik-podczas-cwiczen-wojsko-apeluje-do-,nIdn,1028322"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "🇪🇪",
-      "tytul": "[UE] Estonia zamyka przejścia graniczne z Rosją",
-      "opis": "[UE] Władze Estonii podjęły decyzję o całkowitym zamknięciu drogowych przejść granicznych z Rosją ze względów bezpieczeństwa i obawy przed sabotażem. Ruch zostanie wstrzymany 30 listopada o godzinie 19:00 czasu lokalnego.",
-      "time": "Dzisiaj, 16:14",
-      "timestamp": 1796051677.8062844,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Ostrzeżenia przed intensywnymi atakami na Ukrainę",
-      "opis": "[PL] Polskie dowództwo operacyjne ostrzega przed możliwymi dużymi atakami rakietowymi ze strony Rosji w pobliżu polskiej granicy. Służby pozostają w stanie podwyższonej gotowości w związku z sytuacją za wschodnią granicą.",
-      "time": "Dzisiaj, 16:14",
-      "timestamp": 1796051677.806286,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/alerty-rcb-dla-lubelszczyzny-i-podkarpacia-duzy-rosyjski-atak-moze-nadejsc-w-kilka-dni-st9363944?source=rss"
-    },
+    }
+  ],
+  "DE": [
     {
       "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "⚡",
-      "tytul": "[PL] Awaria ciepłownicza w Płocku",
-      "opis": "W części Płocka nastąpiła duża awaria ciepłownicza pozbawiająca mieszkańców ogrzewania i ciepłej wody. Warto śledzić komunikaty lokalnego dostawcy ciepła i w razie przedłużającej się przerwy zadbać o alternatywne źródło ogrzewania w mieszkaniu.",
-      "time": "Dzisiaj, 14:36",
-      "timestamp": 1796045836.9211335,
-      "is_new": false,
+      "cat_label": "🧒 Kinder & Jugendliche",
+      "ikona": "📱",
+      "tytul": "[PL] Vorsicht bei verdächtigen Nachrichten",
+      "opis": "Klicke niemals auf Links in SMS von unbekannten Absendern, die von dir Geld oder Daten fordern. Zeige solche Nachrichten sofort deinen Eltern.",
+      "time": "Heute, 16:19",
+      "timestamp": 1796138402.3211734,
+      "is_new": true,
       "link": ""
     },
     {
       "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "📱",
-      "tytul": "[UE] Uproszczenie zgłaszania treści w Meta",
-      "opis": "Komisja Europejska poinformowała, że koncern Meta uprości procedurę zgłaszania nielegalnych treści na Facebooku i Instagramie. Użytkownicy zyskają łatwiejszy dostęp do formularzy zgłoszeniowych i odwołań od decyzji platformy.",
-      "time": "Dzisiaj, 14:36",
-      "timestamp": 1796045836.9211388,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/facebook-i-instagram-zmieniaja-zasady-zglaszania-nielegalnych-tresci-st9364774?source=rss"
-    }
-  ],
-  "DE": [
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Betrugswelle durch falsche SMS",
+      "opis": "Betrüger versenden in Polen massenhaft gefälschte Textnachrichten im Namen von Transportbehörden und Paketdiensten. Ignorieren Sie Aufforderungen zur schnellen Begleichung angeblicher Gebühren.",
+      "time": "Heute, 16:19",
+      "timestamp": 1796138402.321176,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/falszywe-sms-y-o-paczkach-i-mandatach-nie-dajmy-sie-poniesc-presji-czasu-st9366315?source=rss"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "🦟",
+      "tytul": "[PL] Nachweis von West-Nil-Fieber",
+      "opis": "Wissenschaftler haben in Polen erstmals das genetische Material des West-Nil-Virus bei Mücken in Breslau nachgewiesen. Schützen Sie sich in der warmen Jahreszeit wirksam vor Mückenstichen.",
+      "time": "Heute, 16:19",
+      "timestamp": 1796138402.3211782,
+      "is_new": true,
+      "link": "https://tvn24.pl/zdrowie/grozny-wirus-w-polsce-naukowcy-po-raz-pierwszy-wykryli-wirusa-zachodniego-nilu-u-komarow-z-wroclawia-st9366685?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Einführung von Anlagekonten",
+      "opis": "Das polnische Finanzministerium hat ein Portal für neue, steuerlich begünstigte Anlagekonten gestartet, die ab Januar 2027 verfügbar sein werden. Informieren Sie sich rechtzeitig über die konkreten Freigrenzen und Bedingungen.",
+      "time": "Heute, 16:19",
+      "timestamp": 1796138402.3211787,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/osobiste-konto-inwestycyjne-od-2027-roku-jaki-limit-inwestycji-podatek-od-zyskow-zasady-oki-st9366615?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[DE] Deutscher Bundeshaushalt beschlossen",
+      "opis": "Der Bundestag hat den Bundeshaushalt für das Jahr 2027 mit einem Volumen von rund 555,9 Milliarden Euro verabschiedet. Die steigenden Ausgaben sind vor allem auf höhere Verteidigungsausgaben und wachsende Schuldenkosten zurückzuführen.",
+      "time": "Heute, 16:19",
+      "timestamp": 1796138402.321179,
+      "is_new": true,
+      "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Erwachsene",
@@ -321,7 +376,7 @@
       "opis": "Überprüfen Sie in Polen die iOS-Version Ihres iPhones und aktualisieren Sie diese rechtzeitig, um den Zugriff auf offizielle Behördendienste nicht zu verlieren.",
       "time": "Heute, 13:20",
       "timestamp": 1796127647.265532,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -332,7 +387,7 @@
       "opis": "Ignorieren Sie angebliche Tankgutscheine im Internet, die vorgeblich von Orlen stammen und auf Betrug mit Bezahldiensten abzielen.",
       "time": "Heute, 13:20",
       "timestamp": 1796127647.2655334,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -343,7 +398,7 @@
       "opis": "In Polen waren mehrere Anbieter von medizinischer Software sowie Online-Shops von schwerwiegenden Sicherheitsvorfällen und potenziellen Datendiebstählen betroffen. Prüfen Sie bei Nutzung entsprechender polnischer Gesundheitsportale Ihre Konten auf Ungereimtheiten.",
       "time": "Heute, 13:20",
       "timestamp": 1796127647.265535,
-      "is_new": true,
+      "is_new": false,
       "link": "https://sekurak.pl/przeglad-wyciekow-incydentoz-bezpieczenstwa-z-ostatnich-10-dni-nie-jest-dobrze/"
     },
     {
@@ -354,7 +409,7 @@
       "opis": "Im offiziellen App Store von Apple wurde eine unbemerkt eingeschleuste Spionage-App entdeckt, die auch für Android-Geräte existiert. Aktualisieren Sie Ihre Apps regelmäßig und prüfen Sie ungewöhnliche Berechtigungen.",
       "time": "Heute, 13:20",
       "timestamp": 1796127647.2655363,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/aplikacja-szpiegujaca-w-app-store-przeszla-weryfikacje-apple"
     },
     {
@@ -365,7 +420,7 @@
       "opis": "Ein künstlich unterstützter Cyberangriff legte temporär Teile des britischen Renten- und Auszahlungssystems lahm. In Deutschland, Hessen oder Polen liegen aktuell keine akuten Lebensmittelrückrufe oder Infrastrukturausfälle vor.",
       "time": "Heute, 13:20",
       "timestamp": 1796127647.2655375,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/zhakowano-brytyjski-system-wyplat-emerytur-atak-wspomagany-ai"
     },
     {
@@ -376,7 +431,7 @@
       "opis": "Der polnische Wetterdienst IMGW hat die amtlichen Warnungen vor starker Kälte und Frost im ganzen Land ausgeweitet. Achten Sie auf gefährliche Unterkühlungen und schützen Sie hilfsbedürftige Personen.",
       "time": "Heute, 13:20",
       "timestamp": 1796127647.265538,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/pogoda/news-imgw-rozszerza-alerty-prosimy-o-zachowanie-ostroznosci,nIdn,1028405"
     },
     {
@@ -387,7 +442,7 @@
       "opis": "An den großen Börsenplätzen und für wichtige Indizes gab es heute keine außergewöhnlichen, marktbewegenden Ereignisse. Die Notierungen verlaufen im üblichen Rahmen ohne gravierende Zins- oder Kursentscheidungen.",
       "time": "Heute, 13:20",
       "timestamp": 1796127647.2655401,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/finansowy-spokoj-dzieki-aplikacji-bankowej-mbank-wyznacza-nowy-kierunek-bankowosci-mobilnej"
     },
     {
@@ -631,61 +686,6 @@
       "timestamp": 1796058702.11695,
       "is_new": false,
       "link": "https://www.rmf24.pl/regiony/warszawa/news-zolnierz-zgubil-granatnik-podczas-cwiczen-wojsko-apeluje-do-,nIdn,1028322"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Große Wärmeversorgungsausfälle in Płock",
-      "opis": "In Płock kam es zu einer schweren Havarie im Wärmenetz, wodurch zeitweise etwa 40.000 Menschen ohne Heizung und Warmwasser waren. Die Reparaturarbeiten liefen auf Hochtouren, um die Versorgung schrittweise wiederherzustellen.",
-      "time": "Heute, 16:14",
-      "timestamp": 1796051683.9804223,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnwarszawa/okolice/plock-awaria-cieplownicza-w-plocku-kiedy-bedzie-cieplo-st9364782?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Neue Hinzuverdienstgrenzen für Rentner",
-      "opis": "Ab Dezember gelten in Polen neue, angepasste Hinzuverdienstgrenzen für Frührentner und Bezieher von Erwerbsminderungsrenten. Betroffene können dadurch höhere Beträge dazuverdienen, ohne eine Kürzung oder Aussetzung ihrer Leistungen durch den Rentenversicherungsträger zu riskieren.",
-      "time": "Heute, 16:14",
-      "timestamp": 1796051683.9804235,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/dorabianie-emerytow-i-rencistow-nowe-limity-st9365135?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "💻",
-      "tytul": "[DE] Sicherheitsupdates für Homebrew und Linux",
-      "opis": "Für Paketmanager wie Homebrew sowie den Linux-Kernel wurden neue Sicherheitsupdates veröffentlicht, um Programmfehler und potenzielle Systemrisiken zu beheben. Bitte aktualisieren Sie Ihre Systeme zeitnah auf die neuesten Versionen.",
-      "time": "Heute, 14:36",
-      "timestamp": 1796045855.9363701,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4874"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "📱",
-      "tytul": "[EU] Vereinfachte Meldung illegaler Inhalte auf Meta-Plattformen",
-      "opis": "Die EU hat Meta verpflichtet, die Meldung illegaler Inhalte auf Facebook und Instagram zu vereinfachen. Nutzer können nun schneller gegen die Löschung eigener Beiträge Einspruch einlegen.",
-      "time": "Heute, 14:36",
-      "timestamp": 1796045855.9363706,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/facebook-i-instagram-zmieniaja-zasady-zglaszania-nielegalnych-tresci-st9364774"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Fernwärmeausfall in Płock",
-      "opis": "In Płock kam es zu einem großflächigen Ausfall der Wärme- und Warmwasserversorgung. Die Reparaturarbeiten dauern voraussichtlich bis Dienstag an.",
-      "time": "Heute, 14:36",
-      "timestamp": 1796045855.936371,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnwarszawa/okolice/plock-awaria-cieplownicza-w-plocku-kiedy-bedzie-cieplo-st9364782"
     }
   ]
 }
