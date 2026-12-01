@@ -1,8 +1,41 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "01.12.2026, 22:59",
-  "next_update": "~23:10",
+  "date": "2026-12-02",
+  "updated_at": "02.12.2026, 00:50",
+  "next_update": "~01:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "🌐",
+      "tytul": "[UE] Cyberatak na greckie ministerstwa",
+      "opis": "Zagraniczni hakerzy przeprowadzili cyberatak na greckie resorty dyplomacji i sprawiedliwości. Służby unijne monitorują sytuację i badają powiązania z zewnętrznymi grupami.",
+      "time": "Dzisiaj, 00:50",
+      "timestamp": 1796169059.494663,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-greckie-ministerstwa-podejrzenia-padaja-na-chinskich-hakerow"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "🛡️",
+      "tytul": "[UA] Zmasowane rosyjskie ataki rakietowe na Ukrainę",
+      "opis": "Rosja przeprowadziła potężny, zmasowany ostrzał rakietowy i dronowy m.in. na Kijów, powodując duże zniszczenia infrastrukturalne i ofiary w cywilach. Służby dyplomatyczne państw zachodnich potępiły eskalację konfliktu przy wschodnich granicach Europy.",
+      "time": "Dzisiaj, 00:50",
+      "timestamp": 1796169059.4946637,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-ostrzegl-przed-atakiem-na-ukrainie-w-kijowie-zawyly-syreny-st9365745"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[UE] Slopaganda słowem roku 2026 w Europie",
+      "opis": "Instytucje językowe zwróciły uwagę na masowe rozprzestrzenianie się w internecie niskiej jakości treści generowanych przez sztuczną inteligencję w celach manipulacyjnych. Eksperci zalecają weryfikowanie informacji w wiarygodnych, tradycyjnych źródłach.",
+      "time": "Dzisiaj, 00:50",
+      "timestamp": 1796169059.4946642,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/slopaganda-slowem-2026-roku-co-oznacza-st9365911"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +44,7 @@
       "opis": "Wprowadzone niedawno nowe regulacje dla kierowców zebrały już pierwsze żniwo w postaci setek zatrzymanych praw jazdy. Sprawdź swój styl jazdy i bezwzględnie unikaj przekraczania prędkości oraz prowadzenia pod wpływem alkoholu.",
       "time": "Dzisiaj, 22:59",
       "timestamp": 1796162410.2987106,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +55,7 @@
       "opis": "Unia Europejska wprowadziła zakaz stosowania aplikacji generujących rozbierane zdjęcia oraz materiałów z wykorzystaniem dzieci. Porozmawiaj z dziećmi o zagrożeniach związanych z podejrzanymi aplikacjami i grafikami w sieci.",
       "time": "Dzisiaj, 22:59",
       "timestamp": 1796162410.2987127,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +66,7 @@
       "opis": "Doszło do cyberataku na kluczowe strony kanadyjskiego rządu, w tym serwis rekrutacyjny wojska, w wyniku którego hakerzy uzyskali dostęp do danych. Sprawdź bezpieczeństwo swoich haseł w wrażliwych serwisach internetowych.",
       "time": "Dzisiaj, 22:59",
       "timestamp": 1796162410.298718,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-strony-rzadu-kanadu-sprawcy-uzyskali-dostep-do-danych-st9367357"
     },
     {
@@ -44,7 +77,7 @@
       "opis": "Koncern Ford ogłosił całkowite zakończenie produkcji samochodów w swojej flagowej fabryce w niemieckiej Kolonii z powodów finansowych. Zagrożonych utratą pracy jest ponad dwa tysiące osób.",
       "time": "Dzisiaj, 22:59",
       "timestamp": 1796162410.2987218,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/moto/ford-zamyka-produkcje-aut-w-kolonii-prace-moze-stracic-ponad-2-tysiecy-osob-st9367212"
     },
     {
@@ -332,42 +365,20 @@
       "timestamp": 1796089800.53956,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "💧",
-      "tytul": "[PL] Próby cyberataków na sieć wodociągową w Polsce",
-      "opis": "Władze w Polsce poinformowały o zablokowaniu licznych prób cyberataków wymierzonych w krajowy sektor wodociągowy. Służby zapewniają, że infrastruktura krytyczna w kraju jest stale monitorowana i chroniona.",
-      "time": "Dzisiaj, 00:17",
-      "timestamp": 1796080694.7232618,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[UE] Potężna burza Argos sparaliżowała Grecję",
-      "opis": "Grecja zmaga się z skutkami burzy Argos, która przyniosła wiatr osiągający w porywach ponad 160 kilometrów na godzinę. W samej Attyce powalonych zostało ponad tysiąc drzew, co wywołało lokalne braki w dostawach prądu.",
-      "time": "Dzisiaj, 00:17",
-      "timestamp": 1796080694.7232635,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/swiat/grecja-argos-ne-odpuszcza-wiatr-powalil-ponad-tysiac-drzew-st9365468?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[UE] Cyberatak z użyciem sztucznej inteligencji w Wielkiej Brytanii",
-      "opis": "Brytyjski premier poinformował o cyberataku wykorzystującym sztuczną inteligencję, który sparaliżował systemy tamtejszego ministerstwa pracy i emerytur. Warto zachować szczególną ostrożność przy logowaniu do rządowych i bankowych portali online.",
-      "time": "Dzisiaj, 23:04",
-      "timestamp": 1796076300.9589388,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/premier-byl-to-atak-z-pomocaa-sztucznej-inteligencji-st9365557?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📌",
+      "tytul": "[EU] Oxford wählt Begriff für KI-Falschinformationen",
+      "opis": "Das Oxford University Press hat einen Begriff für massenhaft verbreitete, künstlich erzeugte Fehlinformationen zum Wort des Jahres gekürt. Prüfen Sie visuelle Inhalte im Netz stets kritisch auf digitale Manipulationen.",
+      "time": "Heute, 00:50",
+      "timestamp": 1796169066.8013685,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/slopaganda-slowem-2026-roku-co-oznacza-st9365911?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -376,7 +387,7 @@
       "opis": "Bei einem Cyberangriff auf kanadische Regierungsportale, darunter auch die Rekrutierungsseite für das Militär, erlangten Angreifer Zugriff auf sensible Daten. Überprüfen Sie bei betroffenen internationalen Portalen stets Ihre Kontosicherheitsdaten.",
       "time": "Heute, 22:59",
       "timestamp": 1796162418.261251,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-strony-rzadu-kanady-sprawcy-uzyskali-dostep-do-danych-st9367357?source=rss"
     },
     {
@@ -387,7 +398,7 @@
       "opis": "Der meteorologische Dienst in Polen hat für zahlreiche Wiwodschaften strenge Frostwarnungen bis zu minus 20 Grad Celsius und gefrierenden Niederschlag herausgegeben. Stellen Sie sich auf extreme Glätte im Straßenverkehr ein und meiden Sie unnötige Fahrten.",
       "time": "Heute, 22:59",
       "timestamp": 1796162418.2612545,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/pogoda/news-mroz-do-minus-20-st-c-imgw-wydal-ostrzezenia,nIdn,1028548"
     },
     {
@@ -398,7 +409,7 @@
       "opis": "In der politischen Debatte in Polen kam es zu widersprüchlichen Aussagen über die Entwicklung der Steuereinnahmen und des Staatshaushalts. Unabhängige Faktenchecks stellen die offiziellen Kennzahlen und Interpretationen gegenüber.",
       "time": "Heute, 22:59",
       "timestamp": 1796162418.2612576,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/polska/horala-za-waszych-rzadow-luka-rosnie-nie-rosnie-st9365869?source=rss"
     },
     {
@@ -763,61 +774,6 @@
       "timestamp": 1796098013.4998648,
       "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/swiat/grecja-argos-nie-odpuszcza-wiatr-powalil-ponad-tysiac-drzew-st9365468?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[EU] Cyberatak z użyciem sztucznej inteligencji na urzędy w Wielkiej Brytanii",
-      "opis": "Brytyjski premier poinformował o cyberataku wykorzystującym sztuczną inteligencję, który wywołał awarię systemów ministerstwa pracy i emerytur. Miliony obywateli straciły czasowo dostęp do internetowych usług i świadczeń socjalnych.",
-      "time": "Heute, 23:04",
-      "timestamp": 1796076307.3568466,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/premier-byl-to-atak-z-pomoca-sztucznej-inteligencji-st9365557?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Wolna Wigilia i nowe zasady czasu pracy",
-      "opis": "Zgodnie z obowiązującymi przepisami tegoroczna Wigilia będzie dniem wolnym od pracy, co zapewni czterodniową przerwę handlową od 24 do 27 grudnia. Pracownicy zyskają dodatkowy dzień wolny, a zakupy należy zaplanować z wyprzedzeniem.",
-      "time": "Heute, 23:04",
-      "timestamp": 1796076307.3568494,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/dla-pracownika/24-grudnia-2026-czy-wigilia-jest-dniem-wolnym-od-pracy-st9365206?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Stabilne notowania na europejskich rynkach finansowych",
-      "opis": "Główne indeksy giełdowe notują standardowe, codzienne wahania bez gwałtownych ruchów kapitałowych. Inwestorzy oczekują na nadchodzące komunikaty banków centralnych dotyczące przyszłej polityki stóp procentowych.",
-      "time": "Heute, 23:04",
-      "timestamp": 1796076307.35685,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Ekstradycja podejrzanych o sabotaż Starlinków",
-      "opis": "Prokuratura generalna w Stuttgarcie zdecydowała o wydaniu Polsce dwóch obywateli Turcji podejrzanych o podpalenie stacji Starlink we wrześniu. Sytuacja na granicy i w regionie pozostaje pod stałą kontrolą służb bezpieczeństwa.",
-      "time": "Heute, 23:04",
-      "timestamp": 1796076307.3568513,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/podpalenie-stacji-starlink-w-woli-krobowskiej-jest-decyzja-o-ekstradycji-dwoch-obywateli-turcji-st9365455?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Estonia zamyka przejścia graniczne z Rosją",
-      "opis": "Estonia zamknęła wszystkie drogowe przejścia graniczne z Rosją w odpowiedzi na rosnące zagrożenie sabotażem i prowokacjami ze strony rosyjskich służb. Służby graniczne w regionie monitorują sytuację, która nie stwarza bezpośredniego zagrożenia dla państw zachodnich.",
-      "time": "Heute, 23:04",
-      "timestamp": 1796076307.3568518,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201?source=rss"
     }
   ]
 }
