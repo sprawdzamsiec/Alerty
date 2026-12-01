@@ -1,8 +1,41 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 07:25",
-  "next_update": "~08:10",
+  "updated_at": "01.12.2026, 10:47",
+  "next_update": "~11:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "📱",
+      "tytul": "[PL] Zmiany w aplikacji mObywatel",
+      "opis": "W Polsce posiadacze starszych modeli iPhone'ów stracą dostęp do aplikacji mObywatel pod koniec stycznia. Sprawdź wersję systemu w telefonie i w razie potrzeby zaktualizuj urządzenie.",
+      "time": "Dzisiaj, 10:47",
+      "timestamp": 1796118481.8591838,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[PL] Ataki na oprogramowanie medyczne",
+      "opis": "W Polsce doszło do incydentów bezpieczeństwa u dostawców oprogramowania medycznego, co mogło skutkować wyciekiem danych pacjentów. Monitoruj swoje cyfrowe dokumenty medyczne i korzystaj z oficjalnych platform.",
+      "time": "Dzisiaj, 10:47",
+      "timestamp": 1796118481.8591888,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejne-trzy-ataki-na-programy-dla-polskich-placowek-medycznych"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[PL] Poprawa w przemyśle",
+      "opis": "Najnowsze dane wskazują na poprawę warunków gospodarczych w polskim sektorze wytwórczym w listopadzie. Produkcja i nowe zamówienia osiągnęły najlepsze wyniki od marca 2025 roku.",
+      "time": "Dzisiaj, 10:47",
+      "timestamp": 1796118481.8591967,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Żywność i awarie",
@@ -11,7 +44,7 @@
       "opis": "W Niemczech i regionie Hesja nie odnotowano dziś żadnych oficjalnych wycofani żywności ze sklepów ani poważnych awarii infrastrukturalnych. Służby nie wydały żadnych nowych komunikatów ostrzegawczych.",
       "time": "Dzisiaj, 07:25",
       "timestamp": 1796106372.985393,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl"
     },
     {
@@ -22,7 +55,7 @@
       "opis": "Prezydent Polski Karol Nawrocki zawetował ustawę wprowadzającą nową stawkę podatkową oraz ustawy liberalizujące prawo aborcyjne. Odrzucone przepisy nie wejdą obecnie w życie w zapowiadanym kształcie.",
       "time": "Dzisiaj, 07:25",
       "timestamp": 1796106372.9853952,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/w-kogo-uderza-prezydenckie-weto-ustawy-wprowadzajacej-nowa-stawke-podatkowa-st9365627?source=rss"
     },
     {
@@ -33,7 +66,7 @@
       "opis": "Główne indeksy giełdowe notują standardowe, spokojne sesje bez gwałtownych załamań. Unia Europejska zapowiedziała jednocześnie nowe inwestycje w bezpieczny rozwój technologii przemysłowych.",
       "time": "Dzisiaj, 07:25",
       "timestamp": 1796106372.9853964,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -277,64 +310,108 @@
       "timestamp": 1796034596.288595,
       "is_new": false,
       "link": "https://www.mimikama.org/euro-7-startsperre-vier-stufen-faktencheck/?pk_campaign=feed&pk_kwd=euro-7-startsperre-vier-stufen-faktencheck"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🔐",
-      "tytul": "[DE] Cyberatak na menedżer haseł pCloud Pass",
-      "opis": "Użytkownicy w Niemczech otrzymali powiadomienia o nowych logowaniach z nieznanych urządzeń. Zmień natychmiast swoje główne hasło i włącz weryfikację dwuetapową.",
-      "time": "Dzisiaj, 09:52",
-      "timestamp": 1796028752.0801032,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "💳",
-      "tytul": "[PL] Rozbita grupa oszustów wyłudzających pieniądze",
-      "opis": "W Polsce zatrzymano nastolatka kierującego gangiem oszustw na kod BLIK i fałszywe towary. Zawsze dokładnie weryfikuj sprzedawców w portalach ogłoszeniowych przed dokonaniem płatności.",
-      "time": "Dzisiaj, 09:52",
-      "timestamp": 1796028752.0801036,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[PL] Wyciek danych z systemu MedicalData w Gdyni",
-      "opis": "Baza Pogotowia Ratunkowego w Gdyni zawierająca dane ponad 300 tysięcy pacjentów mogła zostać wykradziona. Trwa weryfikacja skali zagrożenia i dotkniętych osób.",
-      "time": "Dzisiaj, 09:52",
-      "timestamp": 1796028752.0801075,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Nowe zasady segregacji odpadów organicznych",
-      "opis": "W Polsce weszły w życie zmienione przepisy dotyczące wyrzucania bioodpadów. Sprawdź lokalny regulamin utrzymania czystości, aby poprawnie sortować śmieci i unikać kar.",
-      "time": "Dzisiaj, 09:52",
-      "timestamp": 1796028752.0801105,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-nowe-zasady-wyrzucania-bioodpadow-zmiany-juz-od-1-grudnia,nIdn,1028205"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL] Główny Urząd Statystyczny publikuje dane o inflacji",
-      "opis": "W Polsce roczna inflacja w listopadzie wyniosła 3,1 procent, co oznacza spadek w porównaniu do 3,5 procent w październiku. Odczyt ten pokazuje stabilizację tempa wzrostu cen towarów i usług konsumpcyjnych.",
-      "time": "Dzisiaj, 09:52",
-      "timestamp": 1796028752.080111,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-listopadzie-2026-roku-szybki-szacunek-glownego-urzedu-statystycznego-st9363720?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Wyciek danych w polskich placówkach medycznych",
+      "opis": "Trzej dostawcy oprogramowania medycznego w Polsce poinformowali o poważnych incydentach bezpieczeństwa i możliwej kradzieży danych pacjentów. Wyciek dotyczy również certyfikatów wykorzystywanych na co dzień przez lekarzy.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.793481,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejne-trzy-ataki-na-programy-dla-polskich-placowek-medycznych"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "⛽",
+      "tytul": "[PL] Oszustwo z fałszywymi bonami paliwowymi Orlenu",
+      "opis": "Oszuści rozsyłają w sieci fałszywe reklamy z bonami na benzynę, podszywając się pod firmę Orlen. Celem przestępców jest wyłudzenie danych osób płacících na stacjach za pomocą szybkich płatności mobilnych.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.7934828,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/falszywe-bony-na-paliwo-kusza-kierowcow-oszusci-podszywaja-sez-pod-orlen"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "📱",
+      "tytul": "[PL] mObywatel kończy wsparcie dla starszych iPhone'ów",
+      "opis": "Posiadacze starszych modeli telefonów firmy Apple stracą pod koniec stycznia dostęp do polskiej aplikacji mObywatel. Wynika to z nowych, zaostrzonych wymogów technologicznych stawianych przez producenta urządzeń.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.7934835,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/technologie/masz-starego-iphonea-mobywatel-przestanie-na-nim-dzialac"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Sicherheitsmaßnahmen an Flughäfen",
+      "opis": "Aufgrund russischer Angriffe auf die Ukraine wurden die Flughäfen in Lublin und Rzeszów vorübergehend geschlossen. Reisende sollten sich vor Abflug über den Status ihres Fluges informieren.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.7934844,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/uruchomiono-niezbedne-sily-i-srodki-systemu-obrony-powietrznej-lotnisko-w-lublinie-wstrzymalo-loty-st9365784"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Wetterwarnung vor Glatteis",
+      "opis": "Der Wetterdienst warnt für die kommenden Tage vor gefrierendem Regen in weiten Teilen Polens. Auf Straßen und Gehwegen ist mit extremer Glätte zu rechnen.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.7934852,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/prognoza/pol-polski-moze-zamienic-sie-w-lodowisko-tu-moga-pojawic-sie-ostrzezenia-imgw-st9365594"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇪🇺",
+      "tytul": "[EU] Unijne wytyczne dotyczące zgłaszania nielegalnych treści",
+      "opis": "Komisja Europejska doprowadziła do porozumienia z platformą Meta w sprawie uproszczenia procedur zgłaszania naruszeń. Użytkownicy Facebooka i Instagrama zyskają wkrótce znacznie szybszy i łatwiejszy dostęp do odpowiednich formularzy.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.7934859,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/zglaszanie-nielegalnych-tresci-bedzie-prostsze-meta-wprowadza-zmiany"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[PL] Industrieproduktion im Aufwärtstrend",
+      "opis": "Die neuesten Daten zeigen eine Verbesserung der wirtschaftlichen Bedingungen im polnischen Fertigungssektor. Produktion und Auftragseingänge erreichten das beste Niveau seit März 2025.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.7934868,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/kondycja-polskiego-przemyslu-najwyzszy-poziom-od-20-miesiecy-st9365760"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "🛡️",
+      "tytul": "[PL] Umowa z firmą Palantir a bezpieczeństwo danych wojskowych",
+      "opis": "Ministerstwo Obrony Narodowej podpisało umowę z firmą Palantir w celu wdrożenia nowoczesnych narzędzi opartych na sztucznej inteligencji. Przedstawiciele resortu zapewniają, że krytyczne dane Polskich Sił Zbrojnych są w pełni bezpieczne i chronione prawem.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.7934875,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/palantir-w-wojsku-polskim-tomczyk-wszystko-odbywa-sie-zgodnie-z-prawem"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Grenzschließung Estland-Russland",
+      "opis": "Estonia hat alle Straßengrenzübergänge zu Russland aufgrund von Sicherheitsbedenken und Sabotagegefahr geschlossen. Die Lage an den EU-Außengrenzen bleibt angespannt, aber unter Kontrolle.",
+      "time": "Heute, 10:47",
+      "timestamp": 1796118500.7934878,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Gesetzesänderungen",
@@ -343,7 +420,7 @@
       "opis": "Nach aktuellen Regierungsangaben belaufen sich die bisherigen deutschen Ausgaben für zivile Hilfe und Flüchtlinge auf über 45,7 Milliarden Euro. Die zugesicherte militärische Unterstützung für die kommenden Jahre beträgt zudem 57,8 Milliarden Euro.",
       "time": "Heute, 07:25",
       "timestamp": 1796106379.4427114,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-30/miedzy-deklaracjami-a-przelewami-niemiecka-pomoc-dla-ukrainy"
     },
     {
@@ -598,94 +675,6 @@
       "timestamp": 1796034605.627955,
       "is_new": false,
       "link": "https://www.mimikama.org/euro-7-startsperre-vier-stufen-faktencheck/?pk_campaign=feed&pk_kwd=euro-7-startsperre-vier-stufen-faktencheck"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Erwachsene",
-      "ikona": "🚨",
-      "tytul": "[PL] Medizinischer Datenleck-Vorfall",
-      "opis": "Ändern Sie Ihre Passwörter und prüfen Sie medizinische Online-Dienste auf verdächtige Aktivitäten. Achten Sie besonders auf Phishing-Nachrichten, die sich auf den Vorfall beziehen.",
-      "time": "Heute, 09:52",
-      "timestamp": 1796028759.3697333,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Kinder & Jugendliche",
-      "ikona": "📱",
-      "tytul": "[DE] Vorsicht bei Geldforderungen im Chat",
-      "opis": "Wenn Freunde oder Verwandte im Chat plötzlich nach Geld fragen, schreib ihnen nicht einfach zurück. Ruf sie kurz auf ihrer echten Handynummer an, um zu fragen, ob das wirklich stimmt.",
-      "time": "Heute, 09:52",
-      "timestamp": 1796028759.3697364,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🔐",
-      "tytul": "[DE] Cyberangriff auf pCloud Pass",
-      "opis": "Nutzer des Passwortmanagers pCloud Pass erhielten unerwartete Warnungen vor neuen Geräteverbindungen wegen eines Hackerangriffs. Ändern Sie umgehend Ihr Master-Passwort und prüfen Sie die verknüpften Geräte.",
-      "time": "Heute, 09:52",
-      "timestamp": 1796028759.3697376,
-      "is_new": false,
-      "link": "https://www.golem.de/news/passwortmanager-verdaechtige-anmeldungen-bei-pcloud-pass-verunsichern-nutzer-2611-215794.html"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "📞",
-      "tytul": "[AT] Betrugswelle durch falsche Bankmitarbeiter",
-      "opis": "Betrüger erbeuten nach manipulierten Telefonaten an Geldautomaten Bargeld von ahnungslosen Opfern. Befolgen Sie niemals telefonische Anweisungen zum Testen von Bankkarten oder Konten.",
-      "time": "Heute, 09:52",
-      "timestamp": 1796028759.3697386,
-      "is_new": false,
-      "link": "https://www.mimikama.org/wien-floridsdorf-falscher-bankanruf-raub-bankomat/?pk_campaign=feed&pk_kwd=wien-floridsdorf-falscher-bankanruf-raub-bankomat"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Zerschlagung einer Betrügerbande in Łódź",
-      "opis": "Eine kriminelle Vereinigung nutzte gefälschte Bankcodes und Online-Handelsbetrügereien für illegale Transaktionen. Die Staatsanwaltschaft hat dem mutmaßlichen Anführer über 100 Anklagepunkte vorgeworfen.",
-      "time": "Heute, 09:52",
-      "timestamp": 1796028759.3697388,
-      "is_new": false,
-      "link": "https://tvn24.pl/lodz/lodz-118-zarzutow-dla-19-latka-mial-kierowac-gangiem-oszustow-st9363999?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "🌐",
-      "tytul": "[DE] Wireshark 4.6.10",
-      "opis": "Aktualisieren Sie das Netzwerkanalysetool Wireshark sofort auf die Version 4.6.10, um zahlreiche kritische Sicherheitslücken zu schließen. Angreifer können diese Schwachstellen sonst für Angriffe ausnutzen.",
-      "time": "Heute, 09:52",
-      "timestamp": 1796028759.3697393,
-      "is_new": false,
-      "link": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Starker Wintereinbruch und amtliche Frostwarnungen",
-      "opis": "In mehreren Woiwodschaften Polens herrschen extreme Minustemperaturen von teilweise unter -20 Grad Celsius. Der Wetterdienst warnt vor anhaltendem Frost und schwierigen Bedingungen.",
-      "time": "Heute, 09:52",
-      "timestamp": 1796028759.3697395,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/polska/siarczysty-mroz-na-koniec-listopada-na-termometrach-mniej-niz-20-stopni-st9363970?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[PL] Aktuelle Inflationsdaten in Polen veröffentlicht",
-      "opis": "Das Statistische Amt meldete für November einen Rückgang der Verbraucherpreisinflation auf 3,1 Prozent im Jahresvergleich. Die Märkte beobachten diese Entwicklung im Hinblick auf kommende geldpolitische Entscheidungen.",
-      "time": "Heute, 09:52",
-      "timestamp": 1796028759.36974,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-listopadzie-2026-roku-szybki-szacunek-glownego-urzedu-statystycznego-st9363720?source=rss"
     }
   ]
 }
