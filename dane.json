@@ -1,8 +1,85 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 10:47",
-  "next_update": "~11:10",
+  "updated_at": "01.12.2026, 13:20",
+  "next_update": "~14:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🕵️",
+      "tytul": "[UE] Złośliwa aplikacja w sklepie Apple",
+      "opis": "W oficjalnym sklepie Apple wykryto włoskie oprogramowanie szpiegowskie, które przez miesiące zbierało dane użytkowników. Warto przejrzeć zainstalowane programy i usunąć podejrzane pozycje.",
+      "time": "Dzisiaj, 13:20",
+      "timestamp": 1796127640.8776171,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/aplikacja-szpiegujaca-w-app-store-przeszla-weryfikacje-apple"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "📄",
+      "tytul": "[DE] Aktualizacja oprogramowania Foxit PDF",
+      "opis": "W Niemczech wykryto podatności w programach Foxit PDF Reader i Editor. Należy jak najszybciej zaktualizować oprogramowanie do najnowszej wersji.",
+      "time": "Dzisiaj, 13:20",
+      "timestamp": 1796127640.8776205,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4904"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🌐",
+      "tytul": "[DE] Ważne poprawki dla routerów Zyxel",
+      "opis": "Niemieckie służby zgłosiły podatności w przełącznikach i routerach marki Zyxel. Zaleca się niezwłoczne wgranie najnowszych aktualizacji bezpieczeństwa.",
+      "time": "Dzisiaj, 13:20",
+      "timestamp": 1796127640.8776214,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4898"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🚗",
+      "tytul": "[PL] Nowe odcinkowe pomiary prędkości",
+      "opis": "W Polsce uruchomiono kolejne odcinkowe pomiary prędkości m.in. na autostradzie A2 oraz obwodnicy Warszawy. Kierowcy muszą ściśle przestrzegać limitów, aby uniknąć wysokich mandatów.",
+      "time": "Dzisiaj, 13:20",
+      "timestamp": 1796127640.8776245,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-do-70kmh-na-a2-oficjalnie-rusza-odcinkowy-pomiar-predkosci,nIdn,1028444"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[DE] Przyjęcie federalnego budżetu Niemiec",
+      "opis": "W Niemczech Bundestag uchwalił rekordowy budżet federalny na 2027 rok z wydatkami sięgającymi 555,9 mld euro. Zwiększone nakłady skierowano przede wszystkim na obronność oraz obsługę długu publicznego.",
+      "time": "Dzisiaj, 13:20",
+      "timestamp": 1796127640.8776248,
+      "is_new": true,
+      "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Współpraca wojskowa z firmą Palantir",
+      "opis": "W Polsce podpisano umowę na wykorzystanie nowoczesnych narzędzi analitycznych ze sztuczną inteligencją w Siłach Zbrojnych. Przedstawiciele MON zapewniają, że proces odbywa się w pełni legalnie.",
+      "time": "Dzisiaj, 13:20",
+      "timestamp": 1796127640.8776257,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/palantir-w-wojsku-polskim-tomczyk-wszystko-odbywa-se-zgodnie-z-prawem"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "🛡️",
+      "tytul": "[PL] Deklaracje wsparcia w ramach NATO",
+      "opis": "W Polsce Sztab Generalny poinformował o gotowości do natychmiastowego udzielenia wsparcia w przypadku agresji na któregokolwiek członka NATO. Sytuacja przy granicach pozostaje pod stałą kontrolą służb.",
+      "time": "Dzisiaj, 13:20",
+      "timestamp": 1796127640.8776262,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-co-w-przypadku-agresji-na-czlonka-nato-polska-od-razo-udziel,nIdn,1028453"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +88,7 @@
       "opis": "W Polsce posiadacze starszych modeli iPhone'ów stracą dostęp do aplikacji mObywatel pod koniec stycznia. Sprawdź wersję systemu w telefonie i w razie potrzeby zaktualizuj urządzenie.",
       "time": "Dzisiaj, 10:47",
       "timestamp": 1796118481.8591838,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +99,7 @@
       "opis": "W Polsce doszło do incydentów bezpieczeństwa u dostawców oprogramowania medycznego, co mogło skutkować wyciekiem danych pacjentów. Monitoruj swoje cyfrowe dokumenty medyczne i korzystaj z oficjalnych platform.",
       "time": "Dzisiaj, 10:47",
       "timestamp": 1796118481.8591888,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejne-trzy-ataki-na-programy-dla-polskich-placowek-medycznych"
     },
     {
@@ -33,7 +110,7 @@
       "opis": "Najnowsze dane wskazują na poprawę warunków gospodarczych w polskim sektorze wytwórczym w listopadzie. Produkcja i nowe zamówienia osiągnęły najlepsze wyniki od marca 2025 roku.",
       "time": "Dzisiaj, 10:47",
       "timestamp": 1796118481.8591967,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -233,86 +310,86 @@
       "timestamp": 1796045836.9211388,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/facebook-i-instagram-zmieniaja-zasady-zglaszania-nielegalnych-tresci-st9364774?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Decyzja w sprawie podatków i stóp procentowych",
-      "opis": "W Polsce rząd zapowiada powrót do projektów podnoszących progi podatkowe po prezydenckim wecie. Rada Polityki Pieniężnej podejmie w tym tygodniu kluczową decyzję odnośnie poziomu stóp procentowych w kraju.",
-      "time": "Dzisiaj, 13:09",
-      "timestamp": 1796040629.8909116,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/andrzej-domanski-o-wecie-ustawy-podatkowej-prezydent-karol-nawrocki-stanal-po-stronie-wielkich-koncernow-st9364256?source=rss"
-    },
+    }
+  ],
+  "DE": [
     {
       "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🚗",
-      "tytul": "[PL] Mandaty i zasady skrobania szyb zimą",
-      "opis": "W Polsce pamiętaj o wyłączaniu silnika podczas postoju i skrobania szyb, aby uniknąć mandatu do 3 tysięcy złotych. Zwracaj też uwagę na nowe odcinkowe pomiary prędkości na drogach.",
-      "time": "Dzisiaj, 11:29",
-      "timestamp": 1796034596.2885814,
-      "is_new": false,
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "📱",
+      "tytul": "[PL] Veraltetes iPhone betrifft mObywatel",
+      "opis": "Überprüfen Sie in Polen die iOS-Version Ihres iPhones und aktualisieren Sie diese rechtzeitig, um den Zugriff auf offizielle Behördendienste nicht zu verlieren.",
+      "time": "Heute, 13:20",
+      "timestamp": 1796127647.265532,
+      "is_new": true,
       "link": ""
     },
     {
       "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🏫",
-      "tytul": "[PL] Próbne ewakuacje w placówkach",
-      "opis": "W polskich szkołach odbywają się próbne ewakuacje na wypadek zagrożeń z powietrza. Przypomnij dzieciom, aby zawsze spokojnie słuchały poleceń nauczycieli.",
-      "time": "Dzisiaj, 11:29",
-      "timestamp": 1796034596.2885828,
-      "is_new": false,
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "⛽",
+      "tytul": "[PL] Betrug mit Tankgutscheinen in Polen",
+      "opis": "Ignorieren Sie angebliche Tankgutscheine im Internet, die vorgeblich von Orlen stammen und auf Betrug mit Bezahldiensten abzielen.",
+      "time": "Heute, 13:20",
+      "timestamp": 1796127647.2655334,
+      "is_new": true,
       "link": ""
     },
     {
       "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "🌐",
-      "tytul": "[DE] Aktualizacje bezpieczeństwa programu Wireshark",
-      "opis": "Niemieckie służby bezpieczeństwa informują o wydaniu pilnej aktualizacji dla narzędzia Wireshark, która łata kilkadziesiąt poważnych błędów. Należy jak najszybciej pobrać najnowszą wersję oprogramowania na swoich urządzeniach.",
-      "time": "Dzisiaj, 11:29",
-      "timestamp": 1796034596.288591,
-      "is_new": false,
-      "link": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html"
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Datenlecks bei medizinischen Softwares",
+      "opis": "In Polen waren mehrere Anbieter von medizinischer Software sowie Online-Shops von schwerwiegenden Sicherheitsvorfällen und potenziellen Datendiebstählen betroffen. Prüfen Sie bei Nutzung entsprechender polnischer Gesundheitsportale Ihre Konten auf Ungereimtheiten.",
+      "time": "Heute, 13:20",
+      "timestamp": 1796127647.265535,
+      "is_new": true,
+      "link": "https://sekurak.pl/przeglad-wyciekow-incydentoz-bezpieczenstwa-z-ostatnich-10-dni-nie-jest-dobrze/"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🍎",
+      "tytul": "[EU] Schadsoftware im offiziellen App Store",
+      "opis": "Im offiziellen App Store von Apple wurde eine unbemerkt eingeschleuste Spionage-App entdeckt, die auch für Android-Geräte existiert. Aktualisieren Sie Ihre Apps regelmäßig und prüfen Sie ungewöhnliche Berechtigungen.",
+      "time": "Heute, 13:20",
+      "timestamp": 1796127647.2655363,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/aplikacja-szpiegujaca-w-app-store-przeszla-weryfikacje-apple"
     },
     {
       "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
       "ikona": "⚡",
-      "tytul": "[PL] Intensywne opady śniegu i silny mróz",
-      "opis": "W Polsce IMGW wydało ostrzeżenia przed dotkliwym mrozem, a lokalne stacje notują temperatury poniżej -20 stopni Celsjusza. Sprawdzaj stan ogrzewania domowego i unikaj wychodzenia w czasie największych mrozów.",
-      "time": "Dzisiaj, 11:29",
-      "timestamp": 1796034596.2885916,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/prognoza/alerty-imgw-dotkliwy-mroz-i-silne-podmuchy-st9362006?source=rss"
+      "tytul": "[GB] Cyberangriff auf britisches Rentensystem",
+      "opis": "Ein künstlich unterstützter Cyberangriff legte temporär Teile des britischen Renten- und Auszahlungssystems lahm. In Deutschland, Hessen oder Polen liegen aktuell keine akuten Lebensmittelrückrufe oder Infrastrukturausfälle vor.",
+      "time": "Heute, 13:20",
+      "timestamp": 1796127647.2655375,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/zhakowano-brytyjski-system-wyplat-emerytur-atak-wspomagany-ai"
     },
     {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[PL] Rosyjskie prowokacje i działania służb",
-      "opis": "W Polsce ABW ujawniła mechanizm opłacanych przez rosyjskie służby prowokacji z udziałem młodych osób. Służby monitorują sytuację, a granice pozostają pod stałą kontrolą bez bezpośredniego zagrożenia militarnego.",
-      "time": "Dzisiaj, 11:29",
-      "timestamp": 1796034596.288594,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/napisy-na-pomnikach-abw-jacek-dobrzynski-o-rosyjskich-prowokacjach-w-polsce-st9364129?source=rss"
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "❄️",
+      "tytul": "[PL] Wetterwarnungen vor starkem Frost in Polen",
+      "opis": "Der polnische Wetterdienst IMGW hat die amtlichen Warnungen vor starker Kälte und Frost im ganzen Land ausgeweitet. Achten Sie auf gefährliche Unterkühlungen und schützen Sie hilfsbedürftige Personen.",
+      "time": "Heute, 13:20",
+      "timestamp": 1796127647.265538,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/pogoda/news-imgw-rozszerza-alerty-prosimy-o-zachowanie-ostroznosci,nIdn,1028405"
     },
     {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[DE] Sprostowanie fałszywych informacji o normie Euro 7",
-      "opis": "W mediach społecznościowych w Niemczech krążą nieprawdziwe doniesienia o rzekomych czterech stopniach blokad i natychmiastowych startsperrach dla aut. W rzeczywistości unijne przepisy nie wprowadzają tak drastycznych i natychmiastowych restrykcji dla kierowców.",
-      "time": "Dzisiaj, 11:29",
-      "timestamp": 1796034596.288595,
-      "is_new": false,
-      "link": "https://www.mimikama.org/euro-7-startsperre-vier-stufen-faktencheck/?pk_campaign=feed&pk_kwd=euro-7-startsperre-vier-stufen-faktencheck"
-    }
-  ],
-  "DE": [
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Stabile Entwicklung an den Märkten",
+      "opis": "An den großen Börsenplätzen und für wichtige Indizes gab es heute keine außergewöhnlichen, marktbewegenden Ereignisse. Die Notierungen verlaufen im üblichen Rahmen ohne gravierende Zins- oder Kursentscheidungen.",
+      "time": "Heute, 13:20",
+      "timestamp": 1796127647.2655401,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/biznes-i-finanse/finansowy-spokoj-dzieki-aplikacji-bankowej-mbank-wyznacza-nowy-kierunek-bankowosci-mobilnej"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -321,7 +398,7 @@
       "opis": "Trzej dostawcy oprogramowania medycznego w Polsce poinformowali o poważnych incydentach bezpieczeństwa i możliwej kradzieży danych pacjentów. Wyciek dotyczy również certyfikatów wykorzystywanych na co dzień przez lekarzy.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.793481,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejne-trzy-ataki-na-programy-dla-polskich-placowek-medycznych"
     },
     {
@@ -332,7 +409,7 @@
       "opis": "Oszuści rozsyłają w sieci fałszywe reklamy z bonami na benzynę, podszywając się pod firmę Orlen. Celem przestępców jest wyłudzenie danych osób płacících na stacjach za pomocą szybkich płatności mobilnych.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.7934828,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/falszywe-bony-na-paliwo-kusza-kierowcow-oszusci-podszywaja-sez-pod-orlen"
     },
     {
@@ -343,7 +420,7 @@
       "opis": "Posiadacze starszych modeli telefonów firmy Apple stracą pod koniec stycznia dostęp do polskiej aplikacji mObywatel. Wynika to z nowych, zaostrzonych wymogów technologicznych stawianych przez producenta urządzeń.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.7934835,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/technologie/masz-starego-iphonea-mobywatel-przestanie-na-nim-dzialac"
     },
     {
@@ -354,7 +431,7 @@
       "opis": "Aufgrund russischer Angriffe auf die Ukraine wurden die Flughäfen in Lublin und Rzeszów vorübergehend geschlossen. Reisende sollten sich vor Abflug über den Status ihres Fluges informieren.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.7934844,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/uruchomiono-niezbedne-sily-i-srodki-systemu-obrony-powietrznej-lotnisko-w-lublinie-wstrzymalo-loty-st9365784"
     },
     {
@@ -365,7 +442,7 @@
       "opis": "Der Wetterdienst warnt für die kommenden Tage vor gefrierendem Regen in weiten Teilen Polens. Auf Straßen und Gehwegen ist mit extremer Glätte zu rechnen.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.7934852,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/prognoza/pol-polski-moze-zamienic-sie-w-lodowisko-tu-moga-pojawic-sie-ostrzezenia-imgw-st9365594"
     },
     {
@@ -376,7 +453,7 @@
       "opis": "Komisja Europejska doprowadziła do porozumienia z platformą Meta w sprawie uproszczenia procedur zgłaszania naruszeń. Użytkownicy Facebooka i Instagrama zyskają wkrótce znacznie szybszy i łatwiejszy dostęp do odpowiednich formularzy.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.7934859,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/zglaszanie-nielegalnych-tresci-bedzie-prostsze-meta-wprowadza-zmiany"
     },
     {
@@ -387,7 +464,7 @@
       "opis": "Die neuesten Daten zeigen eine Verbesserung der wirtschaftlichen Bedingungen im polnischen Fertigungssektor. Produktion und Auftragseingänge erreichten das beste Niveau seit März 2025.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.7934868,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/kondycja-polskiego-przemyslu-najwyzszy-poziom-od-20-miesiecy-st9365760"
     },
     {
@@ -398,7 +475,7 @@
       "opis": "Ministerstwo Obrony Narodowej podpisało umowę z firmą Palantir w celu wdrożenia nowoczesnych narzędzi opartych na sztucznej inteligencji. Przedstawiciele resortu zapewniają, że krytyczne dane Polskich Sił Zbrojnych są w pełni bezpieczne i chronione prawem.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.7934875,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/palantir-w-wojsku-polskim-tomczyk-wszystko-odbywa-sie-zgodnie-z-prawem"
     },
     {
@@ -409,7 +486,7 @@
       "opis": "Estonia hat alle Straßengrenzübergänge zu Russland aufgrund von Sicherheitsbedenken und Sabotagegefahr geschlossen. Die Lage an den EU-Außengrenzen bleibt angespannt, aber unter Kontrolle.",
       "time": "Heute, 10:47",
       "timestamp": 1796118500.7934878,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201"
     },
     {
@@ -609,72 +686,6 @@
       "timestamp": 1796045855.936371,
       "is_new": false,
       "link": "https://tvn24.pl/tvnwarszawa/okolice/plock-awaria-cieplownicza-w-plocku-kiedy-bedzie-cieplo-st9364782"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Neue Kraftstoffpreise an Tankstellen",
-      "opis": "An polnischen Tankstellen gelten neue Höchstpreise für Benzin und Diesel, die zu leichten Steigerungen führen. Autofahrer sollten geplante Tankstopps entsprechend einkalkulieren.",
-      "time": "Heute, 13:09",
-      "timestamp": 1796040635.6835918,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-we-wtorek-drozej-sa-nowe-maksymalne-ceny-paliw,nIdn,1028263"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Erhöhte Cyber-Wachsamkeit an der polnischen Grenze",
-      "opis": "Angesichts wiederkehrender digitaler Sabotageversuche gegen kritische Infrastrukturen in Polen bleiben die Sicherheitsbehörden in permanenter Alarmbereitschaft. Für Bürger besteht trotz der geopolitischen Spannungen aktuell keine unmittelbare physische Gefahr im Alltag.",
-      "time": "Heute, 13:09",
-      "timestamp": 1796040635.6835947,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Intensywne opady śniegu i silne mrozy",
-      "opis": "Instytut Meteorologii i Gospodarki Wodnej wydał alarmy przed dotkliwym mrozem w kilku województwach. Zabezpiecz instalacje wodne przed zamarzaniem i unikaj długiego przebywania na mrozie.",
-      "time": "Heute, 11:29",
-      "timestamp": 1796034605.6279516,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/prognoza/alerty-imgw-dotkliwy-mroz-i-silne-podmuchy-st9362006?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Najdłuższy odcinkowy pomiar prędkości",
-      "opis": "W Polsce uruchomiono najdłuższy w kraju odcinkowy pomiar prędkości monitorujący kierowców na trasie. Przestrzegaj ograniczeń prędkości, aby uniknąć wysokich mandatów i utraty prawa jazdy.",
-      "time": "Heute, 11:29",
-      "timestamp": 1796034605.6279523,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/lodz/news-dzis-rusza-najdluzszy-odcinkowy-pomiar-predkosci-41-po,nIdn,1028230"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Polnisches Ministerium warnt vor russischen Angriffen auf Wasserinfrastruktur",
-      "opis": "Das polnische Digitalisierungsministerium verzeichnete im laufenden Jahr über 100 Angriffe auf den Wasser- und Abwassersektor durch das russische Geheimdienstmilieu GRU. Die zuständigen Behörden betonen jedoch, dass die Wasserversorgung in Polen durch entsprechende Sicherheitsmaßnahmen geschützt ist.",
-      "time": "Heute, 11:29",
-      "timestamp": 1796034605.6279533,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/bezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[EU] Falschbehauptungen über angebliche Stufen-Startsperren bei Euro 7",
-      "opis": "In sozialen Medien kursierende Berichte über drastische Startsperren und vier Stufen der EU-Abgasnorm Euro 7 entsprechen nicht den Tatsachen. Verlassen Sie sich bei neuen Gesetzen nur auf offizielle behördliche Mitteilungen.",
-      "time": "Heute, 11:29",
-      "timestamp": 1796034605.627955,
-      "is_new": false,
-      "link": "https://www.mimikama.org/euro-7-startsperre-vier-stufen-faktencheck/?pk_campaign=feed&pk_kwd=euro-7-startsperre-vier-stufen-faktencheck"
     }
   ]
 }
