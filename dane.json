@@ -1,8 +1,52 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 21:03",
-  "next_update": "~22:10",
+  "updated_at": "01.12.2026, 22:59",
+  "next_update": "~23:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🚗",
+      "tytul": "[PL] Nowe zaostrzone przepisy drogowe",
+      "opis": "Wprowadzone niedawno nowe regulacje dla kierowców zebrały już pierwsze żniwo w postaci setek zatrzymanych praw jazdy. Sprawdź swój styl jazdy i bezwzględnie unikaj przekraczania prędkości oraz prowadzenia pod wpływem alkoholu.",
+      "time": "Dzisiaj, 22:59",
+      "timestamp": 1796162410.2987106,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🎮",
+      "tytul": "[UE] Nowe unijne zakazy dotyczące sztucznej inteligencji",
+      "opis": "Unia Europejska wprowadziła zakaz stosowania aplikacji generujących rozbierane zdjęcia oraz materiałów z wykorzystaniem dzieci. Porozmawiaj z dziećmi o zagrożeniach związanych z podejrzanymi aplikacjami i grafikami w sieci.",
+      "time": "Dzisiaj, 22:59",
+      "timestamp": 1796162410.2987127,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[CA] Poważny cyberatak na rząd Kanady",
+      "opis": "Doszło do cyberataku na kluczowe strony kanadyjskiego rządu, w tym serwis rekrutacyjny wojska, w wyniku którego hakerzy uzyskali dostęp do danych. Sprawdź bezpieczeństwo swoich haseł w wrażliwych serwisach internetowych.",
+      "time": "Dzisiaj, 22:59",
+      "timestamp": 1796162410.298718,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-strony-rzadu-kanadu-sprawcy-uzyskali-dostep-do-danych-st9367357"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "🏭",
+      "tytul": "[DE] Likwidacja produkcji w fabryce Forda w Kolonii",
+      "opis": "Koncern Ford ogłosił całkowite zakończenie produkcji samochodów w swojej flagowej fabryce w niemieckiej Kolonii z powodów finansowych. Zagrożonych utratą pracy jest ponad dwa tysiące osób.",
+      "time": "Dzisiaj, 22:59",
+      "timestamp": 1796162410.2987218,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/moto/ford-zamyka-produkcje-aut-w-kolonii-prace-moze-stracic-ponad-2-tysiecy-osob-st9367212"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +55,7 @@
       "opis": "Instytut Meteorologii i Gospodarki Wodnej ostrzega przed opadami marznącymi w Polsce, które tworzą gołoledź na drogach. Zachowaj szczególną ostrożność podczas jazdy i spacerów w najbliższych dniach.",
       "time": "Dzisiaj, 21:03",
       "timestamp": 1796155449.007313,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +66,7 @@
       "opis": "W wyniku awarii i trudności z oddychaniem na basenie w Skierniewicach hospitalizowano pięć osób. Unikaj korzystania z obiektów, w których zgłoszono problemy z wentylacją lub jakością wody.",
       "time": "Dzisiaj, 21:03",
       "timestamp": 1796155449.0073135,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +77,7 @@
       "opis": "Komisja Nadzoru Finansowego nałożyła kary finansowe na członków zarządu spółki LPP za uchybienia w raportach rocznych. Informacja ta ma istotne znaczenie dla inwestorów na krajowym rynku kapitałowym.",
       "time": "Dzisiaj, 21:03",
       "timestamp": 1796155449.0073287,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/knf-nalozyla-kary-na-prezesa-i-menedzerow-lpp-za-naruszenie-obowiazkow-informacyjnych-st9367115?source=rss"
     },
     {
@@ -321,20 +365,42 @@
       "timestamp": 1796076300.9589388,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/premier-byl-to-atak-z-pomocaa-sztucznej-inteligencji-st9365557?source=rss"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🚨",
-      "tytul": "[PL] Fałszywe bony na paliwo w Polsce",
-      "opis": "W Polsce krążą fałszywe reklamy bonów na paliwo podszywające się pod Orlen. Nie klikaj w podejrzane linki i nie podawaj swoich danych ani kodu BLIK na nieznanych stronach.",
-      "time": "Dzisiaj, 21:55",
-      "timestamp": 1796072136.8574271,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[CA] Cyberangriff auf Regierungsseiten in Kanada",
+      "opis": "Bei einem Cyberangriff auf kanadische Regierungsportale, darunter auch die Rekrutierungsseite für das Militär, erlangten Angreifer Zugriff auf sensible Daten. Überprüfen Sie bei betroffenen internationalen Portalen stets Ihre Kontosicherheitsdaten.",
+      "time": "Heute, 22:59",
+      "timestamp": 1796162418.261251,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-strony-rzadu-kanady-sprawcy-uzyskali-dostep-do-danych-st9367357?source=rss"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "❄️",
+      "tytul": "[PL] Starke Fröste und Glatteiswarnungen in Polen",
+      "opis": "Der meteorologische Dienst in Polen hat für zahlreiche Wiwodschaften strenge Frostwarnungen bis zu minus 20 Grad Celsius und gefrierenden Niederschlag herausgegeben. Stellen Sie sich auf extreme Glätte im Straßenverkehr ein und meiden Sie unnötige Fahrten.",
+      "time": "Heute, 22:59",
+      "timestamp": 1796162418.2612545,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/pogoda/news-mroz-do-minus-20-st-c-imgw-wydal-ostrzezenia,nIdn,1028548"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📌",
+      "tytul": "[PL] Diskussionen um Haushaltsdaten und Steuereinnahmen",
+      "opis": "In der politischen Debatte in Polen kam es zu widersprüchlichen Aussagen über die Entwicklung der Steuereinnahmen und des Staatshaushalts. Unabhängige Faktenchecks stellen die offiziellen Kennzahlen und Interpretationen gegenüber.",
+      "time": "Heute, 22:59",
+      "timestamp": 1796162418.2612576,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/polska/horala-za-waszych-rzadow-luka-rosnie-nie-rosnie-st9365869?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
@@ -343,7 +409,7 @@
       "opis": "Für den weit verbreiteten Foxit PDF Reader wurden mehrere Schwachstellen entdeckt, die Angreifer für Datenzugriffe ausnutzen können. Installieren Sie umgehend die aktuellen Aktualisierungen für Ihre PDF-Software.",
       "time": "Heute, 21:03",
       "timestamp": 1796155455.13722,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4904"
     },
     {
@@ -354,7 +420,7 @@
       "opis": "Die Europäische Union verschärft die Vorschriften für den Einsatz von Künstlicher Intelligenz und verbietet unter anderem bestimmte missbräuchliche Bildbearbeitungsanwendungen. Anbieter von KI-Inhalten müssen generierte Materialien ab sofort zwingend als solche kennzeichnen.",
       "time": "Heute, 21:03",
       "timestamp": 1796155455.137221,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/nowe-przepisy-o-ai-od-2-grudnia-co-sie-zmienia-st9366986?source=rss"
     },
     {
@@ -365,7 +431,7 @@
       "opis": "Polnische Kampfjets fingen 50 Kilometer nördlich von Ustka über internationalen Gewässern der Ostsee ein russisches Aufklärungsflugzeug ab. Es gab dabei keine Verletzung des polnischen Luftraums, die Sicherheitslage an der NATO-Ostflanke bleibt stabil.",
       "time": "Heute, 21:03",
       "timestamp": 1796155455.1372223,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/przechwycono-rosyjski-samolot-rozpoznawczy-il-20-50-kilometrow-od-ustki-szef-mon-wladyslaw-kosiniak-kamysz-o-szczegolach-st9367073?source=rss"
     },
     {
@@ -752,17 +818,6 @@
       "timestamp": 1796076307.3568518,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "📌",
-      "tytul": "[PL] Großes Datenleck bei medizinischem Dienstleister",
-      "opis": "Nach einem Sicherheitsvorfall beim System MedicalData sind möglicherweise vertrauliche Gesundheitsdaten von Hunderttausenden Patienten betroffen, darunter Daten des Rettungsdienstes in Gdynia. Betroffene Personen sollten besonders wachsam bezüglich verdächtiger Kontaktaufnahmen sein.",
-      "time": "Heute, 21:55",
-      "timestamp": 1796072141.9136057,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
     }
   ]
 }
