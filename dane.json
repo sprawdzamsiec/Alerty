@@ -1,8 +1,19 @@
 {
   "date": "2026-12-01",
-  "updated_at": "01.12.2026, 00:17",
-  "next_update": "~01:10",
+  "updated_at": "01.12.2026, 02:49",
+  "next_update": "~03:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🛡️",
+      "tytul": "[PL/DE] Śledź komunikaty bezpieczeństwa",
+      "opis": "W obliczu rosnących zagrożeń sabotażem i cyberatakami na infrastrukturę krytyczną, zachowaj czujność podczas podróży. W razie awarii sieci lub prądu w domu, sprawdź zapasy wody oraz naładuj powerbanki.",
+      "time": "Dzisiaj, 02:49",
+      "timestamp": 1796089800.53956,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Żywność i awarie",
@@ -11,7 +22,7 @@
       "opis": "Władze w Polsce poinformowały o zablokowaniu licznych prób cyberataków wymierzonych w krajowy sektor wodociągowy. Służby zapewniają, że infrastruktura krytyczna w kraju jest stale monitorowana i chroniona.",
       "time": "Dzisiaj, 00:17",
       "timestamp": 1796080694.7232618,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gawkowski-ostrzega-przed-atakami-gru-chca-odciac-polakom-wode"
     },
     {
@@ -22,7 +33,7 @@
       "opis": "Grecja zmaga się z skutkami burzy Argos, która przyniosła wiatr osiągający w porywach ponad 160 kilometrów na godzinę. W samej Attyce powalonych zostało ponad tysiąc drzew, co wywołało lokalne braki w dostawach prądu.",
       "time": "Dzisiaj, 00:17",
       "timestamp": 1796080694.7232635,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/swiat/grecja-argos-ne-odpuszcza-wiatr-powalil-ponad-tysiac-drzew-st9365468?source=rss"
     },
     {
@@ -653,17 +664,6 @@
       "timestamp": 1796008134.4402878,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/wybory-w-hiszpanii-sa-sondazowe-wyniki-st9363854?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "🚀",
-      "tytul": "[PL] Überwachung einer abstürzenden Weltraumrakete",
-      "opis": "Die polnische Raumfahrtagentur beobachtet den Wiedereintritt einer chinesischen Rakete in die Erdatmosphäre. Bruchstücke des fünf Tonnen schweren Objekts könnten den Boden erreichen.",
-      "time": "Heute, 02:23",
-      "timestamp": 1796001819.0648346,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398?source=rss"
     }
   ]
 }
