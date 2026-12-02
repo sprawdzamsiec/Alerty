@@ -1,8 +1,19 @@
 {
   "date": "2026-12-02",
-  "updated_at": "02.12.2026, 00:50",
-  "next_update": "~01:10",
+  "updated_at": "02.12.2026, 03:12",
+  "next_update": "~04:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🎒",
+      "tytul": "[PL] Śliskie nawierzchnie i mróz w drodze do szkoły",
+      "opis": "Przypomnij dzieciom o zachowaniu ostrożności na oblodzonych chodnikach oraz konieczności noszenia ciepłej odzieży z uwagi na silne mrozy w Polsce.",
+      "time": "Dzisiaj, 03:12",
+      "timestamp": 1796177573.2616334,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "other",
       "cat_label": "📡 Granice i bezpieczeństwo",
@@ -11,7 +22,7 @@
       "opis": "Zagraniczni hakerzy przeprowadzili cyberatak na greckie resorty dyplomacji i sprawiedliwości. Służby unijne monitorują sytuację i badają powiązania z zewnętrznymi grupami.",
       "time": "Dzisiaj, 00:50",
       "timestamp": 1796169059.494663,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-greckie-ministerstwa-podejrzenia-padaja-na-chinskich-hakerow"
     },
     {
@@ -22,7 +33,7 @@
       "opis": "Rosja przeprowadziła potężny, zmasowany ostrzał rakietowy i dronowy m.in. na Kijów, powodując duże zniszczenia infrastrukturalne i ofiary w cywilach. Służby dyplomatyczne państw zachodnich potępiły eskalację konfliktu przy wschodnich granicach Europy.",
       "time": "Dzisiaj, 00:50",
       "timestamp": 1796169059.4946637,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-ostrzegl-przed-atakiem-na-ukrainie-w-kijowie-zawyly-syreny-st9365745"
     },
     {
@@ -33,7 +44,7 @@
       "opis": "Instytucje językowe zwróciły uwagę na masowe rozprzestrzenianie się w internecie niskiej jakości treści generowanych przez sztuczną inteligencję w celach manipulacyjnych. Eksperci zalecają weryfikowanie informacji w wiarygodnych, tradycyjnych źródłach.",
       "time": "Dzisiaj, 00:50",
       "timestamp": 1796169059.4946642,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/slopaganda-slowem-2026-roku-co-oznacza-st9365911"
     },
     {
@@ -354,20 +365,31 @@
       "timestamp": 1796106372.9853964,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🛡️",
-      "tytul": "[PL/DE] Śledź komunikaty bezpieczeństwa",
-      "opis": "W obliczu rosnących zagrożeń sabotażem i cyberatakami na infrastrukturę krytyczną, zachowaj czujność podczas podróży. W razie awarii sieci lub prądu w domu, sprawdź zapasy wody oraz naładuj powerbanki.",
-      "time": "Dzisiaj, 02:49",
-      "timestamp": 1796089800.53956,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Phishing-Welle und Kreditkarten-Datenleck",
+      "opis": "Cyberkriminelle verschicken betrügerische SMS im Namen von Banken mit angeblichen Prämienpunkten, um an sensible Kartendaten zu gelangen. Zudem kam es bei polnischen Online-Diensten und Gesundheitsplattformen zu Datenlecks, bei denen auch Zahlungsdaten abgegriffen wurden.",
+      "time": "Heute, 03:12",
+      "timestamp": 1796177580.6942904,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/oszusci-podszywaja-sie-pod-banki-uwazaj-na-sms-y-o-punktach-lojalnosciowych"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[US/PL] Globale Marktbewegungen und Finanzaufsicht in Polen",
+      "opis": "Die US-Börsen und internationale Märkte reagierten auf politische Einflüsse im Technologie-Sektor. In Polen verhängte die Finanzaufsicht KNF Geldstrafen gegen Führungskräfte eines großen Textilkonzerns wegen Verletzung von Berichtspflichten.",
+      "time": "Heute, 03:12",
+      "timestamp": 1796177580.6942983,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/knf-nalozyla-kary-na-prezesa-i-menedzerow-lpp-za-naruszenie-obowiazkow-informacyjnych-st9367115?source=rss"
+    },
     {
       "cat": "other",
       "cat_label": "🔍 Desinformation",
@@ -376,7 +398,7 @@
       "opis": "Das Oxford University Press hat einen Begriff für massenhaft verbreitete, künstlich erzeugte Fehlinformationen zum Wort des Jahres gekürt. Prüfen Sie visuelle Inhalte im Netz stets kritisch auf digitale Manipulationen.",
       "time": "Heute, 00:50",
       "timestamp": 1796169066.8013685,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/slopaganda-slowem-2026-roku-co-oznacza-st9365911?source=rss"
     },
     {
