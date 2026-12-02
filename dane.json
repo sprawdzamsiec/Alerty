@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "updated_at": "02.12.2026, 03:12",
-  "next_update": "~04:10",
+  "updated_at": "02.12.2026, 06:10",
+  "next_update": "~07:10",
   "PL": [
     {
       "cat": "advice",
@@ -11,7 +11,7 @@
       "opis": "Przypomnij dzieciom o zachowaniu ostrożności na oblodzonych chodnikach oraz konieczności noszenia ciepłej odzieży z uwagi na silne mrozy w Polsce.",
       "time": "Dzisiaj, 03:12",
       "timestamp": 1796177573.2616334,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -376,7 +376,7 @@
       "opis": "Cyberkriminelle verschicken betrügerische SMS im Namen von Banken mit angeblichen Prämienpunkten, um an sensible Kartendaten zu gelangen. Zudem kam es bei polnischen Online-Diensten und Gesundheitsplattformen zu Datenlecks, bei denen auch Zahlungsdaten abgegriffen wurden.",
       "time": "Heute, 03:12",
       "timestamp": 1796177580.6942904,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/oszusci-podszywaja-sie-pod-banki-uwazaj-na-sms-y-o-punktach-lojalnosciowych"
     },
     {
@@ -387,7 +387,7 @@
       "opis": "Die US-Börsen und internationale Märkte reagierten auf politische Einflüsse im Technologie-Sektor. In Polen verhängte die Finanzaufsicht KNF Geldstrafen gegen Führungskräfte eines großen Textilkonzerns wegen Verletzung von Berichtspflichten.",
       "time": "Heute, 03:12",
       "timestamp": 1796177580.6942983,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/knf-nalozyla-kary-na-prezesa-i-menedzerow-lpp-za-naruszenie-obowiazkow-informacyjnych-st9367115?source=rss"
     },
     {
@@ -785,17 +785,6 @@
       "timestamp": 1796106379.4427114,
       "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-30/miedzy-deklaracjami-a-przelewami-niemiecka-pomoc-dla-ukrainy"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[EU] Schwere Winterstürme in Griechenland und Bulgarien",
-      "opis": "Heftige Schneefälle und Orkanböen haben in Griechenland und Bulgarien zu Stromausfällen sowie massiven Verkehrsbehinderungen im Bahn- und Flugverkehr geführt. Reisende sollten Verbindungen vorab prüfen und Notvorräte bereithalten.",
-      "time": "Heute, 05:06",
-      "timestamp": 1796098013.4998648,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/swiat/grecja-argos-nie-odpuszcza-wiatr-powalil-ponad-tysiac-drzew-st9365468?source=rss"
     }
   ]
 }
