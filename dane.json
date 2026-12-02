@@ -1,8 +1,74 @@
 {
   "date": "2026-12-02",
-  "updated_at": "02.12.2026, 20:10",
-  "next_update": "~21:10",
+  "updated_at": "02.12.2026, 23:02",
+  "next_update": "~00:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🔐",
+      "tytul": "[PL/DE] Wyciek danych z Livespace CRM",
+      "opis": "W wyniku ataku na polski system Livespace wyciekły hasła użytkowników. Jeśli korzystasz z tego serwisu, natychmiast zmień hasło w CRM oraz wszędzie tam, gdzie używałeś tego samego loginu i hasła.",
+      "time": "Dzisiaj, 23:02",
+      "timestamp": 1796249016.4075446,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🚗",
+      "tytul": "[PL] Ostrzeżenia przed gołoledzią",
+      "opis": "W większości kraju obowiązują ostrzeżenia przed opadami marznącymi powodującymi gołoledź. Zachowaj szczególną ostrożność na drogach i sprawdź lokalne prognozy przed wyjazdem.",
+      "time": "Dzisiaj, 23:02",
+      "timestamp": 1796249016.4075475,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "⚡",
+      "tytul": "[PL] Okres przywołania na rynku mocy",
+      "opis": "W związku z mrozem i wyłączeniami elektrowni ogłoszono okres przywołania na rynku mocy. Ogranicz zużycie energii elektrycznej w godzinach szczytu, aby wspomóc stabilność sieci.",
+      "time": "Dzisiaj, 23:02",
+      "timestamp": 1796249016.407548,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "⚠️",
+      "tytul": "[DE/Świat] Usterka w samochodach Ford",
+      "opis": "Globalna akcja serwisowa obejmuje modele Bronco i Escape z powodu ryzyka wycieku czadu do kabiny. Jeśli posiadasz ten model, skontaktuj się z autoryzowanym serwisem w celu weryfikacji.",
+      "time": "Dzisiaj, 23:02",
+      "timestamp": 1796249016.4075487,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🛡️",
+      "tytul": "[PL] Ochrona dzieci przed pornografią",
+      "opis": "W Polsce trwają prace nad nowymi przepisami mającymi lepiej chronić dzieci przed dostępem do treści pornograficznych w sieci. Porozmawiaj z dzieckiem o zagrożeniach w internecie i upewnij się, że na jego urządzeniach włączone są filtry rodzicielskie.",
+      "time": "Dzisiaj, 23:02",
+      "timestamp": 1796249016.40755,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[UE] Nowe regulacje dotyczące sztucznej inteligencji",
+      "opis": "Od 2 grudnia wchodzą w życie unijne przepisy zakazujące tworzenia intymnych deepfake'ów bez zgody oraz generowania materiałów z wykorzystaniem dzieci. Firmy korzystające z AI muszą dostosować swoje systemy do nowych wymogów bezpieczeństwa.",
+      "time": "Dzisiaj, 23:02",
+      "timestamp": 1796249016.407562,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/nowe-zakazy-dotyczace-ai-zobacz-co-sie-zmienia-od-2-grudnia"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -11,7 +77,7 @@
       "opis": "Przypomnij dzieciom i młodzieży, aby nie klikały w podejrzane linki oraz nie ufały obcym osobom w grach i na komunikatorach. Warto też uczulić je, że sztuczna inteligencja może tworzyć fałszywe filmy i wiadomości.",
       "time": "Dzisiaj, 20:10",
       "timestamp": 1796238684.2735152,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +88,7 @@
       "opis": "Z najnowszego raportu BIK wynika, że blisko 40 procent mniejszych firm w Polsce zetknęło się z oszustwami lub cyberatakami. Przestępcy najczęściej podszywają się pod kontrahentów oraz instytucje bankowe, wyłudzając dane i środki finansowe.",
       "time": "Dzisiaj, 20:10",
       "timestamp": 1796238684.273518,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/niemal-4-na-10-mniejszych-firm-w-polsce-zetknelo-sie-z-oszustwem-cyberataki-tez-rosna"
     },
     {
@@ -33,7 +99,7 @@
       "opis": "Centralne Biuro Zwalczania Cyberprzestępczości przeprowadziło w całej Polsce serię zatrzymań 11 osób podejrzanych o nielegalne rozpowszechnianie filmów i seriali. Akcja uderzyła w zorganizowane grupy czerpiące zyski z naruszania praw autorskich stacji telewizyjnych.",
       "time": "Dzisiaj, 20:10",
       "timestamp": 1796238684.2735255,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/cbzc-uderzylo-w-piractwo-filmowe-seria-zatrzyman-w-calym-kraju"
     },
     {
@@ -321,86 +387,86 @@
       "timestamp": 1796169059.4946642,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/slopaganda-slowem-2026-roku-co-oznacza-st9365911"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🚗",
-      "tytul": "[PL] Nowe zaostrzone przepisy drogowe",
-      "opis": "Wprowadzone niedawno nowe regulacje dla kierowców zebrały już pierwsze żniwo w postaci setek zatrzymanych praw jazdy. Sprawdź swój styl jazdy i bezwzględnie unikaj przekraczania prędkości oraz prowadzenia pod wpływem alkoholu.",
-      "time": "Dzisiaj, 22:59",
-      "timestamp": 1796162410.2987106,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🎮",
-      "tytul": "[UE] Nowe unijne zakazy dotyczące sztucznej inteligencji",
-      "opis": "Unia Europejska wprowadziła zakaz stosowania aplikacji generujących rozbierane zdjęcia oraz materiałów z wykorzystaniem dzieci. Porozmawiaj z dziećmi o zagrożeniach związanych z podejrzanymi aplikacjami i grafikami w sieci.",
-      "time": "Dzisiaj, 22:59",
-      "timestamp": 1796162410.2987127,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[CA] Poważny cyberatak na rząd Kanady",
-      "opis": "Doszło do cyberataku na kluczowe strony kanadyjskiego rządu, w tym serwis rekrutacyjny wojska, w wyniku którego hakerzy uzyskali dostęp do danych. Sprawdź bezpieczeństwo swoich haseł w wrażliwych serwisach internetowych.",
-      "time": "Dzisiaj, 22:59",
-      "timestamp": 1796162410.298718,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-strony-rzadu-kanadu-sprawcy-uzyskali-dostep-do-danych-st9367357"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "🏭",
-      "tytul": "[DE] Likwidacja produkcji w fabryce Forda w Kolonii",
-      "opis": "Koncern Ford ogłosił całkowite zakończenie produkcji samochodów w swojej flagowej fabryce w niemieckiej Kolonii z powodów finansowych. Zagrożonych utratą pracy jest ponad dwa tysiące osób.",
-      "time": "Dzisiaj, 22:59",
-      "timestamp": 1796162410.2987218,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/moto/ford-zamyka-produkcje-aut-w-kolonii-prace-moze-stracic-ponad-2-tysiecy-osob-st9367212"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "❄️",
-      "tytul": "[PL] Ostrzeżenia przed śliskością i mgłami",
-      "opis": "Instytut Meteorologii i Gospodarki Wodnej ostrzega przed opadami marznącymi w Polsce, które tworzą gołoledź na drogach. Zachowaj szczególną ostrożność podczas jazdy i spacerów w najbliższych dniach.",
-      "time": "Dzisiaj, 21:03",
-      "timestamp": 1796155449.007313,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🏊",
-      "tytul": "[PL] Niebezpieczny wyciek na pływalni w Skierniewicach",
-      "opis": "W wyniku awarii i trudności z oddychaniem na basenie w Skierniewicach hospitalizowano pięć osób. Unikaj korzystania z obiektów, w których zgłoszono problemy z wentylacją lub jakością wody.",
-      "time": "Dzisiaj, 21:03",
-      "timestamp": 1796155449.0073135,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL] Decyzja KNF wobec menedżerów LPP",
-      "opis": "Komisja Nadzoru Finansowego nałożyła kary finansowe na członków zarządu spółki LPP za uchybienia w raportach rocznych. Informacja ta ma istotne znaczenie dla inwestorów na krajowym rynku kapitałowym.",
-      "time": "Dzisiaj, 21:03",
-      "timestamp": 1796155449.0073287,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/knf-nalozyla-kary-na-prezesa-i-menedzerow-lpp-za-naruszenie-obowiazkow-informacyjnych-st9367115?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🔒",
+      "tytul": "[PL] Verdächtige Anmeldeversuche bei pCloud Pass",
+      "opis": "Nutzer des Passwortmanagers pCloud Pass erhielten weltweit unerwartete Benachrichtigungen über Logins von unbekannten Geräten. Überprüfen Sie Ihre Kontosicherheit in der App und aktivieren Sie umgehend die Zwei-Faktor-Authentifizierung.",
+      "time": "Heute, 23:02",
+      "timestamp": 1796249023.3042095,
+      "is_new": true,
+      "link": "https://sekurak.pl/incydent-w-pcloud-pass-uzytkownicy-otrzymywali-powiadomienia-o-nieznanych-logowaniach/"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[EU] Portugiesischer Nachrichtendienst warnt vor KI-Plattform",
+      "opis": "Die portugiesischen Geheimdienste haben einen Sicherheitsalarm bezüglich der auf künstlicher Intelligenz basierenden Plattform Artex herausgegeben. Die Bedrohung betrifft Portugal sowie andere EU- und NATO-Staaten.",
+      "time": "Heute, 23:02",
+      "timestamp": 1796249023.30421,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/tech/portugalskie-sluzby-ostrzegaja-przed-platforma-artex-wykorzystujaca-ai-st9369027?source=rss"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🚗",
+      "tytul": "[EU] Weltweite Serviceaktion für Ford SUVs wegen Abgasrisiko",
+      "opis": "Der Konzern Ford ruft weltweit rund 800.000 SUV-Modelle der Reihen Bronco und Escape wegen einer gefährlichen usterka zurück. Es besteht das Risiko eines Kohlenmonoxidaustritts in den Fahrgastraum.",
+      "time": "Heute, 23:02",
+      "timestamp": 1796249023.3042119,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/powazna-usterka-popularnych-modeli-forda-w-tle-ofiary-smiertelne-st9369285?source=rss"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "📦",
+      "tytul": "[PL] Neue Sicherheitsfunktionen in InPost Mobile",
+      "opis": "InPost hat offizielle Funktionen eingeführt, um Pakete nach dem Versand sicher über die offizielle App in Packstationen umzuleiten. Nutzen Sie ausschließlich die verifizierte App, um Betrug bei Paketlieferungen zu vermeiden.",
+      "time": "Heute, 23:02",
+      "timestamp": 1796249023.3042128,
+      "is_new": true,
+      "link": "https://niebezpiecznik.pl/post/jak-bezpiecznie-przekierowac-paczke-kurierska-na-paczkomat-wiecej-kontroli-nad-dostawa-w-inpost-mobile/"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Stromnetzbetreiber ruft Leistungsmarktperiode aus",
+      "opis": "Polnische Stromnetzbetreiber haben für Donnerstag eine befristete Leistungsmarktperiode ausgerufen. Grund dafür sind ungünstige Witterungsbedingungen und temporär abgeschaltete Kraftwerke.",
+      "time": "Heute, 23:02",
+      "timestamp": 1796249023.3042133,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/ogloszono-okres-przywolania-na-rynku-mocy-na-3-grudnia-powodem-wylaczone-elektrownie-i-mroz-st9369315?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Neue Vorschriften für Toiletten in Geschäften und Banken",
+      "opis": "In Polen treten neue gesetzliche Regelungen zur Barrierefreiheit in Kraft, die mehr öffentlich zugängliche Toiletten in Geschäften und Banken vorschreiben. Die Maßnahme soll die Zugänglichkeit für Kunden und bedürftige Personen verbessern.",
+      "time": "Heute, 23:02",
+      "timestamp": 1796249023.304215,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-nowe-przepisy-ws-toalet-w-sklepach-i-bankach-wiecej-dostepno,nIdn,1028738"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[DE/PL] Stabile Märkte ohne außergewöhnliche Ausschläge",
+      "opis": "An den großen Börsenplätzen wurden im Berichtszeitraum keine außergewöhnlichen, marktbewegenden Schwankungen verzeichnet. Die wichtigsten internationalen Indizes bewegen sich auf normalem Niveau.",
+      "time": "Heute, 23:02",
+      "timestamp": 1796249023.3042157,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/biznes-i-finanse/niemal-4-na-10-mniejszych-firm-w-polsce-zetknelo-sie-z-oszustwem-cyberataki-tez-rosna"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Gesetzesänderungen",
@@ -409,7 +475,7 @@
       "opis": "Die Europäische Union plant die Veröffentlichung eines vierten Entwurfs für den langfristigen Haushalt für den 11. Dezember. Der Streit verläuft zwischen Nettozahlern, die Kürzungen fordern, und Ländern, die Ausgaben für die Landwirtschaft verteidigen.",
       "time": "Heute, 20:10",
       "timestamp": 1796238690.6322289,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/budzet-ue-na-lata-2028-2034-nowy-czwarty-projekt-zostanie-przedstawiony-11-grudnia-st9369045?source=rss"
     },
     {
@@ -686,72 +752,6 @@
       "timestamp": 1796169066.8013685,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/slopaganda-slowem-2026-roku-co-oznacza-st9365911?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[CA] Cyberangriff auf Regierungsseiten in Kanada",
-      "opis": "Bei einem Cyberangriff auf kanadische Regierungsportale, darunter auch die Rekrutierungsseite für das Militär, erlangten Angreifer Zugriff auf sensible Daten. Überprüfen Sie bei betroffenen internationalen Portalen stets Ihre Kontosicherheitsdaten.",
-      "time": "Heute, 22:59",
-      "timestamp": 1796162418.261251,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-strony-rzadu-kanady-sprawcy-uzyskali-dostep-do-danych-st9367357?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "❄️",
-      "tytul": "[PL] Starke Fröste und Glatteiswarnungen in Polen",
-      "opis": "Der meteorologische Dienst in Polen hat für zahlreiche Wiwodschaften strenge Frostwarnungen bis zu minus 20 Grad Celsius und gefrierenden Niederschlag herausgegeben. Stellen Sie sich auf extreme Glätte im Straßenverkehr ein und meiden Sie unnötige Fahrten.",
-      "time": "Heute, 22:59",
-      "timestamp": 1796162418.2612545,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/pogoda/news-mroz-do-minus-20-st-c-imgw-wydal-ostrzezenia,nIdn,1028548"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📌",
-      "tytul": "[PL] Diskussionen um Haushaltsdaten und Steuereinnahmen",
-      "opis": "In der politischen Debatte in Polen kam es zu widersprüchlichen Aussagen über die Entwicklung der Steuereinnahmen und des Staatshaushalts. Unabhängige Faktenchecks stellen die offiziellen Kennzahlen und Interpretationen gegenüber.",
-      "time": "Heute, 22:59",
-      "timestamp": 1796162418.2612576,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/polska/horala-za-waszych-rzadow-luka-rosnie-nie-rosnie-st9365869?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "📌",
-      "tytul": "[DE] Sicherheitsupdates für Foxit PDF Reader und Editor",
-      "opis": "Für den weit verbreiteten Foxit PDF Reader wurden mehrere Schwachstellen entdeckt, die Angreifer für Datenzugriffe ausnutzen können. Installieren Sie umgehend die aktuellen Aktualisierungen für Ihre PDF-Software.",
-      "time": "Heute, 21:03",
-      "timestamp": 1796155455.13722,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4904"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇪🇺",
-      "tytul": "[EU] Neue strenge Regulierungen für Künstliche Intelligenz treten in Kraft",
-      "opis": "Die Europäische Union verschärft die Vorschriften für den Einsatz von Künstlicher Intelligenz und verbietet unter anderem bestimmte missbräuchliche Bildbearbeitungsanwendungen. Anbieter von KI-Inhalten müssen generierte Materialien ab sofort zwingend als solche kennzeichnen.",
-      "time": "Heute, 21:03",
-      "timestamp": 1796155455.137221,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/nowe-przepisy-o-ai-od-2-grudnia-co-sie-zmienia-st9366986?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "✈️",
-      "tytul": "[PL/EU] Abfangen eines russischen Aufklärungsflugzeugs über der Ostsee",
-      "opis": "Polnische Kampfjets fingen 50 Kilometer nördlich von Ustka über internationalen Gewässern der Ostsee ein russisches Aufklärungsflugzeug ab. Es gab dabei keine Verletzung des polnischen Luftraums, die Sicherheitslage an der NATO-Ostflanke bleibt stabil.",
-      "time": "Heute, 21:03",
-      "timestamp": 1796155455.1372223,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/przechwycono-rosyjski-samolot-rozpoznawczy-il-20-50-kilometrow-od-ustki-szef-mon-wladyslaw-kosiniak-kamysz-o-szczegolach-st9367073?source=rss"
     }
   ]
 }
