@@ -1,8 +1,52 @@
 {
   "date": "2026-12-02",
-  "updated_at": "02.12.2026, 09:30",
-  "next_update": "~10:10",
+  "updated_at": "02.12.2026, 12:20",
+  "next_update": "~13:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🔒",
+      "tytul": "[UE] Globalny incydent w menedżerze haseł pCloud Pass",
+      "opis": "Użytkownicy na całym świecie, w tym w Polsce i w Niemczech, zgłaszali niepokojące powiadomienia o logowaniach z nieznanych urządzeń. Zaleca się natychmiastową weryfikację aktywnych sesji oraz zmianę głównego hasła.",
+      "time": "Dzisiaj, 12:20",
+      "timestamp": 1796210440.9766858,
+      "is_new": true,
+      "link": "https://sekurak.pl/incydent-w-pcloud-pass-uzytkownicy-otrzymywali-powiadomienia-o-nieznanych-logowaniach/"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🖼️",
+      "tytul": "[DE] Ważna łatka bezpieczeństwa dla programu GIMP",
+      "opis": "W programie do obróbki grafiki GIMP w Niemczech i na świecie wykryto podatność pozwalającą na nieautoryzowane wykonanie kodu. Pobierz najnowszą wersję programu ze zweryfikowanego źródła producenta.",
+      "time": "Dzisiaj, 12:20",
+      "timestamp": 1796210440.976691,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4917"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "📦",
+      "tytul": "[PL] Nowe funkcje bezpieczeństwa w aplikacji InPost Mobile",
+      "opis": "Wprowadzono nowe, bezpieczne opcje przekierowywania przesyłek kurierskich do Paczkomatów bezpośrednio w zweryfikowanej aplikacji. Korzystaj wyłącznie z oficjalnej aplikacji, aby uniknąć prób oszustwa.",
+      "time": "Dzisiaj, 12:20",
+      "timestamp": 1796210440.9766917,
+      "is_new": true,
+      "link": "https://niebezpiecznik.pl/post/jak-bezpiecznie-przekierowac-paczke-kurierska-na-paczkomat-wiecej-kontroli-nad-dostawa-w-inpost-mobile/"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[UE] Spotkanie ministrów spraw zagranicznych państw NATO",
+      "opis": "W Brukseli odbywa się narada szefów dyplomacji państw NATO poświęcona rosnącemu ryzyku rozlania się konfliktu w Ukrainie. Przedstawiciele państw sojuszniczych podkreślają konieczność zachowania spójności i zdecydowanej odpowiedzi na ewentualne zagrożenia.",
+      "time": "Dzisiaj, 12:20",
+      "timestamp": 1796210440.9766948,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/radoslaw-sikorski-przed-spotkaniem-szefow-dyplomacji-panstw-nato-w-brukseli-w-tym-duchu-bede-sie-wypowiadal-st9367532?source=rss"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Żywność i awarie",
@@ -11,7 +55,7 @@
       "opis": "Mieszkańcy 570 budynków w czterech dzielnicach Gdańska zostali pozbawieni ogrzewania i ciepłej wody na około dobę. Operator udostępnił bezpłatną możliwość wypożyczenia grzejników elektrycznych.",
       "time": "Dzisiaj, 09:30",
       "timestamp": 1796200289.723943,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/trojmiasto/gdansk-cztery-dzielnice-bez-ogrzewania-i-cieplej-wody-operator-wypozyczy-grzejniki-st9367518"
     },
     {
@@ -22,7 +66,7 @@
       "opis": "Światowe rynki odnotowały stratę po śmierci Warrena Buffetta, legendarnego inwestora, co wywołało dyskusje o przyszłości jego funduszy. Brak istotnych zmian w polityce stóp procentowych EBC lub Fed w ostatnim komunikacie.",
       "time": "Dzisiaj, 09:30",
       "timestamp": 1796200289.7239442,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/warren-buffett-nie-zyje-legendarny-inwestor-mial-96-lat-st9367420"
     },
     {
@@ -321,42 +365,86 @@
       "timestamp": 1796127640.8776262,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-co-w-przypadku-agresji-na-czlonka-nato-polska-od-razo-udziel,nIdn,1028453"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "📱",
-      "tytul": "[PL] Zmiany w aplikacji mObywatel",
-      "opis": "W Polsce posiadacze starszych modeli iPhone'ów stracą dostęp do aplikacji mObywatel pod koniec stycznia. Sprawdź wersję systemu w telefonie i w razie potrzeby zaktualizuj urządzenie.",
-      "time": "Dzisiaj, 10:47",
-      "timestamp": 1796118481.8591838,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[PL] Ataki na oprogramowanie medyczne",
-      "opis": "W Polsce doszło do incydentów bezpieczeństwa u dostawców oprogramowania medycznego, co mogło skutkować wyciekiem danych pacjentów. Monitoruj swoje cyfrowe dokumenty medyczne i korzystaj z oficjalnych platform.",
-      "time": "Dzisiaj, 10:47",
-      "timestamp": 1796118481.8591888,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejne-trzy-ataki-na-programy-dla-polskich-placowek-medycznych"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL] Poprawa w przemyśle",
-      "opis": "Najnowsze dane wskazują na poprawę warunków gospodarczych w polskim sektorze wytwórczym w listopadzie. Produkcja i nowe zamówienia osiągnęły najlepsze wyniki od marca 2025 roku.",
-      "time": "Dzisiaj, 10:47",
-      "timestamp": 1796118481.8591967,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "🏦",
+      "tytul": "[PL] Alior Bank Kundenhinweis",
+      "opis": "Prüfen Sie Ihre Kontoauszüge und Mitteilungen der Alior Bank in Polen auf unzulässige Gebührenanpassungen.",
+      "time": "Heute, 12:20",
+      "timestamp": 1796210533.4995058,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Explosion im Institut für Organische Industrie in Warschau",
+      "opis": "In einem Gebäude des chemischen Forschungsinstituts in Polen kam es zu einer Explosion mit mehreren Verletzten. Einsatzkräfte sichern das Areal und ermitteln die genaue Ursache des Zwischenfalls.",
+      "time": "Heute, 12:20",
+      "timestamp": 1796210533.4995115,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnwarszawa/bialoleka/warszawa-wybuch-w-instytucie-przemyslu-organicznego-sa-ranni-st9367940?source=rss"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "❄️",
+      "tytul": "[PL] Unwetterwarnung vor Glatteis auf Straßen",
+      "opis": "In weiten Teilen Polens drohen durch absinkende Temperaturen gefrierende Niederschläge und spiegelglatte Fahrbahnen. Die Behörden raten zu besonderer Vorsicht im Straßen- und Fußgängerverkehr.",
+      "time": "Heute, 12:20",
+      "timestamp": 1796210533.499512,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/prognoza/pogoda-w-polsce-radar-i-mapa-opadow-nadciaga-slizgawica-mapy-pokazuja-gdzie-moze-byc-groznie-st9367547?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇪🇺",
+      "tytul": "[EU] Zypern erfüllt Bedingungen für Schengen-Beitritt",
+      "opis": "Die Europäische Kommission hat bestätigt, dass Zypern alle technischen Voraussetzungen für den Beitritt zum Schengen-Raum der Europäischen Union erfüllt. Für das Inkrafttreten ist nun noch ein einstimmiger Beschluss der Mitgliedsstaaten erforderlich.",
+      "time": "Heute, 12:20",
+      "timestamp": 1796210533.4995136,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/cypr-gotowy-do-wejscia-do-strefy-schengen-jest-pozytywna-ocena-komisji-europejskiej-st9367566?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "🛡️",
+      "tytul": "[PL] Neue Software für das polnische Militär",
+      "opis": "Das polnische Verteidigungsministerium bindet Analysesoftware von Palantir ein, um die operativen Fähigkeiten zu verbessern. Experten betonen, dass dies zwar die Effizienz steigert, jedoch strenge Kontrollen zum Schutz sensibler Daten erfordert.",
+      "time": "Heute, 12:20",
+      "timestamp": 1796210533.4995143,
+      "is_new": true,
+      "link": "https://demagog.org.pl/analizy_i_raporty/palantir-wchodzi-do-polskiego-wojska-w-tle-watpliwosci-i-kontrowersje/"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "🛡️",
+      "tytul": "[PL] NATO-Beratungen zum Schutz des Luftraums",
+      "opis": "US-Außenminister Marco Rubio bekräftigte das Recht Polens, in den eigenen Luftraum eindringende Flugobjekte gezielt abzufangen. Das Bündnis berät über verstärkte Abwehrmaßnahmen an der Ostflanke.",
+      "time": "Heute, 12:20",
+      "timestamp": 1796210533.4995148,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/marco-rubio-o-rosyjskich-rakietach-w-polsce-kazdy-kraj-ma-prawo-zestrzeliwac-st9367334?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[PL] Erkennung von Falschmeldungen durch Sprachmuster",
+      "opis": "Analysen zeigen, dass sich virale Falschmeldungen im Internet oft durch spezifische sprachliche Merkmale von verifizierten Fakten unterscheiden. Nutzen Sie diese sprachlichen Auffälligkeiten als Indiz, um ungeprüfte Berichte skeptisch zu betrachten.",
+      "time": "Heute, 12:20",
+      "timestamp": 1796210533.4995155,
+      "is_new": true,
+      "link": "https://demagog.org.pl/analizy_i_raporty/jak-wykryc-dezinformacje-bez-zmudnego-sprawdzania-faktow-koncepcja-fingerprints-of-misinformation/"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Erwachsene",
@@ -365,7 +453,7 @@
       "opis": "W polskiej sieci smartSPOT doszło do wycieku danych klientów, obejmującego numery kart i kody zabezpieczające. Sprawdź swoje konto i w razie wątpliwości natychmiast zastrzeż swoją kartę płatniczą.",
       "time": "Heute, 09:30",
       "timestamp": 1796200296.7753985,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -376,7 +464,7 @@
       "opis": "Mieszkańcy kilkuset budynków w Gdańsku przez dobę będą pozbawieni ogrzewania i ciepłej wody z powodu awarii. Możesz bezpłatnie wypożyczyć grzejnik elektryczny u swojego operatora.",
       "time": "Heute, 09:30",
       "timestamp": 1796200296.7754004,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -387,7 +475,7 @@
       "opis": "Ein Cyberangriff auf den polnischen Dienst Livespace führte zum Abfluss von Benutzerpasswörtern im Klartext. Ändern Sie sofort Ihr Passwort, falls Sie diesen Dienst nutzen, und verwenden Sie es nirgendwo sonst.",
       "time": "Heute, 09:30",
       "timestamp": 1796200296.7754018,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-livespace-crm-zagrozone-hasla-polskich-uzytkownikow"
     },
     {
@@ -398,7 +486,7 @@
       "opis": "Beim Online-Shop Smartspot kam es zu einem schwerwiegenden Datenleck mit Kartennummern und Prüfcodes. Überprüfen Sie Ihre Bankabrechnungen und sperren Sie die betroffene Karte bei verdächtigen Abbuchungen.",
       "time": "Heute, 09:30",
       "timestamp": 1796200296.7754028,
-      "is_new": true,
+      "is_new": false,
       "link": "https://sekurak.pl/mamy-kolejny-wyciek-danych-kart-platniczych-w-polsce-numer-data-waznosci-i-kod-cvv-incydent-w-smartspot/"
     },
     {
@@ -409,7 +497,7 @@
       "opis": "Rosja przeprowadziła zmasowane ataki rakietowe na ukraińską infrastrukturę, co wywołało międzynarodowe apele o wzmocnienie obrony powietrznej. Sytuacja na zewnętrznych granicach Unii Europejskiej pozostaje napięta, lecz bezpośrednie zagrożenie militarne dla terytorium Niemiec i Polski nie występuje.",
       "time": "Heute, 09:30",
       "timestamp": 1796200296.7754107,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-ostrzegl-przed-atakiem-na-ukrainie-w-kijowie-zawyly-syreny-st9365745"
     },
     {
@@ -719,105 +807,6 @@
       "timestamp": 1796127647.2655401,
       "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/finansowy-spokoj-dzieki-aplikacji-bankowej-mbank-wyznacza-nowy-kierunek-bankowosci-mobilnej"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Wyciek danych w polskich placówkach medycznych",
-      "opis": "Trzej dostawcy oprogramowania medycznego w Polsce poinformowali o poważnych incydentach bezpieczeństwa i możliwej kradzieży danych pacjentów. Wyciek dotyczy również certyfikatów wykorzystywanych na co dzień przez lekarzy.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.793481,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejne-trzy-ataki-na-programy-dla-polskich-placowek-medycznych"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "⛽",
-      "tytul": "[PL] Oszustwo z fałszywymi bonami paliwowymi Orlenu",
-      "opis": "Oszuści rozsyłają w sieci fałszywe reklamy z bonami na benzynę, podszywając się pod firmę Orlen. Celem przestępców jest wyłudzenie danych osób płacících na stacjach za pomocą szybkich płatności mobilnych.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.7934828,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/falszywe-bony-na-paliwo-kusza-kierowcow-oszusci-podszywaja-sez-pod-orlen"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "📱",
-      "tytul": "[PL] mObywatel kończy wsparcie dla starszych iPhone'ów",
-      "opis": "Posiadacze starszych modeli telefonów firmy Apple stracą pod koniec stycznia dostęp do polskiej aplikacji mObywatel. Wynika to z nowych, zaostrzonych wymogów technologicznych stawianych przez producenta urządzeń.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.7934835,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/technologie/masz-starego-iphonea-mobywatel-przestanie-na-nim-dzialac"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Sicherheitsmaßnahmen an Flughäfen",
-      "opis": "Aufgrund russischer Angriffe auf die Ukraine wurden die Flughäfen in Lublin und Rzeszów vorübergehend geschlossen. Reisende sollten sich vor Abflug über den Status ihres Fluges informieren.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.7934844,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/uruchomiono-niezbedne-sily-i-srodki-systemu-obrony-powietrznej-lotnisko-w-lublinie-wstrzymalo-loty-st9365784"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Wetterwarnung vor Glatteis",
-      "opis": "Der Wetterdienst warnt für die kommenden Tage vor gefrierendem Regen in weiten Teilen Polens. Auf Straßen und Gehwegen ist mit extremer Glätte zu rechnen.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.7934852,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/prognoza/pol-polski-moze-zamienic-sie-w-lodowisko-tu-moga-pojawic-sie-ostrzezenia-imgw-st9365594"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇪🇺",
-      "tytul": "[EU] Unijne wytyczne dotyczące zgłaszania nielegalnych treści",
-      "opis": "Komisja Europejska doprowadziła do porozumienia z platformą Meta w sprawie uproszczenia procedur zgłaszania naruszeń. Użytkownicy Facebooka i Instagrama zyskają wkrótce znacznie szybszy i łatwiejszy dostęp do odpowiednich formularzy.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.7934859,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/zglaszanie-nielegalnych-tresci-bedzie-prostsze-meta-wprowadza-zmiany"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[PL] Industrieproduktion im Aufwärtstrend",
-      "opis": "Die neuesten Daten zeigen eine Verbesserung der wirtschaftlichen Bedingungen im polnischen Fertigungssektor. Produktion und Auftragseingänge erreichten das beste Niveau seit März 2025.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.7934868,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/kondycja-polskiego-przemyslu-najwyzszy-poziom-od-20-miesiecy-st9365760"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "🛡️",
-      "tytul": "[PL] Umowa z firmą Palantir a bezpieczeństwo danych wojskowych",
-      "opis": "Ministerstwo Obrony Narodowej podpisało umowę z firmą Palantir w celu wdrożenia nowoczesnych narzędzi opartych na sztucznej inteligencji. Przedstawiciele resortu zapewniają, że krytyczne dane Polskich Sił Zbrojnych są w pełni bezpieczne i chronione prawem.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.7934875,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/palantir-w-wojsku-polskim-tomczyk-wszystko-odbywa-sie-zgodnie-z-prawem"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Grenzschließung Estland-Russland",
-      "opis": "Estonia hat alle Straßengrenzübergänge zu Russland aufgrund von Sicherheitsbedenken und Sabotagegefahr geschlossen. Die Lage an den EU-Außengrenzen bleibt angespannt, aber unter Kontrolle.",
-      "time": "Heute, 10:47",
-      "timestamp": 1796118500.7934878,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201"
     }
   ]
 }
