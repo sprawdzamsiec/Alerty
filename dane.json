@@ -1,8 +1,30 @@
 {
   "date": "2026-12-02",
-  "updated_at": "02.12.2026, 06:10",
-  "next_update": "~07:10",
+  "updated_at": "02.12.2026, 09:30",
+  "next_update": "~10:10",
   "PL": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Awaria ciepłownicza w Gdańsku",
+      "opis": "Mieszkańcy 570 budynków w czterech dzielnicach Gdańska zostali pozbawieni ogrzewania i ciepłej wody na około dobę. Operator udostępnił bezpłatną możliwość wypożyczenia grzejników elektrycznych.",
+      "time": "Dzisiaj, 09:30",
+      "timestamp": 1796200289.723943,
+      "is_new": true,
+      "link": "https://tvn24.pl/trojmiasto/gdansk-cztery-dzielnice-bez-ogrzewania-i-cieplej-wody-operator-wypozyczy-grzejniki-st9367518"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[GLOBAL] Rynek finansowy",
+      "opis": "Światowe rynki odnotowały stratę po śmierci Warrena Buffetta, legendarnego inwestora, co wywołało dyskusje o przyszłości jego funduszy. Brak istotnych zmian w polityce stóp procentowych EBC lub Fed w ostatnim komunikacie.",
+      "time": "Dzisiaj, 09:30",
+      "timestamp": 1796200289.7239442,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/warren-buffett-nie-zyje-legendarny-inwestor-mial-96-lat-st9367420"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -332,42 +354,64 @@
       "timestamp": 1796118481.8591967,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[DE] Brak lokalnych ostrzeżeń o żywności i awariach",
-      "opis": "W Niemczech i regionie Hesja nie odnotowano dziś żadnych oficjalnych wycofani żywności ze sklepów ani poważnych awarii infrastrukturalnych. Służby nie wydały żadnych nowych komunikatów ostrzegawczych.",
-      "time": "Dzisiaj, 07:25",
-      "timestamp": 1796106372.985393,
-      "is_new": false,
-      "link": "https://tvn24.pl"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Weto prezydenta w sprawie podatków i aborcji",
-      "opis": "Prezydent Polski Karol Nawrocki zawetował ustawę wprowadzającą nową stawkę podatkową oraz ustawy liberalizujące prawo aborcyjne. Odrzucone przepisy nie wejdą obecnie w życie w zapowiadanym kształcie.",
-      "time": "Dzisiaj, 07:25",
-      "timestamp": 1796106372.9853952,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/w-kogo-uderza-prezydenckie-weto-ustawy-wprowadzajacej-nowa-stawke-podatkowa-st9365627?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[UE] Stabilne rynki finansowe i europejska sztuczna inteligencja",
-      "opis": "Główne indeksy giełdowe notują standardowe, spokojne sesje bez gwałtownych załamań. Unia Europejska zapowiedziała jednocześnie nowe inwestycje w bezpieczny rozwój technologii przemysłowych.",
-      "time": "Dzisiaj, 07:25",
-      "timestamp": 1796106372.9853964,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "💳",
+      "tytul": "[PL] Wyciek danych w polskiej sieci sklepów",
+      "opis": "W polskiej sieci smartSPOT doszło do wycieku danych klientów, obejmującego numery kart i kody zabezpieczające. Sprawdź swoje konto i w razie wątpliwości natychmiast zastrzeż swoją kartę płatniczą.",
+      "time": "Heute, 09:30",
+      "timestamp": 1796200296.7753985,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "🌡️",
+      "tytul": "[DE] Przerwa w dostawie ciepła i wody w Gdańsku",
+      "opis": "Mieszkańcy kilkuset budynków w Gdańsku przez dobę będą pozbawieni ogrzewania i ciepłej wody z powodu awarii. Możesz bezpłatnie wypożyczyć grzejnik elektryczny u swojego operatora.",
+      "time": "Heute, 09:30",
+      "timestamp": 1796200296.7754004,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Datenleck bei Livespace CRM",
+      "opis": "Ein Cyberangriff auf den polnischen Dienst Livespace führte zum Abfluss von Benutzerpasswörtern im Klartext. Ändern Sie sofort Ihr Passwort, falls Sie diesen Dienst nutzen, und verwenden Sie es nirgendwo sonst.",
+      "time": "Heute, 09:30",
+      "timestamp": 1796200296.7754018,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-livespace-crm-zagrozone-hasla-polskich-uzytkownikow"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "💳",
+      "tytul": "[PL] Zahlungskartendaten bei Smartspot gestohlen",
+      "opis": "Beim Online-Shop Smartspot kam es zu einem schwerwiegenden Datenleck mit Kartennummern und Prüfcodes. Überprüfen Sie Ihre Bankabrechnungen und sperren Sie die betroffene Karte bei verdächtigen Abbuchungen.",
+      "time": "Heute, 09:30",
+      "timestamp": 1796200296.7754028,
+      "is_new": true,
+      "link": "https://sekurak.pl/mamy-kolejny-wyciek-danych-kart-platniczych-w-polsce-numer-data-waznosci-i-kod-cvv-incydent-w-smartspot/"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Intensyfikacja ataków na Ukrainę i stanowisko NATO",
+      "opis": "Rosja przeprowadziła zmasowane ataki rakietowe na ukraińską infrastrukturę, co wywołało międzynarodowe apele o wzmocnienie obrony powietrznej. Sytuacja na zewnętrznych granicach Unii Europejskiej pozostaje napięta, lecz bezpośrednie zagrożenie militarne dla terytorium Niemiec i Polski nie występuje.",
+      "time": "Heute, 09:30",
+      "timestamp": 1796200296.7754107,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-ostrzegl-przed-atakiem-na-ukrainie-w-kijowie-zawyly-syreny-st9365745"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -774,17 +818,6 @@
       "timestamp": 1796118500.7934878,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[DE] Umfangreiche deutsche Finanzhilfen für Ukraine",
-      "opis": "Nach aktuellen Regierungsangaben belaufen sich die bisherigen deutschen Ausgaben für zivile Hilfe und Flüchtlinge auf über 45,7 Milliarden Euro. Die zugesicherte militärische Unterstützung für die kommenden Jahre beträgt zudem 57,8 Milliarden Euro.",
-      "time": "Heute, 07:25",
-      "timestamp": 1796106379.4427114,
-      "is_new": false,
-      "link": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-30/miedzy-deklaracjami-a-przelewami-niemiecka-pomoc-dla-ukrainy"
     }
   ]
 }
