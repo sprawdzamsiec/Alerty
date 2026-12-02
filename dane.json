@@ -1,8 +1,96 @@
 {
   "date": "2026-12-02",
-  "updated_at": "02.12.2026, 15:16",
-  "next_update": "~16:10",
+  "updated_at": "02.12.2026, 18:07",
+  "next_update": "~19:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "📦",
+      "tytul": "[DE/Hesja] Ostrzeżenie przed oszustwami vishingowymi",
+      "opis": "W firmach medycznych i sektorze usług dochodzi do ataków vishingowych, w których oszuści podszywają się pod personel techniczny. Nigdy nie podawaj swoich danych logowania ani kodów autoryzacyjnych przez telefon.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796231294.2138762,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "❄️",
+      "tytul": "[PL] Ryzyko załamania lodu pod stopami",
+      "opis": "W Polsce odnotowano groźne incydenty wejścia na cienki lód zbiorników wodnych. Unikaj wchodzenia na zamarznięte stawy i rzeki, a także upewnij się, że Twoi bliscy robią to samo.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796231294.2138774,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "🧪",
+      "tytul": "[PL] Incydent chemiczny w Skierniewicach",
+      "opis": "W Polsce doszło do niebezpiecznego wycieku substancji chemicznych na basenie w Skierniewicach na skutek pomyłki pracownika. Teren został zabezpieczony przez odpowiednie służby ratunkowe.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796231294.213889,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Zmiany w przepisach dotyczących ZUS",
+      "opis": "W Polsce Zakład Ubezpieczeń Społecznych przypomina o zasadach wypłaty środków z subkont, które mogą przysługiwać uprawnionym osobom. Warto sprawdzić swoje uprawnienia do dodatkowych świadczeń finansowych.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796231294.2138906,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[PL] Decyzja Rady Polityki Pieniężnej",
+      "opis": "W Polsce odbyło się kolejne posiedzenie Rady Polityki Pieniężnej dotyczące poziomu stóp procentowych. Oficjalne komunikaty banku centralnego są istotne dla osób spłacających kredyty w złotych.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796231294.2138915,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Wprowadzenie oprogramowania Palantir do polskiego wojska",
+      "opis": "Polska armia wdraża zaawansowane oprogramowanie analityczne firmy Palantir w celu usprawnienia dowodzenia operacyjnego. Eksperti podkreślają, że proces ten wymaga ścisłego nadzoru nad bezpieczeństwem przetwarzanych informacji wojskowych.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796231294.213893,
+      "is_new": true,
+      "link": "https://demagog.org.pl/analizy_i_raporty/palantir-wchodzi-do-polskiego-wojska-w-tle-watpliwosci-i-kontrowersje/"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "🛡️",
+      "tytul": "[UE] Zamknięcie przejść granicznych z Rosją przez Estonię",
+      "opis": "Estonia zamknęła drogowe przejścia graniczne z Rosją na okres sześciu miesięcy z powodu wykrytych prób sabotażu służb rosyjskich. Sytuacja na zewnętrznej granicy Unii Europejskiej jest stale monitorowana przez państwa członkowskie.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796231294.2138937,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[PL] Raport NASK o mechanizmach fake newsów w Polsce",
+      "opis": "Najnowsze badania NASK wskazują, że polscy internauci chętniej udostępniają informacje zgodne z własnymi przekonaniami niż te zweryfikowane jako prawdziwe. Zawsze sprawdzaj źródło wiadomości przed podaniem jej dalej w mediach społecznościowych.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796231294.2139015,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/wazniejsze-od-prawdy-sa-wlasne-przekonania-nask-ujawnia-niepokojacy-mechanizm"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +99,7 @@
       "opis": "Badacze bezpieczeństwa odnotowali kampanię hakerską wymierzoną w serwerskie rozwiązania Check Point Security Management. Ucierpiało co najmniej kilkadziesiąt organizacji w różnych krajach.",
       "time": "Dzisiaj, 15:16",
       "timestamp": 1796221040.9967988,
-      "is_new": true,
+      "is_new": false,
       "link": "https://sekurak.pl/co-najmniej-22-organizacje-dotkniete-cyberatakiem-na-check-point-security-management-cve-2026-16232-kulisy-kampanii-gt13/"
     },
     {
@@ -22,7 +110,7 @@
       "opis": "Młody mężczyzna ze Słupska stracił 160 tysięcy złotych po tym, jak skusił się na fałszywą reklamę inwestycyjną w sieci. Nigdy nie inwestuj oszczędności za pośrednictwem nieznanych platform internetowych obiecujących szybki zysk.",
       "time": "Dzisiaj, 15:16",
       "timestamp": 1796221040.9967997,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/trojmiasto/slupsk-zarobil-20-zlotych-i-to-go-przekonalo-stracil-160-tysiecy-st9368302?source=rss"
     },
     {
@@ -33,7 +121,7 @@
       "opis": "Niemiecki urząd BSI wydał ostrzeżenie o licznych lukach w systemie Microsoft Windows pozwalających na przejęcie uprawnień. Uruchom natychmiast aktualizację systemową na swoich komputerach domowych.",
       "time": "Dzisiaj, 15:16",
       "timestamp": 1796221040.9968026,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4478"
     },
     {
@@ -44,7 +132,7 @@
       "opis": "W usłudze Microsoft 365 Copilot wykryto krytyczny błąd pozwalający na nieautoryzowaną eskalację uprawnień. Zadbaj o instalację najświeższych poprawek od producenta oprogramowania.",
       "time": "Dzisiaj, 15:16",
       "timestamp": 1796221040.9968038,
-      "is_new": true,
+      "is_new": false,
       "link": "https://sekurak.pl/krytyczna-podatnosc-w-microsoft-365-copilot-zdalna-eskalacja-uprawnien-bez-interakcji-uzytkownika/"
     },
     {
@@ -55,7 +143,7 @@
       "opis": "Resort energii poinformował, że jedynym podmiotem finansującym przyszłoroczną tarczę gazową i mechanizm ceny maksymalnej będzie Orlen. Koszty tej regulacji mogą sięgnąć nawet 6,2 miliarda złotych.",
       "time": "Dzisiaj, 15:16",
       "timestamp": 1796221040.9968064,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/ceny-gazu-w-2027-roku-tylko-jedna-firma-zaplaci-rachunek-za-danine-gazowa-st9368724?source=rss"
     },
     {
@@ -66,7 +154,7 @@
       "opis": "Brak przełomowych, nagłych decyzji banków centralnych czy drastycznych wahań na głównych indeksach w tym tygodniu. Sytuacja na rynkach europejskich i amerykańskich pozostaje stabilna.",
       "time": "Dzisiaj, 15:16",
       "timestamp": 1796221040.9968069,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata"
     },
     {
@@ -77,7 +165,7 @@
       "opis": "Kraje Unii Europejskiej porozumiały się w sprawie wdrożenia systemu EU Digital Travel przyspieszającego kontrole. Część formalności granicznych będzie realizowana zdalnie przed rozpoczęciem podróży.",
       "time": "Dzisiaj, 15:16",
       "timestamp": 1796221040.9968076,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/kontrole-na-granicach-przyspiesza-unia-wprowadzi-specjalny-system"
     },
     {
@@ -88,7 +176,7 @@
       "opis": "W sieci krążyły fałszywe doniesienia o żołnierzach niosących sztandary w czarnych workach na śmieci podczas parady w Rumunii. Analiza nagrania wykazała, że żaden taki incydent ani defilada z workami nie miały miejsca.",
       "time": "Dzisiaj, 15:16",
       "timestamp": 1796221040.9968095,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/sztandary-parada-wojskowa-i-worki-na-smieci-co-maja-wspolnego-st9366362?source=rss"
     },
     {
@@ -332,53 +420,64 @@
       "timestamp": 1796148246.8941097,
       "is_new": false,
       "link": "https://sekurak.pl/kim-jest-peter-shor-gdzie-jest-gora-a-gdzie-dol-czy-pnp-oraz-dlaczego-sekurak-dolaczyl-do-grupy-sprawdzajacej-grupe-sprawdzajaca/"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🌐",
-      "tytul": "[UE] Cyberataki na administrację w Europie",
-      "opis": "W Grecji i Czechach doszło do cyberataków na systemy rządowe oraz portale obywatelskie. Lokalne służby w obu krajach pracują nad pełnym przywróceniem bezpieczeństwa i dostępności usług.",
-      "time": "Dzisiaj, 16:19",
-      "timestamp": 1796138394.430254,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-czeska-administracje-sluzby-badaja-incydent"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[PL] Fala fałszywych SMS-ów o mandatach",
-      "opis": "W Polsce odnotowano masową wysyłkę oszukańczych wiadomości SMS podszywających się pod Inspekcję Transportu Drogowego oraz firm kurierskich. Przestępcy próbują wyłudzić dane i pieniądze, dlatego nie należy klikać w przesyłane linki.",
-      "time": "Dzisiaj, 16:19",
-      "timestamp": 1796138394.4302552,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/falszywe-sms-y-o-paczkach-i-mandatach-nie-dajmy-sie-poniesc-presji-czasu-st9366315?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "🦠",
-      "tytul": "[PL] Wirus Zachodniego Nilu w Polsce",
-      "opis": "Polscy naukowcy po raz pierwszy potwierdzili obecność materiału genetycznego wirusa Zachodniego Nilu w komarach odłowionych we Wrocławiu. Patogen ten może wywoływać zapalenie opon mózgowych, dlatego warto stosować środki ochrony przed ukąszeniami.",
-      "time": "Dzisiaj, 16:19",
-      "timestamp": 1796138394.4302588,
-      "is_new": false,
-      "link": "https://tvn24.pl/zdrowie/grozny-wirus-w-polsce-naukowcy-po-raz-pierwszy-wykryli-wirusa-zachodniego-nilu-u-komarow-z-wroclawia-st9366685?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Nowe zasady Osobistych Kont Inwestycyjnych",
-      "opis": "Ministerstwo Finansów uruchomiło portal informacyjny poświęcony Osobistym Kontom Inwestycyjnym, które zaczną działać od 1 stycznia 2027 roku. Nowe rozwiązanie pozwoli dorosłym na oszczędzanie i inwestowanie na preferencyjnych zasadach podatkowych.",
-      "time": "Dzisiaj, 16:19",
-      "timestamp": 1796138394.4302595,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/osobiste-konto-inwestycyjne-od-2027-roku-jaki-limit-inwestycji-podatek-od-zyskow-zasady-oki-st9366615?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "⚠️",
+      "tytul": "[PL] Zunehmende Betrugsversuche bei kleineren Unternehmen",
+      "opis": "Laut einem aktuellen Bericht waren zahlreiche kleinere Firmen in Polen kürzlich Ziel von Cyberangriffen und Betrugsversuchen durch gefälschte Kontakte. Unternehmen müssen ihre Kommunikations- und Zahlungswege bei Rechnungen strenger überprüfen.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796231300.2230265,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/biznes-i-finanse/niemal-4-na-10-mniejszych-firm-w-polsce-zetknelo-se-z-oszustwem-cyberataki-tez-rosna"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "☁️",
+      "tytul": "[EU] Sicherheitslücke in Microsoft 365 Copilot",
+      "opis": "In Microsoft 365 Copilot wurde eine kritische Schwachstelle entdeckt, die unbefugte Zugriffsrechte ermöglichen kann. Unternehmen sollten dringend die bereitgestellten Korrekturen des Herstellers einspielen.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796231300.2230287,
+      "is_new": true,
+      "link": "https://sekurak.pl/krytyczna-podatnosc-w-microsoft-365-copilot-zdalna-eskalacja-uprawnien-bez-interakcji-uzytkownika/"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Geplante Reformen beim Sterbegeld und den Rentensubkonten",
+      "opis": "Polen plant eine Änderung beim Bestattungsgeld ab 2027 durch das Sozialversicherungsamt. Zudem wurden Informationen zu Auszahlungen aus den Renten-Subkonten veröffentlicht.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796231300.2230315,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/ekonomia/news-zasilek-pogrzebowy-od-2027-roku-zus-wprowadza-wazna-zmiane,nIdn,1028683"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[PL] Zinsentscheidung in Polen",
+      "opis": "Der Polnische Geldpolitische Rat hat eine neue Entscheidung zu den landesweiten Zinssätzen getroffen. Die Märkte beobachten diese geldpolitischen Schritte genau.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796231300.2230325,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/ekonomia/news-jest-decyzja-rpp-w-sprawie-stop-procentowych,nIdn,1028674"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Neues digitales System für EU-Außengrenzen",
+      "opis": "Die Europäische Union hat sich auf die Einführung des Systems EU Digital Travel geeinigt, um die Kontrollen an den Außengrenzen zu beschleunigen. Ein Großteil der Formalitäten wird künftig digital und vor der eigentlichen Reise abgewickelt.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796231300.2230332,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/kontrole-na-granicach-przyspiesza-unia-wprowadzi-specjalny-system"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -387,7 +486,7 @@
       "opis": "Ein 24-jähriger Mann aus Słupsk verlor nach vermeintlich sicheren Online-Investitionen 160.000 Złoty. Bürger sollten niemals auf unbekannten Werbeportalen Geld anlegen oder Kredite für dubiose Finanzpläne aufnehmen.",
       "time": "Heute, 15:16",
       "timestamp": 1796221048.4497657,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/trojmiasto/slupsk-zarobil-20-zlotych-i-to-go-przekonalo-stracil-160-tysiecy-st9368302?source=rss"
     },
     {
@@ -398,7 +497,7 @@
       "opis": "Das polnische Parlament hat eine neue gesetzliche Abgabe zur Deckung künftiger Gaspreisdeckel beschlossen, die primär das Unternehmen Orlen belastet. Die Regelung tritt im Rahmen der kommenden Haushaltsanpassungen in Kraft.",
       "time": "Heute, 15:16",
       "timestamp": 1796221048.4497693,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/ceny-gazu-w-2027-roku-tylko-jedna-firma-zaplaci-rachunek-za-danine-gazowa-st9368724?source=rss"
     },
     {
@@ -409,7 +508,7 @@
       "opis": "Nach dem Tod des bekannten Investors Warren Buffett im Alter von 96 Jahren verzeichnen die globalen Aktienmärkte ruhige Umsätze ohne nennenswerte Kursverwerfungen. Die wichtigsten Indizes reagieren stabil auf die historischen Veränderungen an der Unternehmensspitze von Berkshire Hathaway.",
       "time": "Heute, 15:16",
       "timestamp": 1796221048.4497705,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/warren-buffett-nie-zyje-legendarny-inwestor-mial-96-lat-st9367420?source=rss"
     },
     {
@@ -420,7 +519,7 @@
       "opis": "Die Regierung in Tallinn hat wichtige Straßenübergänge zur russischen Grenze für sechs Monate geschlossen, nachdem ein Sabotageversuch auf einheimischem Gebiet verhindert wurde. Für Mitteleuropa besteht durch diese Maßnahme keine unmittelbare militärische Bedrohung.",
       "time": "Heute, 15:16",
       "timestamp": 1796221048.449772,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-02/estonia-zamkniecie-przejsc-drogowych-z-rosja"
     },
     {
@@ -431,7 +530,7 @@
       "opis": "In sozialen Netzwerken kursierten Falschmeldungen über an angeblichen Militärparaden in Rumänien in Müllsäcke gehüllte Fahnen. Die Überprüfung ergab, dass es sich dabei um frei erfundenes Bildmaterial ohne realen Hintergrund handelte.",
       "time": "Heute, 15:16",
       "timestamp": 1796221048.449773,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/sztandary-parada-wojskowa-i-worki-na-smieci-co-maja-wspolnego-st9366362?source=rss"
     },
     {
@@ -741,61 +840,6 @@
       "timestamp": 1796148266.2013624,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-wiecej-pociagow-nowe-przystanki-i-powrot-na-nieczynne-trasy-,nIdn,1028468"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Kinder & Jugendliche",
-      "ikona": "📱",
-      "tytul": "[PL] Vorsicht bei verdächtigen Nachrichten",
-      "opis": "Klicke niemals auf Links in SMS von unbekannten Absendern, die von dir Geld oder Daten fordern. Zeige solche Nachrichten sofort deinen Eltern.",
-      "time": "Heute, 16:19",
-      "timestamp": 1796138402.3211734,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Betrugswelle durch falsche SMS",
-      "opis": "Betrüger versenden in Polen massenhaft gefälschte Textnachrichten im Namen von Transportbehörden und Paketdiensten. Ignorieren Sie Aufforderungen zur schnellen Begleichung angeblicher Gebühren.",
-      "time": "Heute, 16:19",
-      "timestamp": 1796138402.321176,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/falszywe-sms-y-o-paczkach-i-mandatach-nie-dajmy-sie-poniesc-presji-czasu-st9366315?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "🦟",
-      "tytul": "[PL] Nachweis von West-Nil-Fieber",
-      "opis": "Wissenschaftler haben in Polen erstmals das genetische Material des West-Nil-Virus bei Mücken in Breslau nachgewiesen. Schützen Sie sich in der warmen Jahreszeit wirksam vor Mückenstichen.",
-      "time": "Heute, 16:19",
-      "timestamp": 1796138402.3211782,
-      "is_new": false,
-      "link": "https://tvn24.pl/zdrowie/grozny-wirus-w-polsce-naukowcy-po-raz-pierwszy-wykryli-wirusa-zachodniego-nilu-u-komarow-z-wroclawia-st9366685?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Einführung von Anlagekonten",
-      "opis": "Das polnische Finanzministerium hat ein Portal für neue, steuerlich begünstigte Anlagekonten gestartet, die ab Januar 2027 verfügbar sein werden. Informieren Sie sich rechtzeitig über die konkreten Freigrenzen und Bedingungen.",
-      "time": "Heute, 16:19",
-      "timestamp": 1796138402.3211787,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/osobiste-konto-inwestycyjne-od-2027-roku-jaki-limit-inwestycji-podatek-od-zyskow-zasady-oki-st9366615?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[DE] Deutscher Bundeshaushalt beschlossen",
-      "opis": "Der Bundestag hat den Bundeshaushalt für das Jahr 2027 mit einem Volumen von rund 555,9 Milliarden Euro verabschiedet. Die steigenden Ausgaben sind vor allem auf höhere Verteidigungsausgaben und wachsende Schuldenkosten zurückzuführen.",
-      "time": "Heute, 16:19",
-      "timestamp": 1796138402.321179,
-      "is_new": false,
-      "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt"
     }
   ]
 }
