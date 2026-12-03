@@ -1,8 +1,63 @@
 {
   "date": "2026-12-03",
-  "updated_at": "03.12.2026, 15:19",
-  "next_update": "~16:10",
+  "updated_at": "03.12.2026, 18:07",
+  "next_update": "~19:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "💳",
+      "tytul": "[PL] Wyciek danych kart płatniczych",
+      "opis": "W sieci wykryto serwer przestępców z danymi tysięcy kart płatnych, w tym należących do Polaków. Regularnie sprawdzaj historię transakcji na koncie bankowym i w razie wątpliwości zablokuj kartę.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796317728.874845,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🔑",
+      "tytul": "[DE] Incydent w menedżerze haseł 1Password",
+      "opis": "Odnotowano nieautoryzowany dostęp do konta pracownika firmy 1Password na zewnętrznej platformie programistycznej. Sejfy z hasłami użytkowników pozostały bezpieczne, ale dla pewności warto włączyć weryfikację dwuetapową.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796317728.8748467,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "⚠️",
+      "tytul": "[UE] Zarzuty Komisji Europejskiej wobec firmy Meta",
+      "opis": "Wstępna ocena Komisji Europejskiej wykryła brak skutecznej ochrony użytkowników przed oszustwami finansowymi na Facebooku i Instagramie. Korporacja została wezwana do wdrożenia natychmiastowych zmian w moderacji reklam.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796317728.874853,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/ke-meta-nie-chroni-uzytkownikow-facebooka-przed-scamem"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Nowy projekt dotyczący rynku kryptowalut",
+      "opis": "W polskim parlamencie zgłoszono poselski projekt ustawy o powołaniu specjalnej komisji ds. rynku kryptoaktywów. Nowy organ ma kontrolować bezpieczeństwo powierzanych środków oraz przestrzeganie procedur cyfrowych przez giełdy.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796317728.8748593,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/rynek-kryptowalut-pod-szczegolnym-nadzorem-poslowie-pis-chca-powolania-nowego-organu"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Zmiany w kodach PKD dla firm",
+      "opis": "W Polsce przedsiębiorcy muszą pamiętać o aktualizacji kodów PKD w rejestrach, w przeciwnym razie ich firma może wypaść z ewidencji. Sprawdź wymagane procedury urzędowe, aby uniknąć problemów prawnych.",
+      "time": "Dzisiaj, 18:07",
+      "timestamp": 1796317728.8748598,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/ekonomia/news-zmiany-w-pkd-nie-zaktualizujesz-kodow-twoja-firma-moze-wypas,nIdn,1028774"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -11,7 +66,7 @@
       "opis": "[PL] Ze względu na gołoledź w Polsce dzieci powinny uważać na zlodowaciałych chodnikach w drodze do szkoły, a w niektórych regionach lekcje zostały odwołane lub przeniesione na tryb zdalny.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796307665.332481,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +77,7 @@
       "opis": "Niemiecki urząd ds. bezpieczeństwa informuje o wykryciu wielu podatności w przeglądarkach Firefox i kliencie poczty Thunderbird. Należy niezwłocznie zaktualizować oprogramowanie do najnowszej wersji.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796307665.3324835,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4781"
     },
     {
@@ -33,7 +88,7 @@
       "opis": "Wydano ważne poprawki bezpieczeństwa usuwające liczne luki w jądrze systemu Linux. Użytkownicy korzystający z tego systemu powinni jak najszybciej pobrać dostępne aktualizacje.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796307665.3324862,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852"
     },
     {
@@ -44,7 +99,7 @@
       "opis": "[PL] Z powodu ekstremalnej gołoledzi i marznących opadów w Polsce prezydent Warszawy zwołał sztab kryzysowy, a na drogach dochodzi do licznych kolizji oraz wstrzymania kursowania autobusów. System elektroenergetyczny w kraju pracuje jednak stabilnie.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796307665.3324883,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/polska/gololedz-setki-wypadkow-zamkniete-szkoly-marznace-opady-paralizuja-polske-st9370843?source=rss"
     },
     {
@@ -55,7 +110,7 @@
       "opis": "[PL] Resort finansów w Polsce poinformował o dalszych pracach nad projektami podatkowymi po tym, jak poprzednia ustawa została zawetowana przez prezydenta. Nowe propozycje mają uwzględniać stabilne źródła finansowania planowanych zmian.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796307665.3324888,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/rzad-pracuje-nad-nowa-ustawa-o-podatkach-wiceminister-finansow-jaroslaw-neneman-o-propozycjach-nowego-pakietu-zmian-st9370527?source=rss"
     },
     {
@@ -66,7 +121,7 @@
       "opis": "[PL] Po śmierci wieloletniego inwestora Warrena Buffeta, Greg Abel przejmuje całkowite sterowanie nad wehikułem inwestycyjnym Berkshire Hathaway. Rynki finansowe i globalne indeksy spokojnie reagują na naturalną sukcesję w zarządzie spółki.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796307665.3324893,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/greg-abel-samodzielnie-za-sterem-berkshire-hathaway-zabraknie-jego-niepowtarzalnej-intuicji-st9370537?source=rss"
     },
     {
@@ -77,7 +132,7 @@
       "opis": "Prorosyjskie ośrodki rozpowszechniają fałszywe informacje o rzekomej śmierci ponad 5 tysięcy Polaków na Ukrainie. Do uwiarygodnienia tego kłamstwa wykorzystano podrobione logo znanych instytucji.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796307665.3324962,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/uwaga-na-dezinformacje-o-polakach-poleglych-na-ukrainie"
     },
     {
@@ -336,6 +391,50 @@
   ],
   "DE": [
     {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "❄️",
+      "tytul": "[PL] Gefährliche Glatteisbildung in Polen",
+      "opis": "Aufgrund von markendem Regen in Polen gilt in vielen Regionen höchste Vorsicht im Straßenverkehr. Vermeiden Sie bei Glatteis unnötige Autofahrten und achten Sie auf Fußgängerwege.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796317749.5477538,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[EU] Betrügerische Anzeigen auf Facebook und Instagram",
+      "opis": "Die Europäische Kommission warnt, dass Meta Nutzer nicht ausreichend vor betrügerischen Werbeanzeigen schützt, wodurch Millionen Menschen Geld verlieren können. Klicken Sie niemals auf verlockende Werbeangebote für schnelle Gewinne in sozialen Netzwerken.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796317749.5477574,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/ke-meta-nie-chroni-uzytkownikow-facebooka-przed-scamem"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Wetterwarnungen vor Frost und Glatteis",
+      "opis": "Der polnische Wetterdienst IMGW hat für zahlreiche Regionen amtliche Unwetterwarnungen herausgegeben. Informieren Sie sich vor Fahrtantritt über die aktuelle Verkehrslage.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796317749.547761,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/pogoda/news-imgw-wydal-nowe-ostrzezenia-i-stopnia-dla-15-wojewodztw,nIdn,1028826"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Ermittlungen zu Sabotage an Infrastruktur",
+      "opis": "In Polen laufen internationale Abstimmungen und Auslieferungsverfahren im Zusammenhang mit Angriffen auf Satelliten-Kommunikationsanlagen. Die Sicherheitskräfte vor Ort kontrollieren kritische Infrastrukturen verstärkt.",
+      "time": "Heute, 18:07",
+      "timestamp": 1796317749.54777,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-polska-chce-sprowadzic-trzeciego-z-podejrzanych-ws-podpaleni,nIdn,1028855"
+    },
+    {
       "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
       "ikona": "💻",
@@ -343,7 +442,7 @@
       "opis": "Für Mozilla Firefox, Thunderbird sowie den Linux-Kernel wurden mehrere Sicherheitslücken gemeldet, die Angreifer für Systemabstürze oder das Ausführen von Schadcode ausnutzen könnten. Aktualisieren Sie Ihre Programme und Betriebssysteme umgehend auf die neueste Version.",
       "time": "Heute, 15:19",
       "timestamp": 1796307689.1325312,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4781"
     },
     {
@@ -354,7 +453,7 @@
       "opis": "In Polen wurde die Kläranlage in Wojkowice Opfer eines Cyberangriffs, bei dem Unbekannte die Betriebsparameter von Geräten veränderten. Die Polizei und das Cyberabwehrzentrum bestätigten den Vorfall, während die Behörden die Sicherheitsvorkehrungen an kritischen Infrastrukturen überprüfen.",
       "time": "Heute, 15:19",
       "timestamp": 1796307689.1325321,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-prorosyjskiej-grupy-na-polska-oczyszczalnie-sciekow-policja-potwierdza"
     },
     {
@@ -365,7 +464,7 @@
       "opis": "Der Eigentümer der bekannten polnischen Supermarktkette Biedronka hat eine Geldstrafe von 170 Millionen Złoty gezahlt. Grund waren unzulässige Rabattforderungen gegenüber Lebensmittellieferanten.",
       "time": "Heute, 15:19",
       "timestamp": 1796307689.1325336,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/znana-siec-sklepow-zaplacila-kare-nie-moze-budowac-swojej-przewagi-kosztem-slabszych-st9370924"
     },
     {
@@ -376,7 +475,7 @@
       "opis": "Die Regierung in Warschau arbeitet an einem überarbeiteten Steuerpaket zur Finanzierung geplanter Reformen. Zuvor war ein ähnlicher Gesetzesentwurf vom Präsidenten per Veto gestoppt worden.",
       "time": "Heute, 15:19",
       "timestamp": 1796307689.132535,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/rzad-pracuje-nad-nowa-ustawa-o-podatkach-wiceminister-finansow-jaroslaw-neneman-o-propozycjach-nowego-pakietu-zmian-st9370527"
     },
     {
@@ -387,7 +486,7 @@
       "opis": "Nach dem Tod des bekannten Investors Warren Buffett übernimmt Greg Abel die alleinige Leitung des Investmentkonzerns. An den internationalen Finanzmärkten wird dies als historischer Übergang nach fast fünf Jahrzehnten wahrgenommen.",
       "time": "Heute, 15:19",
       "timestamp": 1796307689.1325362,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/greg-abel-samodzielnie-za-sterem-berkshire-hathaway-zabraknie-jego-niepowtarzalnej-intuicji-st9370537"
     },
     {
@@ -398,7 +497,7 @@
       "opis": "An den osteuropäischen EU- und NATO-Grenzen gibt es nach jüngsten Berichten über hybride Bedrohungen keine akuten militärischen Zwischenfälle, die Sicherheitslage bleibt jedoch stabil und unter genauer Beobachtung. Reisende und Anwohner müssen keine unmittelbaren Einschränkungen befürchten.",
       "time": "Heute, 15:19",
       "timestamp": 1796307689.132537,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/uwaga-na-dezinformacje-o-polakach-poleglych-na-ukraine"
     },
     {
