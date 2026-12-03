@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "02.12.2026, 23:02",
-  "next_update": "~00:10",
+  "date": "2026-12-03",
+  "updated_at": "03.12.2026, 01:00",
+  "next_update": "~02:10",
   "PL": [
     {
       "cat": "advice",
@@ -11,7 +11,7 @@
       "opis": "W wyniku ataku na polski system Livespace wyciekły hasła użytkowników. Jeśli korzystasz z tego serwisu, natychmiast zmień hasło w CRM oraz wszędzie tam, gdzie używałeś tego samego loginu i hasła.",
       "time": "Dzisiaj, 23:02",
       "timestamp": 1796249016.4075446,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +22,7 @@
       "opis": "W większości kraju obowiązują ostrzeżenia przed opadami marznącymi powodującymi gołoledź. Zachowaj szczególną ostrożność na drogach i sprawdź lokalne prognozy przed wyjazdem.",
       "time": "Dzisiaj, 23:02",
       "timestamp": 1796249016.4075475,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +33,7 @@
       "opis": "W związku z mrozem i wyłączeniami elektrowni ogłoszono okres przywołania na rynku mocy. Ogranicz zużycie energii elektrycznej w godzinach szczytu, aby wspomóc stabilność sieci.",
       "time": "Dzisiaj, 23:02",
       "timestamp": 1796249016.407548,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -44,7 +44,7 @@
       "opis": "Globalna akcja serwisowa obejmuje modele Bronco i Escape z powodu ryzyka wycieku czadu do kabiny. Jeśli posiadasz ten model, skontaktuj się z autoryzowanym serwisem w celu weryfikacji.",
       "time": "Dzisiaj, 23:02",
       "timestamp": 1796249016.4075487,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -55,7 +55,7 @@
       "opis": "W Polsce trwają prace nad nowymi przepisami mającymi lepiej chronić dzieci przed dostępem do treści pornograficznych w sieci. Porozmawiaj z dzieckiem o zagrożeniach w internecie i upewnij się, że na jego urządzeniach włączone są filtry rodzicielskie.",
       "time": "Dzisiaj, 23:02",
       "timestamp": 1796249016.40755,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -66,7 +66,7 @@
       "opis": "Od 2 grudnia wchodzą w życie unijne przepisy zakazujące tworzenia intymnych deepfake'ów bez zgody oraz generowania materiałów z wykorzystaniem dzieci. Firmy korzystające z AI muszą dostosować swoje systemy do nowych wymogów bezpieczeństwa.",
       "time": "Dzisiaj, 23:02",
       "timestamp": 1796249016.407562,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/nowe-zakazy-dotyczace-ai-zobacz-co-sie-zmienia-od-2-grudnia"
     },
     {
@@ -354,42 +354,31 @@
       "timestamp": 1796177573.2616334,
       "is_new": false,
       "link": ""
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "🌐",
-      "tytul": "[UE] Cyberatak na greckie ministerstwa",
-      "opis": "Zagraniczni hakerzy przeprowadzili cyberatak na greckie resorty dyplomacji i sprawiedliwości. Służby unijne monitorują sytuację i badają powiązania z zewnętrznymi grupami.",
-      "time": "Dzisiaj, 00:50",
-      "timestamp": 1796169059.494663,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-greckie-ministerstwa-podejrzenia-padaja-na-chinskich-hakerow"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "🛡️",
-      "tytul": "[UA] Zmasowane rosyjskie ataki rakietowe na Ukrainę",
-      "opis": "Rosja przeprowadziła potężny, zmasowany ostrzał rakietowy i dronowy m.in. na Kijów, powodując duże zniszczenia infrastrukturalne i ofiary w cywilach. Służby dyplomatyczne państw zachodnich potępiły eskalację konfliktu przy wschodnich granicach Europy.",
-      "time": "Dzisiaj, 00:50",
-      "timestamp": 1796169059.4946637,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-ostrzegl-przed-atakiem-na-ukrainie-w-kijowie-zawyly-syreny-st9365745"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[UE] Slopaganda słowem roku 2026 w Europie",
-      "opis": "Instytucje językowe zwróciły uwagę na masowe rozprzestrzenianie się w internecie niskiej jakości treści generowanych przez sztuczną inteligencję w celach manipulacyjnych. Eksperci zalecają weryfikowanie informacji w wiarygodnych, tradycyjnych źródłach.",
-      "time": "Dzisiaj, 00:50",
-      "timestamp": 1796169059.4946642,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/slopaganda-slowem-2026-roku-co-oznacza-st9365911"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🪟",
+      "tytul": "[DE] Kritische Updates für Microsoft Windows",
+      "opis": "Microsoft hat wichtige Sicherheitsupdates für Windows und Windows Server veröffentlicht, um Angriffe mit erweiterten Rechten zu verhindern. Installieren Sie die aktuellen Systemaktualisierungen zeitnah über die Geräteeinstellungen.",
+      "time": "Heute, 01:00",
+      "timestamp": 1796256050.9285583,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3892"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[PL] Studie zu Desinformation und emotionalen Reaktionen",
+      "opis": "Ein aktueller Bericht des polnischen Forschungsinstituts NASK zeigt, dass Nutzer Falschinformationen vor allem dann verbreiten, wenn diese zu ihren persönlichen Überzeugungen passen. Bürger sollten Nachrichten vor dem Teilen kritisch hinterfragen und emotionale Reflexe vermeiden.",
+      "time": "Heute, 01:00",
+      "timestamp": 1796256050.928563,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/wazniejsze-od-prawdy-sa-wlasne-przekonania-nask-ujawnia-niepokojacy-mechanizm"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -398,7 +387,7 @@
       "opis": "Nutzer des Passwortmanagers pCloud Pass erhielten weltweit unerwartete Benachrichtigungen über Logins von unbekannten Geräten. Überprüfen Sie Ihre Kontosicherheit in der App und aktivieren Sie umgehend die Zwei-Faktor-Authentifizierung.",
       "time": "Heute, 23:02",
       "timestamp": 1796249023.3042095,
-      "is_new": true,
+      "is_new": false,
       "link": "https://sekurak.pl/incydent-w-pcloud-pass-uzytkownicy-otrzymywali-powiadomienia-o-nieznanych-logowaniach/"
     },
     {
@@ -409,7 +398,7 @@
       "opis": "Die portugiesischen Geheimdienste haben einen Sicherheitsalarm bezüglich der auf künstlicher Intelligenz basierenden Plattform Artex herausgegeben. Die Bedrohung betrifft Portugal sowie andere EU- und NATO-Staaten.",
       "time": "Heute, 23:02",
       "timestamp": 1796249023.30421,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/portugalskie-sluzby-ostrzegaja-przed-platforma-artex-wykorzystujaca-ai-st9369027?source=rss"
     },
     {
@@ -420,7 +409,7 @@
       "opis": "Der Konzern Ford ruft weltweit rund 800.000 SUV-Modelle der Reihen Bronco und Escape wegen einer gefährlichen usterka zurück. Es besteht das Risiko eines Kohlenmonoxidaustritts in den Fahrgastraum.",
       "time": "Heute, 23:02",
       "timestamp": 1796249023.3042119,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/powazna-usterka-popularnych-modeli-forda-w-tle-ofiary-smiertelne-st9369285?source=rss"
     },
     {
@@ -431,7 +420,7 @@
       "opis": "InPost hat offizielle Funktionen eingeführt, um Pakete nach dem Versand sicher über die offizielle App in Packstationen umzuleiten. Nutzen Sie ausschließlich die verifizierte App, um Betrug bei Paketlieferungen zu vermeiden.",
       "time": "Heute, 23:02",
       "timestamp": 1796249023.3042128,
-      "is_new": true,
+      "is_new": false,
       "link": "https://niebezpiecznik.pl/post/jak-bezpiecznie-przekierowac-paczke-kurierska-na-paczkomat-wiecej-kontroli-nad-dostawa-w-inpost-mobile/"
     },
     {
@@ -442,7 +431,7 @@
       "opis": "Polnische Stromnetzbetreiber haben für Donnerstag eine befristete Leistungsmarktperiode ausgerufen. Grund dafür sind ungünstige Witterungsbedingungen und temporär abgeschaltete Kraftwerke.",
       "time": "Heute, 23:02",
       "timestamp": 1796249023.3042133,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/ogloszono-okres-przywolania-na-rynku-mocy-na-3-grudnia-powodem-wylaczone-elektrownie-i-mroz-st9369315?source=rss"
     },
     {
@@ -453,7 +442,7 @@
       "opis": "In Polen treten neue gesetzliche Regelungen zur Barrierefreiheit in Kraft, die mehr öffentlich zugängliche Toiletten in Geschäften und Banken vorschreiben. Die Maßnahme soll die Zugänglichkeit für Kunden und bedürftige Personen verbessern.",
       "time": "Heute, 23:02",
       "timestamp": 1796249023.304215,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-nowe-przepisy-ws-toalet-w-sklepach-i-bankach-wiecej-dostepno,nIdn,1028738"
     },
     {
@@ -464,7 +453,7 @@
       "opis": "An den großen Börsenplätzen wurden im Berichtszeitraum keine außergewöhnlichen, marktbewegenden Schwankungen verzeichnet. Die wichtigsten internationalen Indizes bewegen sich auf normalem Niveau.",
       "time": "Heute, 23:02",
       "timestamp": 1796249023.3042157,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/niemal-4-na-10-mniejszych-firm-w-polsce-zetknelo-sie-z-oszustwem-cyberataki-tez-rosna"
     },
     {
@@ -741,17 +730,6 @@
       "timestamp": 1796177580.6942983,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/knf-nalozyla-kary-na-prezesa-i-menedzerow-lpp-za-naruszenie-obowiazkow-informacyjnych-st9367115?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📌",
-      "tytul": "[EU] Oxford wählt Begriff für KI-Falschinformationen",
-      "opis": "Das Oxford University Press hat einen Begriff für massenhaft verbreitete, künstlich erzeugte Fehlinformationen zum Wort des Jahres gekürt. Prüfen Sie visuelle Inhalte im Netz stets kritisch auf digitale Manipulationen.",
-      "time": "Heute, 00:50",
-      "timestamp": 1796169066.8013685,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/slopaganda-slowem-2026-roku-co-oznacza-st9365911?source=rss"
     }
   ]
 }
