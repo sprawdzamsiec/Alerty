@@ -1,8 +1,52 @@
 {
   "date": "2026-12-03",
-  "updated_at": "03.12.2026, 18:07",
-  "next_update": "~19:10",
+  "updated_at": "03.12.2026, 20:10",
+  "next_update": "~21:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🛟",
+      "tytul": "[PL] Zasady postępowania przy upadkach na lodzie",
+      "opis": "W Polsce panuje gołoledź, więc w razie upadku nie należy gwałtownie zrywać się na nogi ani \"rozchodzić\" bólu. Przy podejrzeniu poważnego urazu należy wezwać pomoc medyczną, aby nie pogorszyć kontuzji.",
+      "time": "Dzisiaj, 20:10",
+      "timestamp": 1796325060.1495142,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Sejm podjął decyzję o zamrożeniu cen gazu",
+      "opis": "W Polsce Sejm uchwalił ustawę zamrażającą ceny gazu ziemnego dla gospodarstw domowych i odbiorców chronionych na 2027 rok. Stawka pozostanie na analogicznym poziomie co w roku poprzednim.",
+      "time": "Dzisiaj, 20:10",
+      "timestamp": 1796325060.1495245,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/zamrozenie-cen-gazu-na-2027-rok-sejm-przyjal-ustawe-st9371352?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[DE] Incydent w Kijowie z udziałem niemieckiej placówki",
+      "opis": "W związku z rosyjskim atakiem, w którym uszkodzona została niemiecka placówka dyplomatyczna w Kijowie, władze w Niemczech wezwały do MSZ ambsadora Rosji. Sytuacja na miejscu jest stale monitorowana przez unijne służby dyplomatyczne.",
+      "time": "Dzisiaj, 20:10",
+      "timestamp": 1796325060.149525,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/niemcy-wezwaly-ambasadora-rosji-po-ataku-w-poblizu-ambasady-st9371268?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[UE] Sprostowanie doniesień o unijnej dyrektywie i prawie jazdy dla seniorów",
+      "opis": "W polskim i europejskim internecie krążą fałszywe informacje o tym, że Unia Europejska zamierza odebrać prawo jazdy osobom po 65. roku życia. Znowelizowane przepisy w żaden sposób nie wprowadzają automatycznego odebrania uprawnień dla seniorów.",
+      "time": "Dzisiaj, 20:10",
+      "timestamp": 1796325060.1495264,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/moto/prawo-jazdy-po-65-roku-zycia-unia-europejska-nie-odbierze-uprawnien-wyjasniamy-dyrektywe-st9370082?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +55,7 @@
       "opis": "W sieci wykryto serwer przestępców z danymi tysięcy kart płatnych, w tym należących do Polaków. Regularnie sprawdzaj historię transakcji na koncie bankowym i w razie wątpliwości zablokuj kartę.",
       "time": "Dzisiaj, 18:07",
       "timestamp": 1796317728.874845,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +66,7 @@
       "opis": "Odnotowano nieautoryzowany dostęp do konta pracownika firmy 1Password na zewnętrznej platformie programistycznej. Sejfy z hasłami użytkowników pozostały bezpieczne, ale dla pewności warto włączyć weryfikację dwuetapową.",
       "time": "Dzisiaj, 18:07",
       "timestamp": 1796317728.8748467,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +77,7 @@
       "opis": "Wstępna ocena Komisji Europejskiej wykryła brak skutecznej ochrony użytkowników przed oszustwami finansowymi na Facebooku i Instagramie. Korporacja została wezwana do wdrożenia natychmiastowych zmian w moderacji reklam.",
       "time": "Dzisiaj, 18:07",
       "timestamp": 1796317728.874853,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/ke-meta-nie-chroni-uzytkownikow-facebooka-przed-scamem"
     },
     {
@@ -44,7 +88,7 @@
       "opis": "W polskim parlamencie zgłoszono poselski projekt ustawy o powołaniu specjalnej komisji ds. rynku kryptoaktywów. Nowy organ ma kontrolować bezpieczeństwo powierzanych środków oraz przestrzeganie procedur cyfrowych przez giełdy.",
       "time": "Dzisiaj, 18:07",
       "timestamp": 1796317728.8748593,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/rynek-kryptowalut-pod-szczegolnym-nadzorem-poslowie-pis-chca-powolania-nowego-organu"
     },
     {
@@ -55,7 +99,7 @@
       "opis": "W Polsce przedsiębiorcy muszą pamiętać o aktualizacji kodów PKD w rejestrach, w przeciwnym razie ich firma może wypaść z ewidencji. Sprawdź wymagane procedury urzędowe, aby uniknąć problemów prawnych.",
       "time": "Dzisiaj, 18:07",
       "timestamp": 1796317728.8748598,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/ekonomia/news-zmiany-w-pkd-nie-zaktualizujesz-kodow-twoja-firma-moze-wypas,nIdn,1028774"
     },
     {
@@ -299,97 +343,53 @@
       "timestamp": 1796238684.2735255,
       "is_new": false,
       "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/cbzc-uderzylo-w-piractwo-filmowe-seria-zatrzyman-w-calym-kraju"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "📦",
-      "tytul": "[DE/Hesja] Ostrzeżenie przed oszustwami vishingowymi",
-      "opis": "W firmach medycznych i sektorze usług dochodzi do ataków vishingowych, w których oszuści podszywają się pod personel techniczny. Nigdy nie podawaj swoich danych logowania ani kodów autoryzacyjnych przez telefon.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796231294.2138762,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "❄️",
-      "tytul": "[PL] Ryzyko załamania lodu pod stopami",
-      "opis": "W Polsce odnotowano groźne incydenty wejścia na cienki lód zbiorników wodnych. Unikaj wchodzenia na zamarznięte stawy i rzeki, a także upewnij się, że Twoi bliscy robią to samo.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796231294.2138774,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "🧪",
-      "tytul": "[PL] Incydent chemiczny w Skierniewicach",
-      "opis": "W Polsce doszło do niebezpiecznego wycieku substancji chemicznych na basenie w Skierniewicach na skutek pomyłki pracownika. Teren został zabezpieczony przez odpowiednie służby ratunkowe.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796231294.213889,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Zmiany w przepisach dotyczących ZUS",
-      "opis": "W Polsce Zakład Ubezpieczeń Społecznych przypomina o zasadach wypłaty środków z subkont, które mogą przysługiwać uprawnionym osobom. Warto sprawdzić swoje uprawnienia do dodatkowych świadczeń finansowych.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796231294.2138906,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL] Decyzja Rady Polityki Pieniężnej",
-      "opis": "W Polsce odbyło się kolejne posiedzenie Rady Polityki Pieniężnej dotyczące poziomu stóp procentowych. Oficjalne komunikaty banku centralnego są istotne dla osób spłacających kredyty w złotych.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796231294.2138915,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[PL] Wprowadzenie oprogramowania Palantir do polskiego wojska",
-      "opis": "Polska armia wdraża zaawansowane oprogramowanie analityczne firmy Palantir w celu usprawnienia dowodzenia operacyjnego. Eksperti podkreślają, że proces ten wymaga ścisłego nadzoru nad bezpieczeństwem przetwarzanych informacji wojskowych.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796231294.213893,
-      "is_new": false,
-      "link": "https://demagog.org.pl/analizy_i_raporty/palantir-wchodzi-do-polskiego-wojska-w-tle-watpliwosci-i-kontrowersje/"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "🛡️",
-      "tytul": "[UE] Zamknięcie przejść granicznych z Rosją przez Estonię",
-      "opis": "Estonia zamknęła drogowe przejścia graniczne z Rosją na okres sześciu miesięcy z powodu wykrytych prób sabotażu służb rosyjskich. Sytuacja na zewnętrznej granicy Unii Europejskiej jest stale monitorowana przez państwa członkowskie.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796231294.2138937,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[PL] Raport NASK o mechanizmach fake newsów w Polsce",
-      "opis": "Najnowsze badania NASK wskazują, że polscy internauci chętniej udostępniają informacje zgodne z własnymi przekonaniami niż te zweryfikowane jako prawdziwe. Zawsze sprawdzaj źródło wiadomości przed podaniem jej dalej w mediach społecznościowych.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796231294.2139015,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/wazniejsze-od-prawdy-sa-wlasne-przekonania-nask-ujawnia-niepokojacy-mechanizm"
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Große Wasserversorgungswavaria in Łódź",
+      "opis": "Eine schwere Havarie am Wasserleitungsnetz im Stadtteil Olechów führte zu großflächigen Straßenüberschwemmungen und einem akuten Wasserausfall für Anwohner. Die Reparaturarbeiten der Techniker dauern an.",
+      "time": "Heute, 20:10",
+      "timestamp": 1796325073.5188088,
+      "is_new": true,
+      "link": "https://tvn24.pl/lodz/lodz-awaria-wodociagu-dwie-ulice-zalane-mieszkancy-bez-wody-st9371332?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Polnisches Parlament beschließt Gaspreisbremse",
+      "opis": "Das Sejm hat die Verlängerung der Gaspreisdeckelung für Haushalte und geschützte Empfänger beschlossen. Die Tarife bleiben dadurch stabil auf dem Niveau der Vorjahre.",
+      "time": "Heute, 20:10",
+      "timestamp": 1796325073.5188098,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/zamrozenie-cen-gazu-na-2027-rok-sejm-przyjal-ustawe-st9371352?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[DE] Globale Klimadaten und Märkte im Fokus",
+      "opis": "Wissenschaftliche Berichte über neue Rekordtemperaturen im November beeinflussen langfristig auch agrar- und umweltorientierte ETFs. Die europäischen Leitbörsen zeigen sich von den Meldungen bislang unbeeindruckt.",
+      "time": "Heute, 20:10",
+      "timestamp": 1796325073.518811,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/swiat/zmiany-klimatu-ten-listopad-byl-wyjatkowo-goracy-padl-niechlubny-rekord-st9371010?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[EU] Falschmeldungen über Rentner-Führerscheine",
+      "opis": "In sozialen Netzwerken kursieren unbestätigte Berichte über einen automatischen Führerscheinentzug für Senioren durch die EU. Tatsächlich sieht die neue Richtlinie keinen pauschalen Entzug der Fahrerlaubnis vor.",
+      "time": "Heute, 20:10",
+      "timestamp": 1796325073.5188127,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/moto/prawo-jazdy-po-65-roku-zycia-unia-europejska-nie-odbierze-uprawnien-wyjasniamy-dyrektywe-st9370082?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Erwachsene",
@@ -398,7 +398,7 @@
       "opis": "Aufgrund von markendem Regen in Polen gilt in vielen Regionen höchste Vorsicht im Straßenverkehr. Vermeiden Sie bei Glatteis unnötige Autofahrten und achten Sie auf Fußgängerwege.",
       "time": "Heute, 18:07",
       "timestamp": 1796317749.5477538,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -409,7 +409,7 @@
       "opis": "Die Europäische Kommission warnt, dass Meta Nutzer nicht ausreichend vor betrügerischen Werbeanzeigen schützt, wodurch Millionen Menschen Geld verlieren können. Klicken Sie niemals auf verlockende Werbeangebote für schnelle Gewinne in sozialen Netzwerken.",
       "time": "Heute, 18:07",
       "timestamp": 1796317749.5477574,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/ke-meta-nie-chroni-uzytkownikow-facebooka-przed-scamem"
     },
     {
@@ -420,7 +420,7 @@
       "opis": "Der polnische Wetterdienst IMGW hat für zahlreiche Regionen amtliche Unwetterwarnungen herausgegeben. Informieren Sie sich vor Fahrtantritt über die aktuelle Verkehrslage.",
       "time": "Heute, 18:07",
       "timestamp": 1796317749.547761,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/pogoda/news-imgw-wydal-nowe-ostrzezenia-i-stopnia-dla-15-wojewodztw,nIdn,1028826"
     },
     {
@@ -431,7 +431,7 @@
       "opis": "In Polen laufen internationale Abstimmungen und Auslieferungsverfahren im Zusammenhang mit Angriffen auf Satelliten-Kommunikationsanlagen. Die Sicherheitskräfte vor Ort kontrollieren kritische Infrastrukturen verstärkt.",
       "time": "Heute, 18:07",
       "timestamp": 1796317749.54777,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-polska-chce-sprowadzic-trzeciego-z-podejrzanych-ws-podpaleni,nIdn,1028855"
     },
     {
@@ -697,61 +697,6 @@
       "timestamp": 1796238690.6322289,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/budzet-ue-na-lata-2028-2034-nowy-czwarty-projekt-zostanie-przedstawiony-11-grudnia-st9369045?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "⚠️",
-      "tytul": "[PL] Zunehmende Betrugsversuche bei kleineren Unternehmen",
-      "opis": "Laut einem aktuellen Bericht waren zahlreiche kleinere Firmen in Polen kürzlich Ziel von Cyberangriffen und Betrugsversuchen durch gefälschte Kontakte. Unternehmen müssen ihre Kommunikations- und Zahlungswege bei Rechnungen strenger überprüfen.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796231300.2230265,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/biznes-i-finanse/niemal-4-na-10-mniejszych-firm-w-polsce-zetknelo-se-z-oszustwem-cyberataki-tez-rosna"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "☁️",
-      "tytul": "[EU] Sicherheitslücke in Microsoft 365 Copilot",
-      "opis": "In Microsoft 365 Copilot wurde eine kritische Schwachstelle entdeckt, die unbefugte Zugriffsrechte ermöglichen kann. Unternehmen sollten dringend die bereitgestellten Korrekturen des Herstellers einspielen.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796231300.2230287,
-      "is_new": false,
-      "link": "https://sekurak.pl/krytyczna-podatnosc-w-microsoft-365-copilot-zdalna-eskalacja-uprawnien-bez-interakcji-uzytkownika/"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Geplante Reformen beim Sterbegeld und den Rentensubkonten",
-      "opis": "Polen plant eine Änderung beim Bestattungsgeld ab 2027 durch das Sozialversicherungsamt. Zudem wurden Informationen zu Auszahlungen aus den Renten-Subkonten veröffentlicht.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796231300.2230315,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-zasilek-pogrzebowy-od-2027-roku-zus-wprowadza-wazna-zmiane,nIdn,1028683"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[PL] Zinsentscheidung in Polen",
-      "opis": "Der Polnische Geldpolitische Rat hat eine neue Entscheidung zu den landesweiten Zinssätzen getroffen. Die Märkte beobachten diese geldpolitischen Schritte genau.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796231300.2230325,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-jest-decyzja-rpp-w-sprawie-stop-procentowych,nIdn,1028674"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Neues digitales System für EU-Außengrenzen",
-      "opis": "Die Europäische Union hat sich auf die Einführung des Systems EU Digital Travel geeinigt, um die Kontrollen an den Außengrenzen zu beschleunigen. Ein Großteil der Formalitäten wird künftig digital und vor der eigentlichen Reise abgewickelt.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796231300.2230332,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/kontrole-na-granicach-przyspiesza-unia-wprowadzi-specjalny-system"
     }
   ]
 }
