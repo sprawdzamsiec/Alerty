@@ -1,8 +1,41 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "03.12.2026, 22:58",
-  "next_update": "~23:10",
+  "date": "2026-12-04",
+  "updated_at": "04.12.2026, 00:53",
+  "next_update": "~01:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🏨",
+      "tytul": "[PL] Ostrzeżenia przed gołoledzią",
+      "opis": "W większości kraju obowiązują ostrzeżenia przed marznącymi opadami i śliskimi drogami. Zachowaj szczególną ostrożność podczas poruszania się pieszo i autem, unikając gwałtownych ruchów.",
+      "time": "Dzisiaj, 00:53",
+      "timestamp": 1796342082.7477508,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🎮",
+      "tytul": "[PL] Bezpieczeństwo na oblodzonych chodnikach",
+      "opis": "Uczul dzieci, aby podczas spacerów unikały zamarzniętych kałuż i nie biegały po śliskich nawierzchniach. W razie upadku warto wiedzieć, jak bezpiecznie podeprzeć się rękami, by uniknąć poważnych urazów.",
+      "time": "Dzisiaj, 00:53",
+      "timestamp": 1796342082.7477527,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Zniesienie dwukadencyjności",
+      "opis": "Sejm przyjął ustawę znoszącą ograniczenie dwukadencyjności dla wójtów, burmistrzów i prezydentów miast. Przepisy te zmieniają dotychczasowe zasady sprawowania władzy samorządowej.",
+      "time": "Dzisiaj, 00:53",
+      "timestamp": 1796342082.7477617,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/sejm-zdecydowal-w-sprawie-dwukadencyjnosci-w-samorzadach-st9371199"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -11,7 +44,7 @@
       "opis": "Komisja Europejska ostrzega, że Facebook i Instagram nie chronią skutecznie przed oszukańczymi reklamami. Uczul dzieci, aby nigdy nie klikały w podejrzane oferty w mediach społecznościowych i nie podawały tam danych kart.",
       "time": "Dzisiaj, 22:58",
       "timestamp": 1796335146.883063,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +55,7 @@
       "opis": "W popularnym programie do zdalnego pulpitu TeamViewer wykryto luki umożliwiające przejęcie kontroli nad komputerem. Pobierz najnowszą wersję aplikacji, aby załatać te błędy.",
       "time": "Dzisiaj, 22:58",
       "timestamp": 1796335146.8830683,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4982"
     },
     {
@@ -33,7 +66,7 @@
       "opis": "Prorosyjska grupa przeprowadziła atak na oczyszczalnię w Wojkowicach, zmieniając parametry pracy urządzeń. Służby potwierdziły incydent i prowadzą działania zabezpieczające infrastrukturę krytyczną.",
       "time": "Dzisiaj, 22:58",
       "timestamp": 1796335146.8830693,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-prorosyjskiej-grupy-na-polska-oczyszczalnie-sciekow-policja-potwierdza"
     },
     {
@@ -44,7 +77,7 @@
       "opis": "W Łodzi doszło do awarii wodociągu, która spowodowała zalanie ulic i brak wody dla części mieszkańców. Usunięcie usterki zaplanowano do godzin nocnych.",
       "time": "Dzisiaj, 22:58",
       "timestamp": 1796335146.88307,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -55,7 +88,7 @@
       "opis": "Bank Pekao ogłosił gruntowną przebudowę swojej aplikacji mobilnej PeoPay, dążąc do poprawy jakości obsługi cyfrowej. Zmiany mają na celu wprowadzenie nowego standardu w bankowości mobilnej.",
       "time": "Dzisiaj, 22:58",
       "timestamp": 1796335146.8830771,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/strefa-pekao-sa/bank-pekao-oglasza-najwieksza-transformacje-w-swojej-historii"
     },
     {
@@ -66,7 +99,7 @@
       "opis": "W przestrzeni publicznej pojawiają się wpisy polityków zawierające liczne manipulacje dotyczące systemu Pegasus. Weryfikuj informacje w niezależnych źródłach, aby nie ulegać jednostronnym przekazom.",
       "time": "Dzisiaj, 22:58",
       "timestamp": 1796335146.8830798,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/polska/wasik-przekazuje-troche-prawdziwych-informacji-o-pegasusie-raczej-sporo-manipulacji-st9367922"
     },
     {
@@ -310,75 +343,20 @@
       "timestamp": 1796264870.4151096,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-kolejne-przechwycenie-rosyjskiego-samolotu-tym-razem-40-km-o,nIdn,1028657"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🔐",
-      "tytul": "[PL/DE] Wyciek danych z Livespace CRM",
-      "opis": "W wyniku ataku na polski system Livespace wyciekły hasła użytkowników. Jeśli korzystasz z tego serwisu, natychmiast zmień hasło w CRM oraz wszędzie tam, gdzie używałeś tego samego loginu i hasła.",
-      "time": "Dzisiaj, 23:02",
-      "timestamp": 1796249016.4075446,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🚗",
-      "tytul": "[PL] Ostrzeżenia przed gołoledzią",
-      "opis": "W większości kraju obowiązują ostrzeżenia przed opadami marznącymi powodującymi gołoledź. Zachowaj szczególną ostrożność na drogach i sprawdź lokalne prognozy przed wyjazdem.",
-      "time": "Dzisiaj, 23:02",
-      "timestamp": 1796249016.4075475,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "⚡",
-      "tytul": "[PL] Okres przywołania na rynku mocy",
-      "opis": "W związku z mrozem i wyłączeniami elektrowni ogłoszono okres przywołania na rynku mocy. Ogranicz zużycie energii elektrycznej w godzinach szczytu, aby wspomóc stabilność sieci.",
-      "time": "Dzisiaj, 23:02",
-      "timestamp": 1796249016.407548,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "⚠️",
-      "tytul": "[DE/Świat] Usterka w samochodach Ford",
-      "opis": "Globalna akcja serwisowa obejmuje modele Bronco i Escape z powodu ryzyka wycieku czadu do kabiny. Jeśli posiadasz ten model, skontaktuj się z autoryzowanym serwisem w celu weryfikacji.",
-      "time": "Dzisiaj, 23:02",
-      "timestamp": 1796249016.4075487,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🛡️",
-      "tytul": "[PL] Ochrona dzieci przed pornografią",
-      "opis": "W Polsce trwają prace nad nowymi przepisami mającymi lepiej chronić dzieci przed dostępem do treści pornograficznych w sieci. Porozmawiaj z dzieckiem o zagrożeniach w internecie i upewnij się, że na jego urządzeniach włączone są filtry rodzicielskie.",
-      "time": "Dzisiaj, 23:02",
-      "timestamp": 1796249016.40755,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[UE] Nowe regulacje dotyczące sztucznej inteligencji",
-      "opis": "Od 2 grudnia wchodzą w życie unijne przepisy zakazujące tworzenia intymnych deepfake'ów bez zgody oraz generowania materiałów z wykorzystaniem dzieci. Firmy korzystające z AI muszą dostosować swoje systemy do nowych wymogów bezpieczeństwa.",
-      "time": "Dzisiaj, 23:02",
-      "timestamp": 1796249016.407562,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/nowe-zakazy-dotyczace-ai-zobacz-co-sie-zmienia-od-2-grudnia"
     }
   ],
   "DE": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "🛡️",
+      "tytul": "[EU] Napięta sytuacja międzynarodowa w regionie",
+      "opis": "Rosyjski atak w Kijowie uszkodził budynek w pobliżu niemieckiej ambasady, co wywołało dyplomatyczną reakcję Berlina. Sytuacja na zewnętrznych granicach NATO pozostaje pod stałą obserwacją sił sojuszniczych.",
+      "time": "Heute, 00:53",
+      "timestamp": 1796342088.5848422,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/niemcy-wezwaly-ambasadora-rosji-po-ataku-w-poblizu-ambasady-st9371268?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -387,7 +365,7 @@
       "opis": "Auf dem Kryptomarkt kam es nach Sicherheitswarnungen zu massiven Kursrückgängen, die auch Bitcoin betrafen. Beobachten Sie Ihre Wallets und nutzen Sie ausschließlich gesicherte Plattformen.",
       "time": "Heute, 22:58",
       "timestamp": 1796335156.3795106,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/rynki/kryptowaluty-mocno-traca-po-ostrzezeniach-dotyczacych-ai-i-szyfrowania-st9371396?source=rss"
     },
     {
@@ -398,7 +376,7 @@
       "opis": "Der Sejm hat wichtige administrative Erleichterungen im Rahmen des Familienprogramms 800 plus für Eltern verabschiedet. Anträge und Auszahlungen werden dadurch vereinfacht.",
       "time": "Heute, 22:58",
       "timestamp": 1796335156.3795145,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-sejm-przyjal-wazna-zmiane-w-800-plus-ulatwienie-dla-rodzicow,nIdn,1028889"
     },
     {
@@ -664,83 +642,6 @@
       "timestamp": 1796256050.928563,
       "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/wazniejsze-od-prawdy-sa-wlasne-przekonania-nask-ujawnia-niepokojacy-mechanizm"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🔒",
-      "tytul": "[PL] Verdächtige Anmeldeversuche bei pCloud Pass",
-      "opis": "Nutzer des Passwortmanagers pCloud Pass erhielten weltweit unerwartete Benachrichtigungen über Logins von unbekannten Geräten. Überprüfen Sie Ihre Kontosicherheit in der App und aktivieren Sie umgehend die Zwei-Faktor-Authentifizierung.",
-      "time": "Heute, 23:02",
-      "timestamp": 1796249023.3042095,
-      "is_new": false,
-      "link": "https://sekurak.pl/incydent-w-pcloud-pass-uzytkownicy-otrzymywali-powiadomienia-o-nieznanych-logowaniach/"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[EU] Portugiesischer Nachrichtendienst warnt vor KI-Plattform",
-      "opis": "Die portugiesischen Geheimdienste haben einen Sicherheitsalarm bezüglich der auf künstlicher Intelligenz basierenden Plattform Artex herausgegeben. Die Bedrohung betrifft Portugal sowie andere EU- und NATO-Staaten.",
-      "time": "Heute, 23:02",
-      "timestamp": 1796249023.30421,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/tech/portugalskie-sluzby-ostrzegaja-przed-platforma-artex-wykorzystujaca-ai-st9369027?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "🚗",
-      "tytul": "[EU] Weltweite Serviceaktion für Ford SUVs wegen Abgasrisiko",
-      "opis": "Der Konzern Ford ruft weltweit rund 800.000 SUV-Modelle der Reihen Bronco und Escape wegen einer gefährlichen usterka zurück. Es besteht das Risiko eines Kohlenmonoxidaustritts in den Fahrgastraum.",
-      "time": "Heute, 23:02",
-      "timestamp": 1796249023.3042119,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/powazna-usterka-popularnych-modeli-forda-w-tle-ofiary-smiertelne-st9369285?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "📦",
-      "tytul": "[PL] Neue Sicherheitsfunktionen in InPost Mobile",
-      "opis": "InPost hat offizielle Funktionen eingeführt, um Pakete nach dem Versand sicher über die offizielle App in Packstationen umzuleiten. Nutzen Sie ausschließlich die verifizierte App, um Betrug bei Paketlieferungen zu vermeiden.",
-      "time": "Heute, 23:02",
-      "timestamp": 1796249023.3042128,
-      "is_new": false,
-      "link": "https://niebezpiecznik.pl/post/jak-bezpiecznie-przekierowac-paczke-kurierska-na-paczkomat-wiecej-kontroli-nad-dostawa-w-inpost-mobile/"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Stromnetzbetreiber ruft Leistungsmarktperiode aus",
-      "opis": "Polnische Stromnetzbetreiber haben für Donnerstag eine befristete Leistungsmarktperiode ausgerufen. Grund dafür sind ungünstige Witterungsbedingungen und temporär abgeschaltete Kraftwerke.",
-      "time": "Heute, 23:02",
-      "timestamp": 1796249023.3042133,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/ogloszono-okres-przywolania-na-rynku-mocy-na-3-grudnia-powodem-wylaczone-elektrownie-i-mroz-st9369315?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Neue Vorschriften für Toiletten in Geschäften und Banken",
-      "opis": "In Polen treten neue gesetzliche Regelungen zur Barrierefreiheit in Kraft, die mehr öffentlich zugängliche Toiletten in Geschäften und Banken vorschreiben. Die Maßnahme soll die Zugänglichkeit für Kunden und bedürftige Personen verbessern.",
-      "time": "Heute, 23:02",
-      "timestamp": 1796249023.304215,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-nowe-przepisy-ws-toalet-w-sklepach-i-bankach-wiecej-dostepno,nIdn,1028738"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[DE/PL] Stabile Märkte ohne außergewöhnliche Ausschläge",
-      "opis": "An den großen Börsenplätzen wurden im Berichtszeitraum keine außergewöhnlichen, marktbewegenden Schwankungen verzeichnet. Die wichtigsten internationalen Indizes bewegen sich auf normalem Niveau.",
-      "time": "Heute, 23:02",
-      "timestamp": 1796249023.3042157,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/biznes-i-finanse/niemal-4-na-10-mniejszych-firm-w-polsce-zetknelo-sie-z-oszustwem-cyberataki-tez-rosna"
     }
   ]
 }
