@@ -1,8 +1,30 @@
 {
   "date": "2026-12-03",
-  "updated_at": "03.12.2026, 01:00",
-  "next_update": "~02:10",
+  "updated_at": "03.12.2026, 03:27",
+  "next_update": "~04:10",
   "PL": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Nowe przepisy o dostępności toalet",
+      "opis": "W Polsce weszły w życie nowe przepisy nakładające obowiązek zapewnienia większej dostępności toalet w sklepach i bankach. Zmiana ma ułatwić korzystanie z infrastruktury osobom o ograniczonej mobilności.",
+      "time": "Dzisiaj, 03:27",
+      "timestamp": 1796264870.4151065,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-nowe-przepisy-ws-toalet-w-sklepach-i-bankach-wiecej-dostepno,nIdn,1028738"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "✈️",
+      "tytul": "[PL] Przechwycenie rosyjskiego samolotu nad Bałtykiem",
+      "opis": "W Polsce w pobliżu Łeby odnotowano kolejne w rejonie granic NATO przechwycenie rosyjskiego samolotu przez siły sojusznicze. Sytuacja w polskiej przestrzeni powietrznej jest pod pełną kontrolą wojskową.",
+      "time": "Dzisiaj, 03:27",
+      "timestamp": 1796264870.4151096,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-kolejne-przechwycenie-rosyjskiego-samolotu-tym-razem-40-km-o,nIdn,1028657"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -343,20 +365,20 @@
       "timestamp": 1796200289.7239442,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/warren-buffett-nie-zyje-legendarny-inwestor-mial-96-lat-st9367420"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🎒",
-      "tytul": "[PL] Śliskie nawierzchnie i mróz w drodze do szkoły",
-      "opis": "Przypomnij dzieciom o zachowaniu ostrożności na oblodzonych chodnikach oraz konieczności noszenia ciepłej odzieży z uwagi na silne mrozy w Polsce.",
-      "time": "Dzisiaj, 03:12",
-      "timestamp": 1796177573.2616334,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🔐",
+      "tytul": "[EU] Sicherheitsvorfall bei Passwort-Manager 1Password",
+      "opis": "Nach einem unbefugten Zugriff auf das Mitarbeiter-Kontos eines Entwicklungsportals wurden interne Kundendaten von 1Password eingesehen. Die eigentlichen Tresore mit den gespeicherten Passwörtern der Nutzer sind nach Angaben des Unternehmens weiterhin sicher.",
+      "time": "Heute, 03:27",
+      "timestamp": 1796264877.2174475,
+      "is_new": true,
+      "link": "https://sekurak.pl/przejete-konto-github-pracownika-1password-atakujacy-wykradl-czesc-danych-uzytkownikow/"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
@@ -365,7 +387,7 @@
       "opis": "Microsoft hat wichtige Sicherheitsupdates für Windows und Windows Server veröffentlicht, um Angriffe mit erweiterten Rechten zu verhindern. Installieren Sie die aktuellen Systemaktualisierungen zeitnah über die Geräteeinstellungen.",
       "time": "Heute, 01:00",
       "timestamp": 1796256050.9285583,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3892"
     },
     {
@@ -376,7 +398,7 @@
       "opis": "Ein aktueller Bericht des polnischen Forschungsinstituts NASK zeigt, dass Nutzer Falschinformationen vor allem dann verbreiten, wenn diese zu ihren persönlichen Überzeugungen passen. Bürger sollten Nachrichten vor dem Teilen kritisch hinterfragen und emotionale Reflexe vermeiden.",
       "time": "Heute, 01:00",
       "timestamp": 1796256050.928563,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/wazniejsze-od-prawdy-sa-wlasne-przekonania-nask-ujawnia-niepokojacy-mechanizm"
     },
     {
@@ -708,28 +730,6 @@
       "timestamp": 1796200296.7754107,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-ostrzegl-przed-atakiem-na-ukrainie-w-kijowie-zawyly-syreny-st9365745"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Phishing-Welle und Kreditkarten-Datenleck",
-      "opis": "Cyberkriminelle verschicken betrügerische SMS im Namen von Banken mit angeblichen Prämienpunkten, um an sensible Kartendaten zu gelangen. Zudem kam es bei polnischen Online-Diensten und Gesundheitsplattformen zu Datenlecks, bei denen auch Zahlungsdaten abgegriffen wurden.",
-      "time": "Heute, 03:12",
-      "timestamp": 1796177580.6942904,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/oszusci-podszywaja-sie-pod-banki-uwazaj-na-sms-y-o-punktach-lojalnosciowych"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[US/PL] Globale Marktbewegungen und Finanzaufsicht in Polen",
-      "opis": "Die US-Börsen und internationale Märkte reagierten auf politische Einflüsse im Technologie-Sektor. In Polen verhängte die Finanzaufsicht KNF Geldstrafen gegen Führungskräfte eines großen Textilkonzerns wegen Verletzung von Berichtspflichten.",
-      "time": "Heute, 03:12",
-      "timestamp": 1796177580.6942983,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/knf-nalozyla-kary-na-prezesa-i-menedzerow-lpp-za-naruszenie-obowiazkow-informacyjnych-st9367115?source=rss"
     }
   ]
 }
