@@ -1,8 +1,41 @@
 {
   "date": "2026-12-03",
-  "updated_at": "03.12.2026, 06:16",
-  "next_update": "~07:10",
+  "updated_at": "03.12.2026, 09:36",
+  "next_update": "~10:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🎮",
+      "tytul": "[PL] Ostrożność w sprawdzaniu informacji",
+      "opis": "Przypomnij nastolatkom, że wiadomości w internecie bywają zmyślone, szczególnie gdy wywołują silne emocje. Uczul je, aby nie udostępniały dalej treści z niepewnych źródeł.",
+      "time": "Dzisiaj, 09:36",
+      "timestamp": 1796286999.979944,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🌐",
+      "tytul": "[PL] System zarządzania treścią Drupal",
+      "opis": "W popularnym oprogramowaniu stron internetowych Drupal wykryto krytyczną lukę wykorzystywaną przez hakerów. Administratorzy stron muszą natychmiast zaktualizować system do bezpiecznej wersji.",
+      "time": "Dzisiaj, 09:36",
+      "timestamp": 1796286999.9799514,
+      "is_new": true,
+      "link": "https://sekurak.pl/podatnosc-w-drupal-aktywnie-wykorzystywana-w-pewnych-warunkach-mozna-przejac-strone/"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Awarie ciepłownicze i energetyczne w Warszawie",
+      "opis": "W Warszawie doszło do awarii ciepłowniczej oraz zerwania sieci trakcyjnej, co pozbawiło ogrzewania ponad sto budynków. Służby miejskie pracują nad jak najszybszym usunięciem usterek i przywróceniem dostaw ciepła.",
+      "time": "Dzisiaj, 09:36",
+      "timestamp": 1796286999.9799523,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/warszawa/news-ponad-sto-budynkow-w-warszawie-bez-ogrzewania-to-bedzie-trud,nIdn,1028667"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Dzieci i młodzież",
@@ -11,7 +44,7 @@
       "opis": "Przypomnij dziecku o założeniu czapki, szalika i ciepłych rękawic w drodze do szkoły z powodu mroźnej pogody.",
       "time": "Dzisiaj, 06:16",
       "timestamp": 1796275001.4013178,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -354,31 +387,75 @@
       "timestamp": 1796210440.9766948,
       "is_new": false,
       "link": "https://tvn24.pl/polska/radoslaw-sikorski-przed-spotkaniem-szefow-dyplomacji-panstw-nato-w-brukseli-w-tym-duchu-bede-sie-wypowiadal-st9367532?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Awaria ciepłownicza w Gdańsku",
-      "opis": "Mieszkańcy 570 budynków w czterech dzielnicach Gdańska zostali pozbawieni ogrzewania i ciepłej wody na około dobę. Operator udostępnił bezpłatną możliwość wypożyczenia grzejników elektrycznych.",
-      "time": "Dzisiaj, 09:30",
-      "timestamp": 1796200289.723943,
-      "is_new": false,
-      "link": "https://tvn24.pl/trojmiasto/gdansk-cztery-dzielnice-bez-ogrzewania-i-cieplej-wody-operator-wypozyczy-grzejniki-st9367518"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[GLOBAL] Rynek finansowy",
-      "opis": "Światowe rynki odnotowały stratę po śmierci Warrena Buffetta, legendarnego inwestora, co wywołało dyskusje o przyszłości jego funduszy. Brak istotnych zmian w polityce stóp procentowych EBC lub Fed w ostatnim komunikacie.",
-      "time": "Dzisiaj, 09:30",
-      "timestamp": 1796200289.7239442,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/warren-buffett-nie-zyje-legendarny-inwestor-mial-96-lat-st9367420"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "📌",
+      "tytul": "[PL] Farmy trolli w sieci",
+      "opis": "Wprowadzone zostały zmasowane działania farm trolli generujących setki komentarzy dziennie. Należy zachować szczególną ostrożność wobec skrajnych opinii w internecie.",
+      "time": "Heute, 09:36",
+      "timestamp": 1796287007.7503257,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-180-memow-lub-400-komentarzy-dziennie-na-pracownika-tak-dzia,nIdn,1028461"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Razzia gegen illegale Filmportale",
+      "opis": "Das Zentrale Büro zur Bekämpfung der Cyberkriminalität in Polen hat elf Personen festgenommen, die im Verdacht stehen, urheberrechtlich geschützte Filme und Serien illegal im Internet verbreitet zu haben. Aktuelle Lebensmittelwarnungen für Deutschland, Hessen oder Polen liegen im Berichtszeitraum nicht vor.",
+      "time": "Heute, 09:36",
+      "timestamp": 1796287007.7503285,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/cbzc-uderzylo-w-piractwo-filmowe-seria-zatrzyman-w-calym-kraju"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "📌",
+      "tytul": "[PL] Awaria ciepłownicza i pogodowe ostrzeżenia",
+      "opis": "W Warszawie doszło do poważnej awarii ciepłowniczej na Bielanach oraz zerwania sieci trakcyjnej. Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenia przed marznącymi opadami i śliskością dróg.",
+      "time": "Heute, 09:36",
+      "timestamp": 1796287007.7503293,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/warszawa/news-awaria-cieplownicza-na-warszawskich-bielanach-kiedy-wroci-og,nIdn,1028753"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Geplante Reformen bei Kryptowährungen und Jugendschutz",
+      "opis": "Im polnischen Parlament wurde ein Gesetzentwurf zur Einsetzung einer speziellen Kommission zur Kontrolle des Kryptowährungsmarktes eingebracht, um die Sicherheit von Anlegergeldern zu erhöhen. Gleichzeitig beraten Parlamentsausschüsse über neue gesetzliche Vorgaben zum effektiven Schutz von Minderjährigen vor pornografischen Inhalten im Internet.",
+      "time": "Heute, 09:36",
+      "timestamp": 1796287007.7503302,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/rynek-kryptowalut-pod-szczegolnym-nadzorem-poslowie-pis-chca-powolania-nowego-organu"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "📌",
+      "tytul": "[PL] Zmiany w kodach PKD i fotowoltaika",
+      "opis": "W Polsce zbliżają się obowiązkowe aktualizacje kodów PKD dla firm oraz nowe przepisy podatkowe i techniczne dla właścicieli paneli fotowoltaicznych od 2027 roku. Warto sprawdzić wymagane urzędowe terminy, aby uniknąć problemów prawnych.",
+      "time": "Heute, 09:36",
+      "timestamp": 1796287007.7503307,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/ekonomia/news-zmiany-w-pkd-nie-zaktualizujesz-kodow-twoja-firma-moze-wypas,nIdn,1028774"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📌",
+      "tytul": "[PL] Rosyjska dezinformacja w obiegu",
+      "opis": "Wiceminister wskazał na obecność narracji powielających schematy rosyjskiej dezinformacji w polskiej przestrzeni publicznej. Warto weryfikować informacje w wiarygodnych źródłach przed ich dalszym przekazaniem.",
+      "time": "Heute, 09:36",
+      "timestamp": 1796287007.7503343,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/rozmowy/rozmowa-o-7/news-kalka-z-rosyjskiej-dezinformacji-wiceminister-wskazuje-polsk,nIdn,1028669"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Gesetzesänderungen",
@@ -387,7 +464,7 @@
       "opis": "Ab dem 2. Dezember gelten europaweit strenge Verbote im Rahmen der neuen KI-Gesetzgebung. Diese untersagen unter anderem die Erstellung unerlaubter, intimer Deepfakes und den Umgang mit rechtswidrigem Material.",
       "time": "Heute, 06:16",
       "timestamp": 1796275008.4409058,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/nowe-zakazy-dotyczace-ai-zobacz-co-sie-zmienia-od-2-grudnia"
     },
     {
@@ -697,61 +774,6 @@
       "timestamp": 1796210533.4995155,
       "is_new": false,
       "link": "https://demagog.org.pl/analizy_i_raporty/jak-wykryc-dezinformacje-bez-zmudnego-sprawdzania-faktow-koncepcja-fingerprints-of-misinformation/"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Erwachsene",
-      "ikona": "💳",
-      "tytul": "[PL] Wyciek danych w polskiej sieci sklepów",
-      "opis": "W polskiej sieci smartSPOT doszło do wycieku danych klientów, obejmującego numery kart i kody zabezpieczające. Sprawdź swoje konto i w razie wątpliwości natychmiast zastrzeż swoją kartę płatniczą.",
-      "time": "Heute, 09:30",
-      "timestamp": 1796200296.7753985,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Erwachsene",
-      "ikona": "🌡️",
-      "tytul": "[DE] Przerwa w dostawie ciepła i wody w Gdańsku",
-      "opis": "Mieszkańcy kilkuset budynków w Gdańsku przez dobę będą pozbawieni ogrzewania i ciepłej wody z powodu awarii. Możesz bezpłatnie wypożyczyć grzejnik elektryczny u swojego operatora.",
-      "time": "Heute, 09:30",
-      "timestamp": 1796200296.7754004,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Datenleck bei Livespace CRM",
-      "opis": "Ein Cyberangriff auf den polnischen Dienst Livespace führte zum Abfluss von Benutzerpasswörtern im Klartext. Ändern Sie sofort Ihr Passwort, falls Sie diesen Dienst nutzen, und verwenden Sie es nirgendwo sonst.",
-      "time": "Heute, 09:30",
-      "timestamp": 1796200296.7754018,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-livespace-crm-zagrozone-hasla-polskich-uzytkownikow"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "💳",
-      "tytul": "[PL] Zahlungskartendaten bei Smartspot gestohlen",
-      "opis": "Beim Online-Shop Smartspot kam es zu einem schwerwiegenden Datenleck mit Kartennummern und Prüfcodes. Überprüfen Sie Ihre Bankabrechnungen und sperren Sie die betroffene Karte bei verdächtigen Abbuchungen.",
-      "time": "Heute, 09:30",
-      "timestamp": 1796200296.7754028,
-      "is_new": false,
-      "link": "https://sekurak.pl/mamy-kolejny-wyciek-danych-kart-platniczych-w-polsce-numer-data-waznosci-i-kod-cvv-incydent-w-smartspot/"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Intensyfikacja ataków na Ukrainę i stanowisko NATO",
-      "opis": "Rosja przeprowadziła zmasowane ataki rakietowe na ukraińską infrastrukturę, co wywołało międzynarodowe apele o wzmocnienie obrony powietrznej. Sytuacja na zewnętrznych granicach Unii Europejskiej pozostaje napięta, lecz bezpośrednie zagrożenie militarne dla terytorium Niemiec i Polski nie występuje.",
-      "time": "Heute, 09:30",
-      "timestamp": 1796200296.7754107,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-ostrzegl-przed-atakiem-na-ukrainie-w-kijowie-zawyly-syreny-st9365745"
     }
   ]
 }
