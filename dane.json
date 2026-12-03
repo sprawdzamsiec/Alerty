@@ -1,8 +1,19 @@
 {
   "date": "2026-12-03",
-  "updated_at": "03.12.2026, 03:27",
-  "next_update": "~04:10",
+  "updated_at": "03.12.2026, 06:16",
+  "next_update": "~07:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🧥",
+      "tytul": "[PL] Zabezpieczenie przed silnym mrozem",
+      "opis": "Przypomnij dziecku o założeniu czapki, szalika i ciepłych rękawic w drodze do szkoły z powodu mroźnej pogody.",
+      "time": "Dzisiaj, 06:16",
+      "timestamp": 1796275001.4013178,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -11,7 +22,7 @@
       "opis": "W Polsce weszły w życie nowe przepisy nakładające obowiązek zapewnienia większej dostępności toalet w sklepach i bankach. Zmiana ma ułatwić korzystanie z infrastruktury osobom o ograniczonej mobilności.",
       "time": "Dzisiaj, 03:27",
       "timestamp": 1796264870.4151065,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-nowe-przepisy-ws-toalet-w-sklepach-i-bankach-wiecej-dostepno,nIdn,1028738"
     },
     {
@@ -22,7 +33,7 @@
       "opis": "W Polsce w pobliżu Łeby odnotowano kolejne w rejonie granic NATO przechwycenie rosyjskiego samolotu przez siły sojusznicze. Sytuacja w polskiej przestrzeni powietrznej jest pod pełną kontrolą wojskową.",
       "time": "Dzisiaj, 03:27",
       "timestamp": 1796264870.4151096,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-kolejne-przechwycenie-rosyjskiego-samolotu-tym-razem-40-km-o,nIdn,1028657"
     },
     {
@@ -369,6 +380,17 @@
   ],
   "DE": [
     {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[EU] Inkrafttreten neuer EU-Vorschriften für Künstliche Intelligenz",
+      "opis": "Ab dem 2. Dezember gelten europaweit strenge Verbote im Rahmen der neuen KI-Gesetzgebung. Diese untersagen unter anderem die Erstellung unerlaubter, intimer Deepfakes und den Umgang mit rechtswidrigem Material.",
+      "time": "Heute, 06:16",
+      "timestamp": 1796275008.4409058,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/nowe-zakazy-dotyczace-ai-zobacz-co-sie-zmienia-od-2-grudnia"
+    },
+    {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
       "ikona": "🔐",
@@ -376,7 +398,7 @@
       "opis": "Nach einem unbefugten Zugriff auf das Mitarbeiter-Kontos eines Entwicklungsportals wurden interne Kundendaten von 1Password eingesehen. Die eigentlichen Tresore mit den gespeicherten Passwörtern der Nutzer sind nach Angaben des Unternehmens weiterhin sicher.",
       "time": "Heute, 03:27",
       "timestamp": 1796264877.2174475,
-      "is_new": true,
+      "is_new": false,
       "link": "https://sekurak.pl/przejete-konto-github-pracownika-1password-atakujacy-wykradl-czesc-danych-uzytkownikow/"
     },
     {
