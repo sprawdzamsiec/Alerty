@@ -1,8 +1,74 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 13:12",
-  "next_update": "~14:10",
+  "updated_at": "04.12.2026, 15:26",
+  "next_update": "~16:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🏥",
+      "tytul": "[PL] Cyberatak na Instytut Zdrowia Publicznego",
+      "opis": "Narodowy Instytut Zdrowia Publicznego PZH padł ofiarą ataku hakerskiego na infrastrukturę teleinformatyczną. Zachowaj ostrożność w kontaktach z tą instytucją i monitoruj komunikaty o ewentualnym wycieku danych osobowych.",
+      "time": "Dzisiaj, 15:26",
+      "timestamp": 1796394477.6663992,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "💼",
+      "tytul": "[PL] Nowe przepisy dla pracujących przez aplikacje",
+      "opis": "W Polsce trwają prace nad regulacją pracy kurierów i kierowców mobilnych, więc warto śledzić nowe przepisy pod kątem własnych umów z platformami.",
+      "time": "Dzisiaj, 15:26",
+      "timestamp": 1796394477.6664,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "☢️",
+      "tytul": "[UE] Wybuch w rosyjskim ośrodku jądrowym bez zagrożenia w UE",
+      "opis": "W Rosji doszło do śmiertelnego incydentu produkcyjnego na terenie Federalnego Centrum Jądrowego w Sarowie. Państwowa Agencja Atomistyki potwierdza, że w Polsce i całej Unii Europejskiej poziom promieniowania jest w normie.",
+      "time": "Dzisiaj, 15:26",
+      "timestamp": 1796394477.666407,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/rosja-powazny-incydent-w-centrum-badan-jadrowych-w-sarowie-nie-zyje-pieciu-pracownikow-st9371812?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[UE] Niespodziewany spadek zatrudnienia na rynku pracy w USA",
+      "opis": "W Stanach Zjednoczonych odnotowano niespodziewany spadek liczby miejsc pracy w sektorze pozarolniczym o sześć tysięcy etatów w listopadzie. Słabsze dane z rynku pracy mogą wpływać na wyceny aktywów oraz oczekiwania co do stóp procentowych na globalnych giełdach.",
+      "time": "Dzisiaj, 15:26",
+      "timestamp": 1796394477.6664097,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/rynek-pracy-w-usa-w-listopadzie-2026-r-ile-etatow-przybylo-i-jaka-byla-stopa-bezrobocia-st9372664?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[PL] Fake news o eksporcie gazu",
+      "opis": "W sieci krąży nieprawdziwa informacja, jakoby Polska przekazywała zapasy gazu Ukrainie za darmo, co ma rzekomo wpływać na ceny dla Polaków. Jest to manipulacja mająca na celu wywołanie niepokoju społecznego.",
+      "time": "Dzisiaj, 15:26",
+      "timestamp": 1796394477.6664152,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/polska/gaz-z-polski-na-ukraine-gdzie-tu-manipulacja-st9370085?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[UE] Rosyjska fabrykacja nagrań europejskich liderów",
+      "opis": "W Unii Europejskiej ujawniono sfałszowane materiały prezentujące rzekome rozmowy dyplomatyczne przywódców Francji oraz Wielkiej Brytanii w sprawie wojny. Europejskie instytucje oficjalnie sprostowały doniesienia i ostrzegają przed rosyjskimi prowokacjami informacyjnymi.",
+      "time": "Dzisiaj, 15:26",
+      "timestamp": 1796394477.6664157,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391?source=rss"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -11,7 +77,7 @@
       "opis": "Polski parlament przyjął budżet państwa na kolejny rok, uwzględniając rekordowe środki na obronność i bezpieczeństwo publiczne. Wprowadzono również dodatkowe fundusze na rozwój cyfryzacji i sztucznej inteligencji.",
       "time": "Dzisiaj, 13:12",
       "timestamp": 1796386367.5508385,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/sejm-uchwalil-budzet-na-2027-rok-miliony-na-wynagrodzenia-w-ministerstwie-cyfryzacji-i-komisji-ai"
     },
     {
@@ -22,7 +88,7 @@
       "opis": "Sejm przyjął nowelizację ustawy o refundacji leków, która wprowadza obniżki cen wybranych preparatów oraz lepszą ochronę danych pacjentów w aptekach. Ustawa czeka obecnie na podpis prezydenta.",
       "time": "Dzisiaj, 13:12",
       "timestamp": 1796386367.5508392,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/zdrowie/ustawa-refundacyjna-trafi-do-karola-nawrockiego-co-zmienia-i-kiedy-wejdzie-w-zycie-st9371933"
     },
     {
@@ -310,86 +376,75 @@
       "timestamp": 1796317728.8748598,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/ekonomia/news-zmiany-w-pkd-nie-zaktualizujesz-kodow-twoja-firma-moze-wypas,nIdn,1028774"
-    },
+    }
+  ],
+  "DE": [
     {
       "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "⚠️",
-      "tytul": "[PL] Śliskie nawierzchnie i odwołane zajęcia",
-      "opis": "[PL] Ze względu na gołoledź w Polsce dzieci powinny uważać na zlodowaciałych chodnikach w drodze do szkoły, a w niektórych regionach lekcje zostały odwołane lub przeniesione na tryb zdalny.",
-      "time": "Dzisiaj, 15:19",
-      "timestamp": 1796307665.332481,
-      "is_new": false,
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "🏥",
+      "tytul": "[PL] Cyberangriff auf das Nationale Institut für öffentliche Gesundheit",
+      "opis": "Das Institut wurde Ziel eines Cyberangriffs, bei dem Sicherheitsmaßnahmen ausgelöst wurden. Ändern Sie vorsorglich Passwörter für Dienste, bei denen Sie mit dem Institut in Verbindung stehen.",
+      "time": "Heute, 15:26",
+      "timestamp": 1796394525.8065152,
+      "is_new": true,
       "link": ""
     },
     {
       "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "🌐",
-      "tytul": "[DE] Aktualizacje przeglądarek Mozilla Firefox i Thunderbird",
-      "opis": "Niemiecki urząd ds. bezpieczeństwa informuje o wykryciu wielu podatności w przeglądarkach Firefox i kliencie poczty Thunderbird. Należy niezwłocznie zaktualizować oprogramowanie do najnowszej wersji.",
-      "time": "Dzisiaj, 15:19",
-      "timestamp": 1796307665.3324835,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4781"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "💻",
-      "tytul": "[DE] Aktualizacja bezpieczeństwa systemu Linux",
-      "opis": "Wydano ważne poprawki bezpieczeństwa usuwające liczne luki w jądrze systemu Linux. Użytkownicy korzystający z tego systemu powinni jak najszybciej pobrać dostępne aktualizacje.",
-      "time": "Dzisiaj, 15:19",
-      "timestamp": 1796307665.3324862,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Paraliż komunikacyjny i sztab kryzysowy w Warszawie",
-      "opis": "[PL] Z powodu ekstremalnej gołoledzi i marznących opadów w Polsce prezydent Warszawy zwołał sztab kryzysowy, a na drogach dochodzi do licznych kolizji oraz wstrzymania kursowania autobusów. System elektroenergetyczny w kraju pracuje jednak stabilnie.",
-      "time": "Dzisiaj, 15:19",
-      "timestamp": 1796307665.3324883,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/polska/gololedz-setki-wypadkow-zamkniete-szkoly-marznace-opady-paralizuja-polske-st9370843?source=rss"
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🍎",
+      "tytul": "[DE] Sicherheitsupdates für Linux und Software",
+      "opis": "Es wurden mehrere Schwachstellen im Linux-Kernel sowie in verbreiteten Programmen wie Python und VLC entdeckt. Führen Sie zeitnah alle verfügbaren System- und Software-Updates auf Ihren Geräten durch.",
+      "time": "Heute, 15:26",
+      "timestamp": 1796394525.8065176,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory"
     },
     {
       "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Rząd zapowiada kontynuację prac nad nową ustawą podatkową",
-      "opis": "[PL] Resort finansów w Polsce poinformował o dalszych pracach nad projektami podatkowymi po tym, jak poprzednia ustawa została zawetowana przez prezydenta. Nowe propozycje mają uwzględniać stabilne źródła finansowania planowanych zmian.",
-      "time": "Dzisiaj, 15:19",
-      "timestamp": 1796307665.3324888,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/rzad-pracuje-nad-nowa-ustawa-o-podatkach-wiceminister-finansow-jaroslaw-neneman-o-propozycjach-nowego-pakietu-zmian-st9370527?source=rss"
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Gesetzesänderungen für Lieferdienste",
+      "opis": "Die polnische Regierung plant neue Vorschriften für die Arbeit über Internetplattformen, die Kuriere und Fahrer betreffen. Arbeitgeberverbände fordern derzeit eine Überarbeitung der unklaren Regelungen.",
+      "time": "Heute, 15:26",
+      "timestamp": 1796394525.8065205,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/nowe-przepisy-dla-kurierow-i-kierowcow-pracodawcy-apeluja-do-rzadu-st9372277"
     },
     {
       "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
+      "cat_label": "📈 Börse & ETFs",
       "ikona": "📈",
-      "tytul": "[UE] Zmiany na szczycie globalnego funduszu inwestycyjnego",
-      "opis": "[PL] Po śmierci wieloletniego inwestora Warrena Buffeta, Greg Abel przejmuje całkowite sterowanie nad wehikułem inwestycyjnym Berkshire Hathaway. Rynki finansowe i globalne indeksy spokojnie reagują na naturalną sukcesję w zarządzie spółki.",
-      "time": "Dzisiaj, 15:19",
-      "timestamp": 1796307665.3324893,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/greg-abel-samodzielnie-za-sterem-berkshire-hathaway-zabraknie-jego-niepowtarzalnej-intuicji-st9370537?source=rss"
+      "tytul": "[USA] US-Arbeitsmarktdaten unter den Erwartungen",
+      "opis": "Im November sank die Beschäftigung im US-Nichtlandwirtschaftssektor entgegen der Prognosen um 6.000 Stellen. Die Arbeitslosenquote verharrte stabil bei vier Prozent.",
+      "time": "Heute, 15:26",
+      "timestamp": 1796394525.806522,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/rynek-pracy-w-usa-w-listopadzie-2026-r-ile-etatow-przybylo-i-jaka-byla-stopa-bezrobocia-st9372664"
     },
     {
       "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Abfangen russischer Flugzeuge über der Ostsee",
+      "opis": "Polnische Kampfjets haben ein russisches Aufklärungsflugzeug nahe der polnischen Grenze abgefangen. Es kam zu keiner Verletzung des polnischen Luftraums.",
+      "time": "Heute, 15:26",
+      "timestamp": 1796394525.806523,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/rosyjski-samolot-przechwycony-nad-baltykiem-40-kilometrow-od-jaroslawca-st9372417"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
       "ikona": "📘",
-      "tytul": "[PL] Fale dezinformacji o poległych Polakach",
-      "opis": "Prorosyjskie ośrodki rozpowszechniają fałszywe informacje o rzekomej śmierci ponad 5 tysięcy Polaków na Ukrainie. Do uwiarygodnienia tego kłamstwa wykorzystano podrobione logo znanych instytucji.",
-      "time": "Dzisiaj, 15:19",
-      "timestamp": 1796307665.3324962,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/uwaga-na-dezinformacje-o-polakach-poleglych-na-ukrainie"
-    }
-  ],
-  "DE": [
+      "tytul": "[EU] Gefälschte Gesprächsprotokolle im Umlauf",
+      "opis": "Russische Medien verbreiten gefälschte Transkripte von Gesprächen zwischen europäischen Staatschefs. Diese Dokumente wurden von den betroffenen Regierungen offiziell als Fälschungen entlarvt.",
+      "time": "Heute, 15:26",
+      "timestamp": 1796394525.8065243,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Gesetzesänderungen",
@@ -398,7 +453,7 @@
       "opis": "Das polnische Parlament hat das Haushaltsgesetz verabschiedet, welches unter anderem erhöhte Ausgaben für Digitalisierung und öffentliche Sicherheit vorsieht. Die Regelungen dienen der staatlichen Planung und erfordern kein direktes Handeln von Privatpersonen.",
       "time": "Heute, 13:12",
       "timestamp": 1796386377.7944453,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/sejm-uchwalil-budzet-na-2027-rok-miliony-na-wynagrodzenia-w-ministerstwie-cyfryzacji-i-komisji-ai"
     },
     {
@@ -409,7 +464,7 @@
       "opis": "Der Kurs von Bitcoin fiel stark ab, nachdem strengere Sicherheitsanforderungen von US-Technologiekonzernen gefordert wurden. Anleger reduzieren angesichts des veränderten Marktumfelds risikoreichere Investments.",
       "time": "Heute, 13:12",
       "timestamp": 1796386377.794446,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/rynki/bitcoin-kontynuuje-spadki-inwestorzy-ograniczaja-ryzyko-st9371911?source=rss"
     },
     {
@@ -730,72 +785,6 @@
       "timestamp": 1796317749.54777,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-polska-chce-sprowadzic-trzeciego-z-podejrzanych-ws-podpaleni,nIdn,1028855"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "💻",
-      "tytul": "[DE] Mozilla Firefox, Thunderbird und Linux-Systeme",
-      "opis": "Für Mozilla Firefox, Thunderbird sowie den Linux-Kernel wurden mehrere Sicherheitslücken gemeldet, die Angreifer für Systemabstürze oder das Ausführen von Schadcode ausnutzen könnten. Aktualisieren Sie Ihre Programme und Betriebssysteme umgehend auf die neueste Version.",
-      "time": "Heute, 15:19",
-      "timestamp": 1796307689.1325312,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4781"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Cyberangriff auf polnische Abwasseranlage",
-      "opis": "In Polen wurde die Kläranlage in Wojkowice Opfer eines Cyberangriffs, bei dem Unbekannte die Betriebsparameter von Geräten veränderten. Die Polizei und das Cyberabwehrzentrum bestätigten den Vorfall, während die Behörden die Sicherheitsvorkehrungen an kritischen Infrastrukturen überprüfen.",
-      "time": "Heute, 15:19",
-      "timestamp": 1796307689.1325321,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-prorosyjskiej-grupy-na-polska-oczyszczalnie-sciekow-policja-potwierdza"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "🏬",
-      "tytul": "[PL] Rekordhaft hohe Kartenzahl für den Betreiber von Biedronka",
-      "opis": "Der Eigentümer der bekannten polnischen Supermarktkette Biedronka hat eine Geldstrafe von 170 Millionen Złoty gezahlt. Grund waren unzulässige Rabattforderungen gegenüber Lebensmittellieferanten.",
-      "time": "Heute, 15:19",
-      "timestamp": 1796307689.1325336,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/znana-siec-sklepow-zaplacila-kare-nie-moze-budowac-swojej-przewagi-kosztem-slabszych-st9370924"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Polnisches Finanzministerium bereitet neue Steuergesetze vor",
-      "opis": "Die Regierung in Warschau arbeitet an einem überarbeiteten Steuerpaket zur Finanzierung geplanter Reformen. Zuvor war ein ähnlicher Gesetzesentwurf vom Präsidenten per Veto gestoppt worden.",
-      "time": "Heute, 15:19",
-      "timestamp": 1796307689.132535,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/rzad-pracuje-nad-nowa-ustawa-o-podatkach-wiceminister-finansow-jaroslaw-neneman-o-propozycjach-nowego-pakietu-zmian-st9370527"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[US] Generationswechsel an der Spitze von Berkshire Hathaway",
-      "opis": "Nach dem Tod des bekannten Investors Warren Buffett übernimmt Greg Abel die alleinige Leitung des Investmentkonzerns. An den internationalen Finanzmärkten wird dies als historischer Übergang nach fast fünf Jahrzehnten wahrgenommen.",
-      "time": "Heute, 15:19",
-      "timestamp": 1796307689.1325362,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/greg-abel-samodzielnie-za-sterem-berkshire-hathaway-zabraknie-jego-niepowtarzalnej-intuicji-st9370537"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Erhöhte Wachsamkeit an den EU-Außengrenzen",
-      "opis": "An den osteuropäischen EU- und NATO-Grenzen gibt es nach jüngsten Berichten über hybride Bedrohungen keine akuten militärischen Zwischenfälle, die Sicherheitslage bleibt jedoch stabil und unter genauer Beobachtung. Reisende und Anwohner müssen keine unmittelbaren Einschränkungen befürchten.",
-      "time": "Heute, 15:19",
-      "timestamp": 1796307689.132537,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/uwaga-na-dezinformacje-o-polakach-poleglych-na-ukraine"
     }
   ]
 }
