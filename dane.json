@@ -1,8 +1,41 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 08:37",
-  "next_update": "~09:10",
+  "updated_at": "04.12.2026, 10:17",
+  "next_update": "~11:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[PL] Oszustwo metodą na piosenkarza",
+      "opis": "W Polsce mieszkanka Kujaw straciła blisko 140 tysięcy złotych, przelewając oszustom pieniądze przez dwa lata w zamian za obietnicę spotkania ze znanym piosenkarzem. Nigdy nie przesyłaj pieniędzy ani nie podawaj danych osobom poznanym w internecie.",
+      "time": "Dzisiaj, 10:17",
+      "timestamp": 1796375910.137713,
+      "is_new": true,
+      "link": "https://tvn24.pl/kujawsko-pomorskie/naklo-obiecywali-jej-spotkanie-ze-znanym-piosenkarzem-przelala-oszustom-140-tysiecy-zlotych-st9371684?source=rss"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "💻",
+      "tytul": "[PL] Incydent cyberbezpieczeństwa w instytucie",
+      "opis": "W Polsce w Narodowym Instytucie Zdrowia Publicznego wykryto incydent związany z cyberbezpieczeństwem. Służby badają okoliczności zdarzenia, a minister cyfryzacji potwierdził oficjalne zgłoszenie.",
+      "time": "Dzisiaj, 10:17",
+      "timestamp": 1796375910.1377134,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/incydent-cyberbezpieczeństwa-w-narodowym-instytucie-zdrowia-publicznego-minister-cyfryzacji-krzysztof-gawkowski-zabral-glos-st9371663?source=rss"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Ofiary śmiertelne i ranni przez gołoledź",
+      "opis": "W Polsce gwałtowna gołoledź doprowadziła do śmierci trzech osób, a ponad 100 zostało rannych w wyniku upadków na śliskich nawierzchniach. SOR-y w całym kraju notują ogromną liczbę pacjentów ze złamaniami.",
+      "time": "Dzisiaj, 10:17",
+      "timestamp": 1796375910.1377218,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-gololedz-zbiera-krwawe-zniwo-trzy-osoby-nie-zyja-ponad-100-r,nIdn,1028937"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -11,7 +44,7 @@
       "opis": "Ministerstwo Spraw Wewnętrznych i Administracji rozpoczęło prace legislacyjne mające na celu prawidłowe wdrożenie unijnych przepisów. Nowe regulacje mają na celu dostosowanie polskiego prawa do wymogów Komisji Europejskiej.",
       "time": "Dzisiaj, 08:37",
       "timestamp": 1796369866.1407888,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/przelom-ws-ustawy-wdrazajacej-dyrektywe-policyjna-jest-ruch-mswia"
     },
     {
@@ -22,7 +55,7 @@
       "opis": "Sejm w Polsce odrzucił w pierwszym czytaniu obywatelski projekt reformy prawa łowieckiego. Oznacza to, że nie będzie m.in. obowiązkowych badań psychologicznych dla myśliwych.",
       "time": "Dzisiaj, 08:37",
       "timestamp": 1796369866.1407893,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/sejm-odrzucil-reforme-prawa-lowieckiego-co-zakladal-projekt-st9371564"
     },
     {
@@ -321,42 +354,53 @@
       "timestamp": 1796307665.3324962,
       "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/uwaga-na-dezinformacje-o-polakach-poleglych-na-ukrainie"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🎮",
-      "tytul": "[PL] Ostrożność w sprawdzaniu informacji",
-      "opis": "Przypomnij nastolatkom, że wiadomości w internecie bywają zmyślone, szczególnie gdy wywołują silne emocje. Uczul je, aby nie udostępniały dalej treści z niepewnych źródeł.",
-      "time": "Dzisiaj, 09:36",
-      "timestamp": 1796286999.979944,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "🌐",
-      "tytul": "[PL] System zarządzania treścią Drupal",
-      "opis": "W popularnym oprogramowaniu stron internetowych Drupal wykryto krytyczną lukę wykorzystywaną przez hakerów. Administratorzy stron muszą natychmiast zaktualizować system do bezpiecznej wersji.",
-      "time": "Dzisiaj, 09:36",
-      "timestamp": 1796286999.9799514,
-      "is_new": false,
-      "link": "https://sekurak.pl/podatnosc-w-drupal-aktywnie-wykorzystywana-w-pewnych-warunkach-mozna-przejac-strone/"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Awarie ciepłownicze i energetyczne w Warszawie",
-      "opis": "W Warszawie doszło do awarii ciepłowniczej oraz zerwania sieci trakcyjnej, co pozbawiło ogrzewania ponad sto budynków. Służby miejskie pracują nad jak najszybszym usunięciem usterek i przywróceniem dostaw ciepła.",
-      "time": "Dzisiaj, 09:36",
-      "timestamp": 1796286999.9799523,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/warszawa/news-ponad-sto-budynkow-w-warszawie-bez-ogrzewania-to-bedzie-trud,nIdn,1028667"
     }
   ],
   "DE": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Erwachsene",
+      "ikona": "🚨",
+      "tytul": "[PL] Betrugswelle durch falsche Promi-Versprechen",
+      "opis": "Überweisen Sie niemals Geld an Unbekannte, die im Internet Treffen mit berühmten Persönlichkeiten oder große Gewinne versprechen. Überprüfen Sie solche Kontakte stets kritisch und geben Sie keine persönlichen Finanzdaten preis.",
+      "time": "Heute, 10:17",
+      "timestamp": 1796375934.3398669,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Handeln am ersten Adventssonntag in Polen",
+      "opis": "In Polen bringt der Dezember drei geplante Sonntage mit geöffneten Geschäften vor den Weihnachtsfeiertagen mit sich. Die erste Gelegenheit dazu bietet sich am kommenden Sonntag.",
+      "time": "Heute, 10:17",
+      "timestamp": 1796375934.3398736,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/handel/niedziele-handlowe-w-grudniu-w-2026-roku-juz-tylko-trzy-terminy-st9371560?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "Marktlage",
+      "opis": "Es liegen derzeit keine außergewöhnlichen Meldungen zu bedeutenden Marktbewegungen oder Zinsentscheidungen vor. Die Märkte bewegen sich im üblichen Rahmen.",
+      "time": "Heute, 10:17",
+      "timestamp": 1796375934.339874,
+      "is_new": true,
+      "link": "https://www.boerse.de"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "Manipulation bei politischen Themen",
+      "opis": "Sowohl bei der Debatte um die Pegasus-Software als auch bei der Darstellung von Gesetzgebungsverfahren werden derzeit vermehrt manipulative Inhalte verbreitet. Prüfen Sie politische Behauptungen stets auf ihre Faktenbasis.",
+      "time": "Heute, 10:17",
+      "timestamp": 1796375934.3398767,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/polska/wasik-przekazuje-troche-prawdziwych-informacji-o-pegasusie-raczej-sporo-manipulacji-st9367922"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -365,7 +409,7 @@
       "opis": "Die polnische Polizei hat ein kriminelles Duo festgenommen, das für Sprengstoffanschläge auf Geldautomaten verantwortlich war. Achten Sie bei der Nutzung von Geldautomaten auf Auffälligkeiten am Gerät.",
       "time": "Heute, 08:37",
       "timestamp": 1796369874.0821588,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/regiony/wroclaw/news-eksplozje-bankomatow-na-dolnym-slasku-policja-rozbila-grozny,nIdn,1028936"
     },
     {
@@ -376,7 +420,7 @@
       "opis": "Das polnische Innenministerium hat offizielle Gesetzgebungsarbeiten zur korrekten Umsetzung von EU-Vorgaben im Polizeibereich eingeleitet. Das Vorhaben durchläuft demnächst die interministerielle Abstimmung.",
       "time": "Heute, 08:37",
       "timestamp": 1796369874.0821636,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/przelom-ws-ustawy-wdrazajacej-dyrektywe-policyjna-jest-ruch-mswia"
     },
     {
@@ -387,7 +431,7 @@
       "opis": "Das russische Justizministerium hat die Liste von Informationen erweitert, deren Beschaffung durch ausländische Quellen als staatsfeindlich eingestuft wird. Personen mit Kontakten nach Russland sollten bei der digitalen Kommunikation besonders vorsichtig sein.",
       "time": "Heute, 08:37",
       "timestamp": 1796369874.0821643,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-03/rozrost-lewiatana-nowe-uprawnienia-federalnej-sluzby-bezpeczenstwa"
     },
     {
@@ -398,7 +442,7 @@
       "opis": "Führende Technologieunternehmen und Behörden drängen auf schnellere Sicherheitsanpassungen wegen fortschrittlicher Angriffsrisiken durch künstliche Intelligenz. Für Bürger besteht aktuell keine akute Gefahr, da grundlegende Verschlüsselungen weiterhin standhalten.",
       "time": "Heute, 08:37",
       "timestamp": 1796369874.0821662,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/technologie/glosny-apel-o-pilne-przejscie-na-kryptografie-postkwantowa-eksperci-wskazali-powod"
     },
     {
@@ -675,72 +719,6 @@
       "timestamp": 1796307689.132537,
       "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/uwaga-na-dezinformacje-o-polakach-poleglych-na-ukraine"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "📌",
-      "tytul": "[PL] Farmy trolli w sieci",
-      "opis": "Wprowadzone zostały zmasowane działania farm trolli generujących setki komentarzy dziennie. Należy zachować szczególną ostrożność wobec skrajnych opinii w internecie.",
-      "time": "Heute, 09:36",
-      "timestamp": 1796287007.7503257,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-180-memow-lub-400-komentarzy-dziennie-na-pracownika-tak-dzia,nIdn,1028461"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Razzia gegen illegale Filmportale",
-      "opis": "Das Zentrale Büro zur Bekämpfung der Cyberkriminalität in Polen hat elf Personen festgenommen, die im Verdacht stehen, urheberrechtlich geschützte Filme und Serien illegal im Internet verbreitet zu haben. Aktuelle Lebensmittelwarnungen für Deutschland, Hessen oder Polen liegen im Berichtszeitraum nicht vor.",
-      "time": "Heute, 09:36",
-      "timestamp": 1796287007.7503285,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/cbzc-uderzylo-w-piractwo-filmowe-seria-zatrzyman-w-calym-kraju"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "📌",
-      "tytul": "[PL] Awaria ciepłownicza i pogodowe ostrzeżenia",
-      "opis": "W Warszawie doszło do poważnej awarii ciepłowniczej na Bielanach oraz zerwania sieci trakcyjnej. Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenia przed marznącymi opadami i śliskością dróg.",
-      "time": "Heute, 09:36",
-      "timestamp": 1796287007.7503293,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/warszawa/news-awaria-cieplownicza-na-warszawskich-bielanach-kiedy-wroci-og,nIdn,1028753"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Geplante Reformen bei Kryptowährungen und Jugendschutz",
-      "opis": "Im polnischen Parlament wurde ein Gesetzentwurf zur Einsetzung einer speziellen Kommission zur Kontrolle des Kryptowährungsmarktes eingebracht, um die Sicherheit von Anlegergeldern zu erhöhen. Gleichzeitig beraten Parlamentsausschüsse über neue gesetzliche Vorgaben zum effektiven Schutz von Minderjährigen vor pornografischen Inhalten im Internet.",
-      "time": "Heute, 09:36",
-      "timestamp": 1796287007.7503302,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/rynek-kryptowalut-pod-szczegolnym-nadzorem-poslowie-pis-chca-powolania-nowego-organu"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "📌",
-      "tytul": "[PL] Zmiany w kodach PKD i fotowoltaika",
-      "opis": "W Polsce zbliżają się obowiązkowe aktualizacje kodów PKD dla firm oraz nowe przepisy podatkowe i techniczne dla właścicieli paneli fotowoltaicznych od 2027 roku. Warto sprawdzić wymagane urzędowe terminy, aby uniknąć problemów prawnych.",
-      "time": "Heute, 09:36",
-      "timestamp": 1796287007.7503307,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-zmiany-w-pkd-nie-zaktualizujesz-kodow-twoja-firma-moze-wypas,nIdn,1028774"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📌",
-      "tytul": "[PL] Rosyjska dezinformacja w obiegu",
-      "opis": "Wiceminister wskazał na obecność narracji powielających schematy rosyjskiej dezinformacji w polskiej przestrzeni publicznej. Warto weryfikować informacje w wiarygodnych źródłach przed ich dalszym przekazaniem.",
-      "time": "Heute, 09:36",
-      "timestamp": 1796287007.7503343,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/rozmowy/rozmowa-o-7/news-kalka-z-rosyjskiej-dezinformacji-wiceminister-wskazuje-polsk,nIdn,1028669"
     }
   ]
 }
