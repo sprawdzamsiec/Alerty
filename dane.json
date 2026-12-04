@@ -1,8 +1,19 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 22:57",
-  "next_update": "~23:10",
+  "updated_at": "04.12.2026, 23:59",
+  "next_update": "~00:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Rosyjski samolot nad Bałtykiem",
+      "opis": "Nad wodami Bałtyku przechwycono rosyjski samolot zwiadowczy Ił-20, co jest standardowym elementem testowania czujności sojuszników przez Rosję. Sytuacja była pod stałą kontrolą polskich i NATO-wskich sił powietrznych.",
+      "time": "Dzisiaj, 23:59",
+      "timestamp": 1796425215.0890334,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-il-20-przechwycony-nad-baltykiem-rosja-testuje,nIdn,1028920"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -11,7 +22,7 @@
       "opis": "W Wielkiej Brytanii zapowiedziano wprowadzenie bezwzględnego zakazu płacenia okupów przez sektor publiczny podczas ataków ransomware. Nowe prawo ma drastycznie ograniczyć opłacalność cyberprzestępczości.",
       "time": "Dzisiaj, 22:57",
       "timestamp": 1796421487.899435,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/brytyjski-sektor-publiczny-otrzyma-zakaz-placenia-okupow-cyberprzestepcom"
     },
     {
@@ -22,7 +33,7 @@
       "opis": "W ostatnim losowaniu Eurojackpot w Polsce padła wygrana drugiego stopnia. Kumulacja na główną wygraną wzrosła do 100 milionów złotych.",
       "time": "Dzisiaj, 22:57",
       "timestamp": 1796421487.8994358,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/eurojackpot-wyniki-losowania-z-4-grudnia-2026-roku-padla-glowna-wygrana-jakie-liczby-wylosowano-st9373288"
     },
     {
@@ -33,7 +44,7 @@
       "opis": "Alert RCB dla wschodnich powiatów województwa lubelskiego został odwołany po krótkim czasie. Wojsko Polskie potwierdziło, że zagrożenie atakiem z powietrza ustało.",
       "time": "Dzisiaj, 22:57",
       "timestamp": 1796421487.8994362,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-lubelskiego-st9373295"
     },
     {
@@ -376,72 +387,6 @@
       "timestamp": 1796342082.7477617,
       "is_new": false,
       "link": "https://tvn24.pl/polska/sejm-zdecydowal-w-sprawie-dwukadencyjnosci-w-samorzadach-st9371199"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "📱",
-      "tytul": "[PL/DE] Oszustwa na portalach społecznościowych",
-      "opis": "Komisja Europejska ostrzega, że Facebook i Instagram nie chronią skutecznie przed oszukańczymi reklamami. Uczul dzieci, aby nigdy nie klikały w podejrzane oferty w mediach społecznościowych i nie podawały tam danych kart.",
-      "time": "Dzisiaj, 22:58",
-      "timestamp": 1796335146.883063,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "🖥️",
-      "tytul": "[DE] Podatności w TeamViewer",
-      "opis": "W popularnym programie do zdalnego pulpitu TeamViewer wykryto luki umożliwiające przejęcie kontroli nad komputerem. Pobierz najnowszą wersję aplikacji, aby załatać te błędy.",
-      "time": "Dzisiaj, 22:58",
-      "timestamp": 1796335146.8830683,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4982"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Cyberatak na oczyszczalnię ścieków",
-      "opis": "Prorosyjska grupa przeprowadziła atak na oczyszczalnię w Wojkowicach, zmieniając parametry pracy urządzeń. Służby potwierdziły incydent i prowadzą działania zabezpieczające infrastrukturę krytyczną.",
-      "time": "Dzisiaj, 22:58",
-      "timestamp": 1796335146.8830693,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-prorosyjskiej-grupy-na-polska-oczyszczalnie-sciekow-policja-potwierdza"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "💧",
-      "tytul": "[PL] Poważna awaria wodociągowa w Łodzi",
-      "opis": "W Łodzi doszło do awarii wodociągu, która spowodowała zalanie ulic i brak wody dla części mieszkańców. Usunięcie usterki zaplanowano do godzin nocnych.",
-      "time": "Dzisiaj, 22:58",
-      "timestamp": 1796335146.88307,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL] Transformacja cyfrowa Banku Pekao",
-      "opis": "Bank Pekao ogłosił gruntowną przebudowę swojej aplikacji mobilnej PeoPay, dążąc do poprawy jakości obsługi cyfrowej. Zmiany mają na celu wprowadzenie nowego standardu w bankowości mobilnej.",
-      "time": "Dzisiaj, 22:58",
-      "timestamp": 1796335146.8830771,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/strefa-pekao-sa/bank-pekao-oglasza-najwieksza-transformacje-w-swojej-historii"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[PL] Manipulacje wokół Pegasusa",
-      "opis": "W przestrzeni publicznej pojawiają się wpisy polityków zawierające liczne manipulacje dotyczące systemu Pegasus. Weryfikuj informacje w niezależnych źródłach, aby nie ulegać jednostronnym przekazom.",
-      "time": "Dzisiaj, 22:58",
-      "timestamp": 1796335146.8830798,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/polska/wasik-przekazuje-troche-prawdziwych-informacji-o-pegasusie-raczej-sporo-manipulacji-st9367922"
     }
   ],
   "DE": [
@@ -453,7 +398,7 @@
       "opis": "Der polnische Wetterdienst warnt vor gefrierendem Regen und Glatteis auf den Straßen in weiten Teilen des Landes. Fahren Sie besonders vorsichtig und meiden Sie bei Glätte unnötige Autofahrten.",
       "time": "Heute, 22:57",
       "timestamp": 1796421514.491933,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/prognoza/grozna-gololedz-sa-nowe-alarmy-imgw-przed-opadami-powodujacymi-oblodzenie-st9362006"
     },
     {
@@ -464,7 +409,7 @@
       "opis": "Das polnische Parlament hat die Aufhebung der Begrenzung auf zwei Amtszeiten für lokale Selbstverwaltungsorgane beschlossen. Diese Änderung wirkt sich direkt auf zukünftige Kommunalwahlen in Polen aus.",
       "time": "Heute, 22:57",
       "timestamp": 1796421514.4919355,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-4-grudnia-2026-roku-st9371546"
     },
     {
@@ -475,7 +420,7 @@
       "opis": "Russische Streitkräfte haben die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen, wobei es zu Verletzten kam. Die Sicherheitslage an der polnisch-ukrainischen Grenze bleibt aufgrund der anhaltenden Kampfhandlungen angespannt.",
       "time": "Heute, 22:57",
       "timestamp": 1796421514.4919367,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-rosjanie-zaatakowali-kijow-rakietami-balistycznymi-sa-ranni-st9373326"
     },
     {
@@ -939,28 +884,6 @@
       "timestamp": 1796342088.5848422,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/niemcy-wezwaly-ambasadora-rosji-po-ataku-w-poblizu-ambasady-st9371268?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Potężne tąpnięcie na rynku kryptowalut",
-      "opis": "Auf dem Kryptomarkt kam es nach Sicherheitswarnungen zu massiven Kursrückgängen, die auch Bitcoin betrafen. Beobachten Sie Ihre Wallets und nutzen Sie ausschließlich gesicherte Plattformen.",
-      "time": "Heute, 22:58",
-      "timestamp": 1796335156.3795106,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/rynki/kryptowaluty-mocno-traca-po-ostrzezeniach-dotyczacych-ai-i-szyfrowania-st9371396?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Zmiany w programie 800 plus",
-      "opis": "Der Sejm hat wichtige administrative Erleichterungen im Rahmen des Familienprogramms 800 plus für Eltern verabschiedet. Anträge und Auszahlungen werden dadurch vereinfacht.",
-      "time": "Heute, 22:58",
-      "timestamp": 1796335156.3795145,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-sejm-przyjal-wazna-zmiane-w-800-plus-ulatwienie-dla-rodzicow,nIdn,1028889"
     }
   ]
 }
