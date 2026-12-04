@@ -1,8 +1,19 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 05:24",
-  "next_update": "~06:10",
+  "updated_at": "04.12.2026, 07:08",
+  "next_update": "~08:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL/NATO] Wzmocnienie wschodniej flanki",
+      "opis": "Szef MON oraz Sztab Generalny WP zwrócili się do NATO o wzmocnienie zdolności operacyjnych na wschodniej granicy Sojuszu. Działania te mają na celu zwiększenie bezpieczeństwa w obliczu trwającej sytuacji geopolitycznej.",
+      "time": "Dzisiaj, 07:08",
+      "timestamp": 1796364536.5610716,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/wladyslaw-kosiniak-kamysz-potwierdza-ze-general-wieslaw-kukula-wyslal-list-st9371493"
+    },
     {
       "cat": "market",
       "cat_label": "📈 Giełda i ETF",
@@ -321,20 +332,31 @@
       "timestamp": 1796286999.9799523,
       "is_new": false,
       "link": "https://www.rmf24.pl/regiony/warszawa/news-ponad-sto-budynkow-w-warszawie-bez-ogrzewania-to-bedzie-trud,nIdn,1028667"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🧥",
-      "tytul": "[PL] Zabezpieczenie przed silnym mrozem",
-      "opis": "Przypomnij dziecku o założeniu czapki, szalika i ciepłych rękawic w drodze do szkoły z powodu mroźnej pogody.",
-      "time": "Dzisiaj, 06:16",
-      "timestamp": 1796275001.4013178,
-      "is_new": false,
-      "link": ""
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🔒",
+      "tytul": "[DE] Kritische Sicherheitslücke in Gpg4win und GnuPG",
+      "opis": "Eine Schwachstelle in der Verschlüsselungsbibliothek GPGME kann in Deutschland zur Offenlegung sensibler Daten und zur Ausführung von Schadcode missbraucht werden. Installieren Sie zeitnah die bereitgestellten Software-Aktualisierungen für Ihre Verschlüsselungswerkzeuge.",
+      "time": "Heute, 07:08",
+      "timestamp": 1796364546.4773524,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4733"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Sejm zdecydował o zamrożeniu cen gazu",
+      "opis": "Parlament przyjął ustawę o zamrożeniu cen gazu ziemnego dla gospodarstw domowych w celu ochrony odbiorców przed drastycznymi podwyżkami. Rozwiązanie to ma wejść w życie zgodnie z przyjętym harmonogramem.",
+      "time": "Heute, 07:08",
+      "timestamp": 1796364546.4773574,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-sejm-zamraza-ceny-gazu-ziemnego,nIdn,1028887"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
@@ -343,7 +365,7 @@
       "opis": "Es gibt Berichte über Schwachstellen in Verschlüsselungssystemen, die den Kryptomarkt beeinflussen. Nutzer sollten sicherstellen, dass ihre Sicherheitssoftware auf dem neuesten Stand ist.",
       "time": "Heute, 05:24",
       "timestamp": 1796358360.3895123,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/rynki/kryptowaluty-mocno-traca-po-ostrzezeniach-dotyczacych-ai-i-szyfrowania-st9371396"
     },
     {
@@ -354,7 +376,7 @@
       "opis": "Ein schwerer Rohrbruch hat in Lodz zu Überschwemmungen und dem Ausfall der Wasserversorgung geführt. Betroffene Anwohner sollten sich auf längere Reparaturarbeiten einstellen.",
       "time": "Heute, 05:24",
       "timestamp": 1796358360.389514,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/lodz/lodz-awaria-wodociagu-dwie-ulice-zalane-mieszkancy-bez-wody-st9371332"
     },
     {
@@ -653,17 +675,6 @@
       "timestamp": 1796287007.7503343,
       "is_new": false,
       "link": "https://www.rmf24.pl/rozmowy/rozmowa-o-7/news-kalka-z-rosyjskiej-dezinformacji-wiceminister-wskazuje-polsk,nIdn,1028669"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[EU] Inkrafttreten neuer EU-Vorschriften für Künstliche Intelligenz",
-      "opis": "Ab dem 2. Dezember gelten europaweit strenge Verbote im Rahmen der neuen KI-Gesetzgebung. Diese untersagen unter anderem die Erstellung unerlaubter, intimer Deepfakes und den Umgang mit rechtswidrigem Material.",
-      "time": "Heute, 06:16",
-      "timestamp": 1796275008.4409058,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/nowe-zakazy-dotyczace-ai-zobacz-co-sie-zmienia-od-2-grudnia"
     }
   ]
 }
