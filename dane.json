@@ -1,8 +1,19 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 10:17",
-  "next_update": "~11:10",
+  "updated_at": "04.12.2026, 12:05",
+  "next_update": "~13:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] List polskich władz do NATO w sprawie obrony",
+      "opis": "Polska skierowała stanowczo sformułowany list do NATO dotyczący kwestii obrony powietrznej. Sytuacja na wschodniej flancze pozostaje pod stałym nadzorem wojskowym.",
+      "time": "Dzisiaj, 12:05",
+      "timestamp": 1796382396.7887335,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-polska-wyslala-stanowczo-sformulowany-list-do-nato-kosiniak-,nIdn,1028942"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +22,7 @@
       "opis": "W Polsce mieszkanka Kujaw straciła blisko 140 tysięcy złotych, przelewając oszustom pieniądze przez dwa lata w zamian za obietnicę spotkania ze znanym piosenkarzem. Nigdy nie przesyłaj pieniędzy ani nie podawaj danych osobom poznanym w internecie.",
       "time": "Dzisiaj, 10:17",
       "timestamp": 1796375910.137713,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/kujawsko-pomorskie/naklo-obiecywali-jej-spotkanie-ze-znanym-piosenkarzem-przelala-oszustom-140-tysiecy-zlotych-st9371684?source=rss"
     },
     {
@@ -22,7 +33,7 @@
       "opis": "W Polsce w Narodowym Instytucie Zdrowia Publicznego wykryto incydent związany z cyberbezpieczeństwem. Służby badają okoliczności zdarzenia, a minister cyfryzacji potwierdził oficjalne zgłoszenie.",
       "time": "Dzisiaj, 10:17",
       "timestamp": 1796375910.1377134,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/incydent-cyberbezpieczeństwa-w-narodowym-instytucie-zdrowia-publicznego-minister-cyfryzacji-krzysztof-gawkowski-zabral-glos-st9371663?source=rss"
     },
     {
@@ -33,7 +44,7 @@
       "opis": "W Polsce gwałtowna gołoledź doprowadziła do śmierci trzech osób, a ponad 100 zostało rannych w wyniku upadków na śliskich nawierzchniach. SOR-y w całym kraju notują ogromną liczbę pacjentów ze złamaniami.",
       "time": "Dzisiaj, 10:17",
       "timestamp": 1796375910.1377218,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-gololedz-zbiera-krwawe-zniwo-trzy-osoby-nie-zyja-ponad-100-r,nIdn,1028937"
     },
     {
@@ -358,6 +369,28 @@
   ],
   "DE": [
     {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[PL] Polnische Notenbank strebt nach Goldreserven",
+      "opis": "Die polnische Nationalbank hat offiziell das Ziel ausgegeben, ihre Goldreserven massiv aufzustocken. Diese strategische Entscheidung hat vorerst keine direkten Auswirkungen auf private Kleinanleger.",
+      "time": "Heute, 12:05",
+      "timestamp": 1796382438.3015893,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/ekonomia/news-tysiac-ton-zlota-prezes-nbp-wskazal-cel,nIdn,1028871"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Europäische KI-Initiative",
+      "opis": "Sieben europäische Länder, darunter Polen, starten eine gemeinsame Initiative zur Forschung an Künstlicher Intelligenz. Ziel ist die Stärkung der technologischen Unabhängigkeit Europas.",
+      "time": "Heute, 12:05",
+      "timestamp": 1796382438.3015897,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/europa-laczy-sily-w-wyscigu-o-ai-polska-wsrod-inicjatorow"
+    },
+    {
       "cat": "advice",
       "cat_label": "👨‍💼 Erwachsene",
       "ikona": "🚨",
@@ -365,7 +398,7 @@
       "opis": "Überweisen Sie niemals Geld an Unbekannte, die im Internet Treffen mit berühmten Persönlichkeiten oder große Gewinne versprechen. Überprüfen Sie solche Kontakte stets kritisch und geben Sie keine persönlichen Finanzdaten preis.",
       "time": "Heute, 10:17",
       "timestamp": 1796375934.3398669,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -376,7 +409,7 @@
       "opis": "In Polen bringt der Dezember drei geplante Sonntage mit geöffneten Geschäften vor den Weihnachtsfeiertagen mit sich. Die erste Gelegenheit dazu bietet sich am kommenden Sonntag.",
       "time": "Heute, 10:17",
       "timestamp": 1796375934.3398736,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/handel/niedziele-handlowe-w-grudniu-w-2026-roku-juz-tylko-trzy-terminy-st9371560?source=rss"
     },
     {
@@ -387,7 +420,7 @@
       "opis": "Es liegen derzeit keine außergewöhnlichen Meldungen zu bedeutenden Marktbewegungen oder Zinsentscheidungen vor. Die Märkte bewegen sich im üblichen Rahmen.",
       "time": "Heute, 10:17",
       "timestamp": 1796375934.339874,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.boerse.de"
     },
     {
@@ -398,7 +431,7 @@
       "opis": "Sowohl bei der Debatte um die Pegasus-Software als auch bei der Darstellung von Gesetzgebungsverfahren werden derzeit vermehrt manipulative Inhalte verbreitet. Prüfen Sie politische Behauptungen stets auf ihre Faktenbasis.",
       "time": "Heute, 10:17",
       "timestamp": 1796375934.3398767,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/polska/wasik-przekazuje-troche-prawdziwych-informacji-o-pegasusie-raczej-sporo-manipulacji-st9367922"
     },
     {
