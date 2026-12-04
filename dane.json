@@ -1,8 +1,41 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 15:26",
-  "next_update": "~16:10",
+  "updated_at": "04.12.2026, 17:10",
+  "next_update": "~18:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "🏨",
+      "tytul": "[PL] Ostrzeżenie przed lekami bez recepty",
+      "opis": "Ministerstwo Zdrowia planuje wprowadzenie limitów sprzedaży niektórych leków bez recepty, aby ograniczyć ryzyko przedawkowania, zwłaszcza paracetamolu. Przed zakupem zawsze sprawdzaj dawkowanie i skonsultuj się z farmaceutą, aby uniknąć poważnych zatruć.",
+      "time": "Dzisiaj, 17:10",
+      "timestamp": 1796400971.9681304,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🛡️",
+      "tytul": "[PL] Podatność w programie proCertum SmartSign",
+      "opis": "W polskim oprogramowaniu do podpisu elektronicznego wykryto lukę bezpieczeństwa. Użytkownicy powinni sprawdzić dostępność aktualizacji producenta i wstrzymać się z używaniem programu do czasu jej instalacji.",
+      "time": "Dzisiaj, 17:10",
+      "timestamp": 1796400971.9681425,
+      "is_new": true,
+      "link": "https://cert.pl/posts/2026/12/CVE-2026-113585/"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Podwyżki dla operatorów numeru 112",
+      "opis": "Sejm przyjął poprawkę zakładającą 15-procentową waloryzację pensji oraz dodatki za pracę w nocy i święta dla operatorów numeru alarmowego 112. Zmiana ma na celu poprawę warunków pracy osób odpowiedzialnych za przyjmowanie zgłoszeń ratunkowych.",
+      "time": "Dzisiaj, 17:10",
+      "timestamp": 1796400971.9681451,
+      "is_new": true,
+      "link": "https://tvn24.pl/zdrowie/operatorzy-112-dostana-podwyzki-sejm-przyjal-poprawke-st9372305"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +44,7 @@
       "opis": "Narodowy Instytut Zdrowia Publicznego PZH padł ofiarą ataku hakerskiego na infrastrukturę teleinformatyczną. Zachowaj ostrożność w kontaktach z tą instytucją i monitoruj komunikaty o ewentualnym wycieku danych osobowych.",
       "time": "Dzisiaj, 15:26",
       "timestamp": 1796394477.6663992,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +55,7 @@
       "opis": "W Polsce trwają prace nad regulacją pracy kurierów i kierowców mobilnych, więc warto śledzić nowe przepisy pod kątem własnych umów z platformami.",
       "time": "Dzisiaj, 15:26",
       "timestamp": 1796394477.6664,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +66,7 @@
       "opis": "W Rosji doszło do śmiertelnego incydentu produkcyjnego na terenie Federalnego Centrum Jądrowego w Sarowie. Państwowa Agencja Atomistyki potwierdza, że w Polsce i całej Unii Europejskiej poziom promieniowania jest w normie.",
       "time": "Dzisiaj, 15:26",
       "timestamp": 1796394477.666407,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/rosja-powazny-incydent-w-centrum-badan-jadrowych-w-sarowie-nie-zyje-pieciu-pracownikow-st9371812?source=rss"
     },
     {
@@ -44,7 +77,7 @@
       "opis": "W Stanach Zjednoczonych odnotowano niespodziewany spadek liczby miejsc pracy w sektorze pozarolniczym o sześć tysięcy etatów w listopadzie. Słabsze dane z rynku pracy mogą wpływać na wyceny aktywów oraz oczekiwania co do stóp procentowych na globalnych giełdach.",
       "time": "Dzisiaj, 15:26",
       "timestamp": 1796394477.6664097,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/rynek-pracy-w-usa-w-listopadzie-2026-r-ile-etatow-przybylo-i-jaka-byla-stopa-bezrobocia-st9372664?source=rss"
     },
     {
@@ -55,7 +88,7 @@
       "opis": "W sieci krąży nieprawdziwa informacja, jakoby Polska przekazywała zapasy gazu Ukrainie za darmo, co ma rzekomo wpływać na ceny dla Polaków. Jest to manipulacja mająca na celu wywołanie niepokoju społecznego.",
       "time": "Dzisiaj, 15:26",
       "timestamp": 1796394477.6664152,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/polska/gaz-z-polski-na-ukraine-gdzie-tu-manipulacja-st9370085?source=rss"
     },
     {
@@ -66,7 +99,7 @@
       "opis": "W Unii Europejskiej ujawniono sfałszowane materiały prezentujące rzekome rozmowy dyplomatyczne przywódców Francji oraz Wielkiej Brytanii w sprawie wojny. Europejskie instytucje oficjalnie sprostowały doniesienia i ostrzegają przed rosyjskimi prowokacjami informacyjnymi.",
       "time": "Dzisiaj, 15:26",
       "timestamp": 1796394477.6664157,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391?source=rss"
     },
     {
@@ -381,13 +414,68 @@
   "DE": [
     {
       "cat": "advice",
+      "cat_label": "🧒 Kinder & Jugendliche",
+      "ikona": "🎮",
+      "tytul": "[DE] Video-Player am PC aktualisieren",
+      "opis": "Bitten Sie Ihre Eltern, den VLC Media Player auf Ihrem Computer in Deutschland auf den neuesten Stand zu bringen.",
+      "time": "Heute, 17:10",
+      "timestamp": 1796401102.8483613,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Warnung vor Medikamenten-Fehlgebrauch",
+      "opis": "Das polnische Gesundheitsministerium plant Verkaufsbeschränkungen für bestimmte rezeptfreie Medikamente, um Missbrauch zu verhindern. Achten Sie bei der Einnahme von Schmerzmitteln wie Paracetamol strikt auf die Dosierung, da Überdosierungen lebensgefährlich sind.",
+      "time": "Heute, 17:10",
+      "timestamp": 1796401102.848365,
+      "is_new": true,
+      "link": "https://tvn24.pl/zdrowie/czy-leki-bez-recepty-sa-bezpieczne-toksykolog-ostrzega-przed-skutkami-przedawkowania-paracetamolu-st9372661"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Neue EU-Zölle auf Importe aus China",
+      "opis": "Die Europäische Kommission hat Ausgleichszölle auf den Import von Thermopapier aus China für die nächsten fünf Jahre verhängt. Diese Maßnahme zielt auf den Schutz des europäischen Marktes vor unfairen Handelspraktiken ab.",
+      "time": "Heute, 17:10",
+      "timestamp": 1796401102.8483672,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/handel/komisja-europejska-naklada-cla-wyrownawcze-na-import-papieru-termicznego-z-chin-st9372827"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[EU] Falschmeldung über britisch-französisches Geheimgespräch",
+      "opis": "In Europa verbreiten gezielte Desinformationskampagnen ein gefälschtes Gesprächsprotokoll zwischen der britischen und französischen Führung zur Ukraine. Das angebliche Dokument ist frei erfunden und dient der geopolitischen Manipulation.",
+      "time": "Heute, 17:10",
+      "timestamp": 1796401102.8483734,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/swiat/rosyjska-kampania-wokol-rozmowy-ktorej-nie-bylo-pytanie-po-co-st9371842?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[PL] Falschnachricht zu kostenlosen Gaslieferungen an die Ukraine",
+      "opis": "In Polen kursieren Falschmeldungen, wonach das Land kostenlose Gasreserven an die Ukraine abgeben würde. Diese Behauptung ist unbegründet und zielt darauf ab, gesellschaftlichen Unmut über Energiepreise zu erzeugen.",
+      "time": "Heute, 17:10",
+      "timestamp": 1796401102.8483741,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/polska/gaz-z-polski-na-ukraine-gdzie-tu-manipulacja-st9370085?source=rss"
+    },
+    {
+      "cat": "advice",
       "cat_label": "👨‍💼 Erwachsene",
       "ikona": "🏥",
       "tytul": "[PL] Cyberangriff auf das Nationale Institut für öffentliche Gesundheit",
       "opis": "Das Institut wurde Ziel eines Cyberangriffs, bei dem Sicherheitsmaßnahmen ausgelöst wurden. Ändern Sie vorsorglich Passwörter für Dienste, bei denen Sie mit dem Institut in Verbindung stehen.",
       "time": "Heute, 15:26",
       "timestamp": 1796394525.8065152,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -398,7 +486,7 @@
       "opis": "Es wurden mehrere Schwachstellen im Linux-Kernel sowie in verbreiteten Programmen wie Python und VLC entdeckt. Führen Sie zeitnah alle verfügbaren System- und Software-Updates auf Ihren Geräten durch.",
       "time": "Heute, 15:26",
       "timestamp": 1796394525.8065176,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory"
     },
     {
@@ -409,7 +497,7 @@
       "opis": "Die polnische Regierung plant neue Vorschriften für die Arbeit über Internetplattformen, die Kuriere und Fahrer betreffen. Arbeitgeberverbände fordern derzeit eine Überarbeitung der unklaren Regelungen.",
       "time": "Heute, 15:26",
       "timestamp": 1796394525.8065205,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/nowe-przepisy-dla-kurierow-i-kierowcow-pracodawcy-apeluja-do-rzadu-st9372277"
     },
     {
@@ -420,7 +508,7 @@
       "opis": "Im November sank die Beschäftigung im US-Nichtlandwirtschaftssektor entgegen der Prognosen um 6.000 Stellen. Die Arbeitslosenquote verharrte stabil bei vier Prozent.",
       "time": "Heute, 15:26",
       "timestamp": 1796394525.806522,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/rynek-pracy-w-usa-w-listopadzie-2026-r-ile-etatow-przybylo-i-jaka-byla-stopa-bezrobocia-st9372664"
     },
     {
@@ -431,7 +519,7 @@
       "opis": "Polnische Kampfjets haben ein russisches Aufklärungsflugzeug nahe der polnischen Grenze abgefangen. Es kam zu keiner Verletzung des polnischen Luftraums.",
       "time": "Heute, 15:26",
       "timestamp": 1796394525.806523,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/rosyjski-samolot-przechwycony-nad-baltykiem-40-kilometrow-od-jaroslawca-st9372417"
     },
     {
@@ -442,7 +530,7 @@
       "opis": "Russische Medien verbreiten gefälschte Transkripte von Gesprächen zwischen europäischen Staatschefs. Diese Dokumente wurden von den betroffenen Regierungen offiziell als Fälschungen entlarvt.",
       "time": "Heute, 15:26",
       "timestamp": 1796394525.8065243,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391"
     },
     {
