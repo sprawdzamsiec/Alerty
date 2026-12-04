@@ -1,8 +1,30 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 12:05",
-  "next_update": "~13:10",
+  "updated_at": "04.12.2026, 13:12",
+  "next_update": "~14:10",
   "PL": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Sejm uchwalił ustawę budżetową na 2027 rok",
+      "opis": "Polski parlament przyjął budżet państwa na kolejny rok, uwzględniając rekordowe środki na obronność i bezpieczeństwo publiczne. Wprowadzono również dodatkowe fundusze na rozwój cyfryzacji i sztucznej inteligencji.",
+      "time": "Dzisiaj, 13:12",
+      "timestamp": 1796386367.5508385,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/biznes-i-finanse/sejm-uchwalil-budzet-na-2027-rok-miliony-na-wynagrodzenia-w-ministerstwie-cyfryzacji-i-komisji-ai"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Zmiany w ustawie refundacyjnej i przepisach lekowych",
+      "opis": "Sejm przyjął nowelizację ustawy o refundacji leków, która wprowadza obniżki cen wybranych preparatów oraz lepszą ochronę danych pacjentów w aptekach. Ustawa czeka obecnie na podpis prezydenta.",
+      "time": "Dzisiaj, 13:12",
+      "timestamp": 1796386367.5508392,
+      "is_new": true,
+      "link": "https://tvn24.pl/zdrowie/ustawa-refundacyjna-trafi-do-karola-nawrockiego-co-zmienia-i-kiedy-wejdzie-w-zycie-st9371933"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Granice i bezpieczeństwo",
@@ -11,7 +33,7 @@
       "opis": "Polska skierowała stanowczo sformułowany list do NATO dotyczący kwestii obrony powietrznej. Sytuacja na wschodniej flancze pozostaje pod stałym nadzorem wojskowym.",
       "time": "Dzisiaj, 12:05",
       "timestamp": 1796382396.7887335,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-polska-wyslala-stanowczo-sformulowany-list-do-nato-kosiniak-,nIdn,1028942"
     },
     {
@@ -369,6 +391,28 @@
   ],
   "DE": [
     {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "📌",
+      "tytul": "[PL] Polnisches Parlament verabschiedet Staatshaushalt",
+      "opis": "Das polnische Parlament hat das Haushaltsgesetz verabschiedet, welches unter anderem erhöhte Ausgaben für Digitalisierung und öffentliche Sicherheit vorsieht. Die Regelungen dienen der staatlichen Planung und erfordern kein direktes Handeln von Privatpersonen.",
+      "time": "Heute, 13:12",
+      "timestamp": 1796386377.7944453,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/biznes-i-finanse/sejm-uchwalil-budzet-na-2027-rok-miliony-na-wynagrodzenia-w-ministerstwie-cyfryzacji-i-komisji-ai"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Bitcoin setzt Talfahrt fort und bricht deutlich ein",
+      "opis": "Der Kurs von Bitcoin fiel stark ab, nachdem strengere Sicherheitsanforderungen von US-Technologiekonzernen gefordert wurden. Anleger reduzieren angesichts des veränderten Marktumfelds risikoreichere Investments.",
+      "time": "Heute, 13:12",
+      "timestamp": 1796386377.794446,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/rynki/bitcoin-kontynuuje-spadki-inwestorzy-ograniczaja-ryzyko-st9371911?source=rss"
+    },
+    {
       "cat": "market",
       "cat_label": "📈 Börse & ETFs",
       "ikona": "📈",
@@ -376,7 +420,7 @@
       "opis": "Die polnische Nationalbank hat offiziell das Ziel ausgegeben, ihre Goldreserven massiv aufzustocken. Diese strategische Entscheidung hat vorerst keine direkten Auswirkungen auf private Kleinanleger.",
       "time": "Heute, 12:05",
       "timestamp": 1796382438.3015893,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/ekonomia/news-tysiac-ton-zlota-prezes-nbp-wskazal-cel,nIdn,1028871"
     },
     {
@@ -387,7 +431,7 @@
       "opis": "Sieben europäische Länder, darunter Polen, starten eine gemeinsame Initiative zur Forschung an Künstlicher Intelligenz. Ziel ist die Stärkung der technologischen Unabhängigkeit Europas.",
       "time": "Heute, 12:05",
       "timestamp": 1796382438.3015897,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/europa-laczy-sily-w-wyscigu-o-ai-polska-wsrod-inicjatorow"
     },
     {
