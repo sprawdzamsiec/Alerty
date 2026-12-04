@@ -1,8 +1,19 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 00:53",
-  "next_update": "~01:10",
+  "updated_at": "04.12.2026, 03:22",
+  "next_update": "~04:10",
   "PL": [
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[UE] Wyraźne spadki na globalnym rynku kryptowalut",
+      "opis": "Na rynku kryptowalut doszło do silnych spadków po nowych ostrzeżeniach dotyczących systemów szyfrowania i sztucznej inteligencji. Bitcoin oraz inne główne aktywa cyfrowe zanotowały znaczną przecenę.",
+      "time": "Dzisiaj, 03:22",
+      "timestamp": 1796351007.976479,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/rynki/kryptowaluty-mocno-traca-po-ostrzezeniach-dotyczacych-ai-i-szyfrowania-st9371396?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +22,7 @@
       "opis": "W większości kraju obowiązują ostrzeżenia przed marznącymi opadami i śliskimi drogami. Zachowaj szczególną ostrożność podczas poruszania się pieszo i autem, unikając gwałtownych ruchów.",
       "time": "Dzisiaj, 00:53",
       "timestamp": 1796342082.7477508,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +33,7 @@
       "opis": "Uczul dzieci, aby podczas spacerów unikały zamarzniętych kałuż i nie biegały po śliskich nawierzchniach. W razie upadku warto wiedzieć, jak bezpiecznie podeprzeć się rękami, by uniknąć poważnych urazów.",
       "time": "Dzisiaj, 00:53",
       "timestamp": 1796342082.7477527,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +44,7 @@
       "opis": "Sejm przyjął ustawę znoszącą ograniczenie dwukadencyjności dla wójtów, burmistrzów i prezydentów miast. Przepisy te zmieniają dotychczasowe zasady sprawowania władzy samorządowej.",
       "time": "Dzisiaj, 00:53",
       "timestamp": 1796342082.7477617,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/sejm-zdecydowal-w-sprawie-dwukadencyjnosci-w-samorzadach-st9371199"
     },
     {
@@ -347,6 +358,50 @@
   ],
   "DE": [
     {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "📌",
+      "tytul": "[PL/EU] Hunderttausende Zahlungskartendaten im Internet aufgetaucht",
+      "opis": "Auf einem Server von Cyberkriminellen wurden Datensätze von über 700.000 Kreditkarten gefunden, darunter auch von polnischen Staatsbürgern. Prüfen Sie Ihre Bankkontoauszüge regelmäßig auf unautorisierte Abbuchungen und sperren Sie gefährdete Karten.",
+      "time": "Heute, 03:22",
+      "timestamp": 1796351019.9648752,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/setki-tysiecy-numerow-kart-platniczych-w-sieci-sprawa-dotyczy-tez-polakow"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Zniesienie dwukadencyjności wójtów i burmistrzów",
+      "opis": "Der Sejm hat eine Gesetzesänderung verabschiedet, die die Beschränkung auf zwei Amtszeiten für Gemeindevorsteher und Bürgermeister aufhebt. Die Regelung tritt nach Unterzeichnung durch den Präsidenten in Kraft.",
+      "time": "Heute, 03:22",
+      "timestamp": 1796351019.9648824,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/sejm-zdecydowal-w-sprawie-dwukadencyjnosci-w-samorzadach-st9371199?source=rss"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📌",
+      "tytul": "[EU] Stabile Entwicklung an den europäischen Leitbörsen",
+      "opis": "Die wichtigsten Indizes wie DAX und S&P 500 verzeichnen im Zuge stabiler Zinsaussichten einen ruhigen Handelsverlauf. Es gibt keine aussergewöhnlichen Marktbewegungen, die unmittelbares Handeln erfordern.",
+      "time": "Heute, 03:22",
+      "timestamp": 1796351019.9648829,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📌",
+      "tytul": "[PL] Gefälschte Berichte über angebliche Verluste im Ausland",
+      "opis": "Im Internet kursieren gezielte Falschinformationen und erfundene Opferzahlen bezüglich polnischer Staatsbürger in bewaffneten Konflikten. Ignorieren Sie ungeprüfte Meldungen aus unseriösen Quellen und nutzen Sie etablierte Nachrichtenportale zur Verifikation.",
+      "time": "Heute, 03:22",
+      "timestamp": 1796351019.964885,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/uwaga-na-dezinformacje-o-polakach-poleglych-na-ukrainie"
+    },
+    {
       "cat": "other",
       "cat_label": "📡 Sicherheitslage Grenzen",
       "ikona": "🛡️",
@@ -354,7 +409,7 @@
       "opis": "Rosyjski atak w Kijowie uszkodził budynek w pobliżu niemieckiej ambasady, co wywołało dyplomatyczną reakcję Berlina. Sytuacja na zewnętrznych granicach NATO pozostaje pod stałą obserwacją sił sojuszniczych.",
       "time": "Heute, 00:53",
       "timestamp": 1796342088.5848422,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/niemcy-wezwaly-ambasadora-rosji-po-ataku-w-poblizu-ambasady-st9371268?source=rss"
     },
     {
@@ -620,28 +675,6 @@
       "timestamp": 1796264877.2174475,
       "is_new": false,
       "link": "https://sekurak.pl/przejete-konto-github-pracownika-1password-atakujacy-wykradl-czesc-danych-uzytkownikow/"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "🪟",
-      "tytul": "[DE] Kritische Updates für Microsoft Windows",
-      "opis": "Microsoft hat wichtige Sicherheitsupdates für Windows und Windows Server veröffentlicht, um Angriffe mit erweiterten Rechten zu verhindern. Installieren Sie die aktuellen Systemaktualisierungen zeitnah über die Geräteeinstellungen.",
-      "time": "Heute, 01:00",
-      "timestamp": 1796256050.9285583,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3892"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[PL] Studie zu Desinformation und emotionalen Reaktionen",
-      "opis": "Ein aktueller Bericht des polnischen Forschungsinstituts NASK zeigt, dass Nutzer Falschinformationen vor allem dann verbreiten, wenn diese zu ihren persönlichen Überzeugungen passen. Bürger sollten Nachrichten vor dem Teilen kritisch hinterfragen und emotionale Reflexe vermeiden.",
-      "time": "Heute, 01:00",
-      "timestamp": 1796256050.928563,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/wazniejsze-od-prawdy-sa-wlasne-przekonania-nask-ujawnia-niepokojacy-mechanizm"
     }
   ]
 }
