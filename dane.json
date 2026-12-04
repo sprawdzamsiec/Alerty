@@ -1,8 +1,52 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 17:10",
-  "next_update": "~18:10",
+  "updated_at": "04.12.2026, 19:06",
+  "next_update": "~20:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "💳",
+      "tytul": "[UE] Globalny wyciek numerów kart płatniczych",
+      "opis": "Przestępcy wykorzystali sztuczną inteligencję do kradzieży ponad 700 tysięcy numerów kart Visa i Mastercard. Regularnie sprawdzaj historię transakcji na swoich kontach bankowych.",
+      "time": "Dzisiaj, 19:06",
+      "timestamp": 1796407629.1392744,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[PL] Międzynarodowy rozbity gang kryptowalutowy",
+      "opis": "Służby zatrzymały w kilku krajach obywateli Rosji, którzy za pomocą platformy kryptowalutowej wyprali setki milionów euro. Uważaj na podejrzane oferty inwestycyjne obiecujące szybkie zyski w kryptowalutach.",
+      "time": "Dzisiaj, 19:06",
+      "timestamp": 1796407629.1392765,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/biznes-i-finanse/wyprali-setki-milionow-euro-policja-zatrzymała-rosjan"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "💻",
+      "tytul": "[DE] Aktualizacje bezpieczeństwa Linux i VLC",
+      "opis": "Niemiecki urząd BSI wydał ostrzeżenia o podatnościach w jądrze systemu Linux oraz odtwarzaczu VLC. Należy niezwłocznie zaktualizować wymienione oprogramowanie do najnowszych wersji.",
+      "time": "Dzisiaj, 19:06",
+      "timestamp": 1796407629.1392808,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[PL] Prognozy cen paliw na stacjach",
+      "opis": "Analitycy rynku paliw wskazują na stabilizację cen diesla i LPG. Nie wyklucza się jednak, że średnia cena benzyny Pb95 w najbliższych dniach ponownie przekroczy 6 złotych za litr.",
+      "time": "Dzisiaj, 19:06",
+      "timestamp": 1796407629.1392863,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/nowe-prognozy-cen-dla-benzyny-diesla-i-lpg-benzyna-pb95-moze-przekroczyc-6-zlotych-za-litr-st9372652?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +55,7 @@
       "opis": "Ministerstwo Zdrowia planuje wprowadzenie limitów sprzedaży niektórych leków bez recepty, aby ograniczyć ryzyko przedawkowania, zwłaszcza paracetamolu. Przed zakupem zawsze sprawdzaj dawkowanie i skonsultuj się z farmaceutą, aby uniknąć poważnych zatruć.",
       "time": "Dzisiaj, 17:10",
       "timestamp": 1796400971.9681304,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +66,7 @@
       "opis": "W polskim oprogramowaniu do podpisu elektronicznego wykryto lukę bezpieczeństwa. Użytkownicy powinni sprawdzić dostępność aktualizacji producenta i wstrzymać się z używaniem programu do czasu jej instalacji.",
       "time": "Dzisiaj, 17:10",
       "timestamp": 1796400971.9681425,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cert.pl/posts/2026/12/CVE-2026-113585/"
     },
     {
@@ -33,7 +77,7 @@
       "opis": "Sejm przyjął poprawkę zakładającą 15-procentową waloryzację pensji oraz dodatki za pracę w nocy i święta dla operatorów numeru alarmowego 112. Zmiana ma na celu poprawę warunków pracy osób odpowiedzialnych za przyjmowanie zgłoszeń ratunkowych.",
       "time": "Dzisiaj, 17:10",
       "timestamp": 1796400971.9681451,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/zdrowie/operatorzy-112-dostana-podwyzki-sejm-przyjal-poprawke-st9372305"
     },
     {
@@ -354,64 +398,64 @@
       "timestamp": 1796325060.1495264,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/moto/prawo-jazdy-po-65-roku-zycia-unia-europejska-nie-odbierze-uprawnien-wyjasniamy-dyrektywe-st9370082?source=rss"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "💳",
-      "tytul": "[PL] Wyciek danych kart płatniczych",
-      "opis": "W sieci wykryto serwer przestępców z danymi tysięcy kart płatnych, w tym należących do Polaków. Regularnie sprawdzaj historię transakcji na koncie bankowym i w razie wątpliwości zablokuj kartę.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796317728.874845,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🔑",
-      "tytul": "[DE] Incydent w menedżerze haseł 1Password",
-      "opis": "Odnotowano nieautoryzowany dostęp do konta pracownika firmy 1Password na zewnętrznej platformie programistycznej. Sejfy z hasłami użytkowników pozostały bezpieczne, ale dla pewności warto włączyć weryfikację dwuetapową.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796317728.8748467,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "⚠️",
-      "tytul": "[UE] Zarzuty Komisji Europejskiej wobec firmy Meta",
-      "opis": "Wstępna ocena Komisji Europejskiej wykryła brak skutecznej ochrony użytkowników przed oszustwami finansowymi na Facebooku i Instagramie. Korporacja została wezwana do wdrożenia natychmiastowych zmian w moderacji reklam.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796317728.874853,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/ke-meta-nie-chroni-uzytkownikow-facebooka-przed-scamem"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Nowy projekt dotyczący rynku kryptowalut",
-      "opis": "W polskim parlamencie zgłoszono poselski projekt ustawy o powołaniu specjalnej komisji ds. rynku kryptoaktywów. Nowy organ ma kontrolować bezpieczeństwo powierzanych środków oraz przestrzeganie procedur cyfrowych przez giełdy.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796317728.8748593,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/rynek-kryptowalut-pod-szczegolnym-nadzorem-poslowie-pis-chca-powolania-nowego-organu"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Zmiany w kodach PKD dla firm",
-      "opis": "W Polsce przedsiębiorcy muszą pamiętać o aktualizacji kodów PKD w rejestrach, w przeciwnym razie ich firma może wypaść z ewidencji. Sprawdź wymagane procedury urzędowe, aby uniknąć problemów prawnych.",
-      "time": "Dzisiaj, 18:07",
-      "timestamp": 1796317728.8748598,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-zmiany-w-pkd-nie-zaktualizujesz-kodow-twoja-firma-moze-wypas,nIdn,1028774"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "💳",
+      "tytul": "[EU] Zerschlagung eines Krypto-Geldwäsche-Rings",
+      "opis": "Internationale Behörden haben russische Staatsbürger festgenommen, die über eine Krypto-Plattform hunderte Millionen Euro gewaschen haben. Nutzer sollten bei Krypto-Diensten stets auf offizielle Regulierung achten.",
+      "time": "Heute, 19:06",
+      "timestamp": 1796407662.334186,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/biznes-i-finanse/wyprali-setki-milionow-euro-policja-zatrzymała-rosjan"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Wetterwarnung für Polen",
+      "opis": "Ein Tiefdruckgebiet bringt in Polen aktuell gefährliche Wetterbedingungen mit sich, darunter gefrierenden Regen und Schnee. Dies kann zu spiegelglatten Straßen und Gehwegen führen, weshalb im Straßenverkehr erhöhte Vorsicht geboten ist.",
+      "time": "Heute, 19:06",
+      "timestamp": 1796407662.3341904,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnmeteo/pogoda/zgnila-aura-utrzyma-sie-nad-polska-lokalnie-ma-dosypac-sniegu-st9373085"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[PL] Prognose für Kraftstoffpreise",
+      "opis": "Analysten in Polen erwarten eine Stabilisierung der Dieselpreise, während der Preis für Benzin (Pb95) in der kommenden Woche die Marke von 6 Zloty pro Liter überschreiten könnte. Autofahrer sollten sich auf leicht steigende Kosten an den Zapfsäulen einstellen.",
+      "time": "Heute, 19:06",
+      "timestamp": 1796407662.334192,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze/nowe-prognozy-cen-dla-benzyny-diesla-i-lpg-benzyna-pb95-moze-przekroczyc-6-zlotych-za-litr-st9372652"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Verbot von Lösegeldzahlungen bei Cyberangriffen",
+      "opis": "Großbritannien führt ein gesetzliches Verbot für öffentliche Einrichtungen ein, Lösegelder bei Erpressungssoftware zu zahlen. Dies soll die Finanzierung von Cyberkriminellen unterbinden.",
+      "time": "Heute, 19:06",
+      "timestamp": 1796407662.334193,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/brytyjski-sektor-publiczny-otrzyma-zakaz-placenia-okupow-cyberprzestepcom"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Rüstungsexport von Flugabwehrsystemen",
+      "opis": "Polen liefert ab 2027 mobile Flugabwehrsysteme vom Typ Piorun an Litauen und die Niederlande. Der Vertrag hat einen Wert von etwa 120 Millionen Euro und dient der Stärkung der regionalen Sicherheit.",
+      "time": "Heute, 19:06",
+      "timestamp": 1796407662.3341935,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/litwa-i-holandia-kupuja-zestawy-piorun-milionowy-kontrakt-na-polska-bron-st9373092"
+    },
     {
       "cat": "advice",
       "cat_label": "🧒 Kinder & Jugendliche",
@@ -420,7 +464,7 @@
       "opis": "Bitten Sie Ihre Eltern, den VLC Media Player auf Ihrem Computer in Deutschland auf den neuesten Stand zu bringen.",
       "time": "Heute, 17:10",
       "timestamp": 1796401102.8483613,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -431,7 +475,7 @@
       "opis": "Das polnische Gesundheitsministerium plant Verkaufsbeschränkungen für bestimmte rezeptfreie Medikamente, um Missbrauch zu verhindern. Achten Sie bei der Einnahme von Schmerzmitteln wie Paracetamol strikt auf die Dosierung, da Überdosierungen lebensgefährlich sind.",
       "time": "Heute, 17:10",
       "timestamp": 1796401102.848365,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/zdrowie/czy-leki-bez-recepty-sa-bezpieczne-toksykolog-ostrzega-przed-skutkami-przedawkowania-paracetamolu-st9372661"
     },
     {
@@ -442,7 +486,7 @@
       "opis": "Die Europäische Kommission hat Ausgleichszölle auf den Import von Thermopapier aus China für die nächsten fünf Jahre verhängt. Diese Maßnahme zielt auf den Schutz des europäischen Marktes vor unfairen Handelspraktiken ab.",
       "time": "Heute, 17:10",
       "timestamp": 1796401102.8483672,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/handel/komisja-europejska-naklada-cla-wyrownawcze-na-import-papieru-termicznego-z-chin-st9372827"
     },
     {
@@ -453,7 +497,7 @@
       "opis": "In Europa verbreiten gezielte Desinformationskampagnen ein gefälschtes Gesprächsprotokoll zwischen der britischen und französischen Führung zur Ukraine. Das angebliche Dokument ist frei erfunden und dient der geopolitischen Manipulation.",
       "time": "Heute, 17:10",
       "timestamp": 1796401102.8483734,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/swiat/rosyjska-kampania-wokol-rozmowy-ktorej-nie-bylo-pytanie-po-co-st9371842?source=rss"
     },
     {
@@ -464,7 +508,7 @@
       "opis": "In Polen kursieren Falschmeldungen, wonach das Land kostenlose Gasreserven an die Ukraine abgeben würde. Diese Behauptung ist unbegründet und zielt darauf ab, gesellschaftlichen Unmut über Energiepreise zu erzeugen.",
       "time": "Heute, 17:10",
       "timestamp": 1796401102.8483741,
-      "is_new": true,
+      "is_new": false,
       "link": "https://konkret24.tvn24.pl/polska/gaz-z-polski-na-ukraine-gdzie-tu-manipulacja-st9370085?source=rss"
     },
     {
@@ -829,50 +873,6 @@
       "timestamp": 1796325073.5188127,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/moto/prawo-jazdy-po-65-roku-zycia-unia-europejska-nie-odbierze-uprawnien-wyjasniamy-dyrektywe-st9370082?source=rss"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Erwachsene",
-      "ikona": "❄️",
-      "tytul": "[PL] Gefährliche Glatteisbildung in Polen",
-      "opis": "Aufgrund von markendem Regen in Polen gilt in vielen Regionen höchste Vorsicht im Straßenverkehr. Vermeiden Sie bei Glatteis unnötige Autofahrten und achten Sie auf Fußgängerwege.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796317749.5477538,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[EU] Betrügerische Anzeigen auf Facebook und Instagram",
-      "opis": "Die Europäische Kommission warnt, dass Meta Nutzer nicht ausreichend vor betrügerischen Werbeanzeigen schützt, wodurch Millionen Menschen Geld verlieren können. Klicken Sie niemals auf verlockende Werbeangebote für schnelle Gewinne in sozialen Netzwerken.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796317749.5477574,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/ke-meta-nie-chroni-uzytkownikow-facebooka-przed-scamem"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Wetterwarnungen vor Frost und Glatteis",
-      "opis": "Der polnische Wetterdienst IMGW hat für zahlreiche Regionen amtliche Unwetterwarnungen herausgegeben. Informieren Sie sich vor Fahrtantritt über die aktuelle Verkehrslage.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796317749.547761,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/pogoda/news-imgw-wydal-nowe-ostrzezenia-i-stopnia-dla-15-wojewodztw,nIdn,1028826"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Ermittlungen zu Sabotage an Infrastruktur",
-      "opis": "In Polen laufen internationale Abstimmungen und Auslieferungsverfahren im Zusammenhang mit Angriffen auf Satelliten-Kommunikationsanlagen. Die Sicherheitskräfte vor Ort kontrollieren kritische Infrastrukturen verstärkt.",
-      "time": "Heute, 18:07",
-      "timestamp": 1796317749.54777,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-polska-chce-sprowadzic-trzeciego-z-podejrzanych-ws-podpaleni,nIdn,1028855"
     }
   ]
 }
