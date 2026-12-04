@@ -1,8 +1,19 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "04.12.2026, 23:59",
-  "next_update": "~00:10",
+  "date": "2026-12-05",
+  "updated_at": "05.12.2026, 00:59",
+  "next_update": "~01:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "⚠️",
+      "tytul": "[PL] Ostrzeżenia przed gołoledzią",
+      "opis": "W połowie Polski wydano ostrzeżenia przed opadami marznącymi powodującymi oblodzenie dróg. Zachowaj szczególną ostrożność podczas poruszania się autem lub pieszo w godzinach porannych.",
+      "time": "Dzisiaj, 00:59",
+      "timestamp": 1796428783.1730976,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "other",
       "cat_label": "📡 Granice i bezpieczeństwo",
@@ -11,7 +22,7 @@
       "opis": "Nad wodami Bałtyku przechwycono rosyjski samolot zwiadowczy Ił-20, co jest standardowym elementem testowania czujności sojuszników przez Rosję. Sytuacja była pod stałą kontrolą polskich i NATO-wskich sił powietrznych.",
       "time": "Dzisiaj, 23:59",
       "timestamp": 1796425215.0890334,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-il-20-przechwycony-nad-baltykiem-rosja-testuje,nIdn,1028920"
     },
     {
@@ -354,42 +365,20 @@
       "timestamp": 1796351007.976479,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/rynki/kryptowaluty-mocno-traca-po-ostrzezeniach-dotyczacych-ai-i-szyfrowania-st9371396?source=rss"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🏨",
-      "tytul": "[PL] Ostrzeżenia przed gołoledzią",
-      "opis": "W większości kraju obowiązują ostrzeżenia przed marznącymi opadami i śliskimi drogami. Zachowaj szczególną ostrożność podczas poruszania się pieszo i autem, unikając gwałtownych ruchów.",
-      "time": "Dzisiaj, 00:53",
-      "timestamp": 1796342082.7477508,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Dzieci i młodzież",
-      "ikona": "🎮",
-      "tytul": "[PL] Bezpieczeństwo na oblodzonych chodnikach",
-      "opis": "Uczul dzieci, aby podczas spacerów unikały zamarzniętych kałuż i nie biegały po śliskich nawierzchniach. W razie upadku warto wiedzieć, jak bezpiecznie podeprzeć się rękami, by uniknąć poważnych urazów.",
-      "time": "Dzisiaj, 00:53",
-      "timestamp": 1796342082.7477527,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Zniesienie dwukadencyjności",
-      "opis": "Sejm przyjął ustawę znoszącą ograniczenie dwukadencyjności dla wójtów, burmistrzów i prezydentów miast. Przepisy te zmieniają dotychczasowe zasady sprawowania władzy samorządowej.",
-      "time": "Dzisiaj, 00:53",
-      "timestamp": 1796342082.7477617,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/sejm-zdecydowal-w-sprawie-dwukadencyjnosci-w-samorzadach-st9371199"
     }
   ],
   "DE": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[DE] Gesetzliche Regelungen für kalte Arbeitsplätze greifen",
+      "opis": "Arbeitnehmer in Deutschland, die in zu kalten Räumen arbeiten, können ab sofort mit einem einfachen Anruf oder einer Meldung ihre Rechte auf adäquate Beheizung einfordern. Arbeitgeber sind verpflichtet, die gesetzlich vorgeschriebenen Mindesttemperaturen am Arbeitsplatz einzuhalten.",
+      "time": "Heute, 00:59",
+      "timestamp": 1796428798.117705,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-marzniesz-w-pracy-od-poniedzialku-wystarczy-jeden-telefon,nIdn,1029072"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -873,17 +862,6 @@
       "timestamp": 1796351019.964885,
       "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/uwaga-na-dezinformacje-o-polakach-poleglych-na-ukrainie"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "🛡️",
-      "tytul": "[EU] Napięta sytuacja międzynarodowa w regionie",
-      "opis": "Rosyjski atak w Kijowie uszkodził budynek w pobliżu niemieckiej ambasady, co wywołało dyplomatyczną reakcję Berlina. Sytuacja na zewnętrznych granicach NATO pozostaje pod stałą obserwacją sił sojuszniczych.",
-      "time": "Heute, 00:53",
-      "timestamp": 1796342088.5848422,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/niemcy-wezwaly-ambasadora-rosji-po-ataku-w-poblizu-ambasady-st9371268?source=rss"
     }
   ]
 }
