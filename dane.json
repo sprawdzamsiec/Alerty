@@ -1,8 +1,30 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 19:06",
-  "next_update": "~20:10",
+  "updated_at": "04.12.2026, 20:15",
+  "next_update": "~21:10",
   "PL": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Zmiany w przepisach pracy",
+      "opis": "Od poniedziałku wchodzą w życie nowe zasady dotyczące zgłaszania nieodpowiednich warunków termicznych w miejscu pracy. Pracownik może interweniować telefonicznie w przypadku zbyt niskiej temperatury w biurze.",
+      "time": "Dzisiaj, 20:15",
+      "timestamp": 1796411765.729749,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-marzniesz-w-pracy-od-poniedzialku-wystarczy-jeden-telefon,nIdn,1029072"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[UE] Incydent w cieśninie Ormuz",
+      "opis": "Siły USA zniszczyły irańskiego drona morskiego próbującego rozmieścić miny w cieśninie Ormuz. Jest to drugi taki incydent w ciągu tygodnia, co podnosi napięcie w regionie.",
+      "time": "Dzisiaj, 20:15",
+      "timestamp": 1796411765.7297528,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/wojsko-usa-zniszczylo-iranskiego-drona-probowal-rozmiescic-miny-w-ciesninie-ormuz-st9373238"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +33,7 @@
       "opis": "Przestępcy wykorzystali sztuczną inteligencję do kradzieży ponad 700 tysięcy numerów kart Visa i Mastercard. Regularnie sprawdzaj historię transakcji na swoich kontach bankowych.",
       "time": "Dzisiaj, 19:06",
       "timestamp": 1796407629.1392744,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +44,7 @@
       "opis": "Służby zatrzymały w kilku krajach obywateli Rosji, którzy za pomocą platformy kryptowalutowej wyprali setki milionów euro. Uważaj na podejrzane oferty inwestycyjne obiecujące szybkie zyski w kryptowalutach.",
       "time": "Dzisiaj, 19:06",
       "timestamp": 1796407629.1392765,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/wyprali-setki-milionow-euro-policja-zatrzymała-rosjan"
     },
     {
@@ -33,7 +55,7 @@
       "opis": "Niemiecki urząd BSI wydał ostrzeżenia o podatnościach w jądrze systemu Linux oraz odtwarzaczu VLC. Należy niezwłocznie zaktualizować wymienione oprogramowanie do najnowszych wersji.",
       "time": "Dzisiaj, 19:06",
       "timestamp": 1796407629.1392808,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889"
     },
     {
@@ -44,7 +66,7 @@
       "opis": "Analitycy rynku paliw wskazują na stabilizację cen diesla i LPG. Nie wyklucza się jednak, że średnia cena benzyny Pb95 w najbliższych dniach ponownie przekroczy 6 złotych za litr.",
       "time": "Dzisiaj, 19:06",
       "timestamp": 1796407629.1392863,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/nowe-prognozy-cen-dla-benzyny-diesla-i-lpg-benzyna-pb95-moze-przekroczyc-6-zlotych-za-litr-st9372652?source=rss"
     },
     {
@@ -354,53 +376,42 @@
       "timestamp": 1796335146.8830798,
       "is_new": false,
       "link": "https://konkret24.tvn24.pl/polska/wasik-przekazuje-troche-prawdziwych-informacji-o-pegasusie-raczej-sporo-manipulacji-st9367922"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🛟",
-      "tytul": "[PL] Zasady postępowania przy upadkach na lodzie",
-      "opis": "W Polsce panuje gołoledź, więc w razie upadku nie należy gwałtownie zrywać się na nogi ani \"rozchodzić\" bólu. Przy podejrzeniu poważnego urazu należy wezwać pomoc medyczną, aby nie pogorszyć kontuzji.",
-      "time": "Dzisiaj, 20:10",
-      "timestamp": 1796325060.1495142,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Sejm podjął decyzję o zamrożeniu cen gazu",
-      "opis": "W Polsce Sejm uchwalił ustawę zamrażającą ceny gazu ziemnego dla gospodarstw domowych i odbiorców chronionych na 2027 rok. Stawka pozostanie na analogicznym poziomie co w roku poprzednim.",
-      "time": "Dzisiaj, 20:10",
-      "timestamp": 1796325060.1495245,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/zamrozenie-cen-gazu-na-2027-rok-sejm-przyjal-ustawe-st9371352?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[DE] Incydent w Kijowie z udziałem niemieckiej placówki",
-      "opis": "W związku z rosyjskim atakiem, w którym uszkodzona została niemiecka placówka dyplomatyczna w Kijowie, władze w Niemczech wezwały do MSZ ambsadora Rosji. Sytuacja na miejscu jest stale monitorowana przez unijne służby dyplomatyczne.",
-      "time": "Dzisiaj, 20:10",
-      "timestamp": 1796325060.149525,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/niemcy-wezwaly-ambasadora-rosji-po-ataku-w-poblizu-ambasady-st9371268?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[UE] Sprostowanie doniesień o unijnej dyrektywie i prawie jazdy dla seniorów",
-      "opis": "W polskim i europejskim internecie krążą fałszywe informacje o tym, że Unia Europejska zamierza odebrać prawo jazdy osobom po 65. roku życia. Znowelizowane przepisy w żaden sposób nie wprowadzają automatycznego odebrania uprawnień dla seniorów.",
-      "time": "Dzisiaj, 20:10",
-      "timestamp": 1796325060.1495264,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/moto/prawo-jazdy-po-65-roku-zycia-unia-europejska-nie-odbierze-uprawnien-wyjasniamy-dyrektywe-st9370082?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "💻",
+      "tytul": "[PL] Sicherheitslücke in proCertum SmartSign",
+      "opis": "In der polnischen Signatursoftware proCertum SmartSign wurde eine Sicherheitslücke entdeckt. Nutzer sollten prüfen, ob ein Update des Herstellers verfügbar ist.",
+      "time": "Heute, 20:15",
+      "timestamp": 1796411787.86089,
+      "is_new": true,
+      "link": "https://cert.pl/posts/2026/12/CVE-2026-113585/"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Mehr Gehalt für den Notruf 112",
+      "opis": "Das Parlament hat eine Lohnerhöhung und Nachtzulagen für die Betreiber des Notrufs 112 beschlossen. Dies soll die Arbeitsbedingungen im Rettungsdienst verbessern.",
+      "time": "Heute, 20:15",
+      "timestamp": 1796411787.8608906,
+      "is_new": true,
+      "link": "https://tvn24.pl/zdrowie/operatorzy-112-dostana-podwyzki-sejm-przyjal-poprawke-st9372305?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Debatte über Überwachungstechnologie",
+      "opis": "Europäische Behörden, darunter die polnische Polizei, nutzen verstärkt israelische Software zur Entschlüsselung von Smartphones. Kritiker mahnen dabei eine stärkere Wahrung der Bürgerrechte an.",
+      "time": "Heute, 20:15",
+      "timestamp": 1796411787.8608935,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/armia-i-sluzby/nie-tylko-pegasus-izraelska-technologia-znowu-budzi-kolejne-kontrowersje"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -409,7 +420,7 @@
       "opis": "Internationale Behörden haben russische Staatsbürger festgenommen, die über eine Krypto-Plattform hunderte Millionen Euro gewaschen haben. Nutzer sollten bei Krypto-Diensten stets auf offizielle Regulierung achten.",
       "time": "Heute, 19:06",
       "timestamp": 1796407662.334186,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/biznes-i-finanse/wyprali-setki-milionow-euro-policja-zatrzymała-rosjan"
     },
     {
@@ -420,7 +431,7 @@
       "opis": "Ein Tiefdruckgebiet bringt in Polen aktuell gefährliche Wetterbedingungen mit sich, darunter gefrierenden Regen und Schnee. Dies kann zu spiegelglatten Straßen und Gehwegen führen, weshalb im Straßenverkehr erhöhte Vorsicht geboten ist.",
       "time": "Heute, 19:06",
       "timestamp": 1796407662.3341904,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnmeteo/pogoda/zgnila-aura-utrzyma-sie-nad-polska-lokalnie-ma-dosypac-sniegu-st9373085"
     },
     {
@@ -431,7 +442,7 @@
       "opis": "Analysten in Polen erwarten eine Stabilisierung der Dieselpreise, während der Preis für Benzin (Pb95) in der kommenden Woche die Marke von 6 Zloty pro Liter überschreiten könnte. Autofahrer sollten sich auf leicht steigende Kosten an den Zapfsäulen einstellen.",
       "time": "Heute, 19:06",
       "timestamp": 1796407662.334192,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/nowe-prognozy-cen-dla-benzyny-diesla-i-lpg-benzyna-pb95-moze-przekroczyc-6-zlotych-za-litr-st9372652"
     },
     {
@@ -442,7 +453,7 @@
       "opis": "Großbritannien führt ein gesetzliches Verbot für öffentliche Einrichtungen ein, Lösegelder bei Erpressungssoftware zu zahlen. Dies soll die Finanzierung von Cyberkriminellen unterbinden.",
       "time": "Heute, 19:06",
       "timestamp": 1796407662.334193,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/brytyjski-sektor-publiczny-otrzyma-zakaz-placenia-okupow-cyberprzestepcom"
     },
     {
@@ -453,7 +464,7 @@
       "opis": "Polen liefert ab 2027 mobile Flugabwehrsysteme vom Typ Piorun an Litauen und die Niederlande. Der Vertrag hat einen Wert von etwa 120 Millionen Euro und dient der Stärkung der regionalen Sicherheit.",
       "time": "Heute, 19:06",
       "timestamp": 1796407662.3341935,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/litwa-i-holandia-kupuja-zestawy-piorun-milionowy-kontrakt-na-polska-bron-st9373092"
     },
     {
@@ -829,50 +840,6 @@
       "timestamp": 1796335156.3795145,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-sejm-przyjal-wazna-zmiane-w-800-plus-ulatwienie-dla-rodzicow,nIdn,1028889"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Große Wasserversorgungswavaria in Łódź",
-      "opis": "Eine schwere Havarie am Wasserleitungsnetz im Stadtteil Olechów führte zu großflächigen Straßenüberschwemmungen und einem akuten Wasserausfall für Anwohner. Die Reparaturarbeiten der Techniker dauern an.",
-      "time": "Heute, 20:10",
-      "timestamp": 1796325073.5188088,
-      "is_new": false,
-      "link": "https://tvn24.pl/lodz/lodz-awaria-wodociagu-dwie-ulice-zalane-mieszkancy-bez-wody-st9371332?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Polnisches Parlament beschließt Gaspreisbremse",
-      "opis": "Das Sejm hat die Verlängerung der Gaspreisdeckelung für Haushalte und geschützte Empfänger beschlossen. Die Tarife bleiben dadurch stabil auf dem Niveau der Vorjahre.",
-      "time": "Heute, 20:10",
-      "timestamp": 1796325073.5188098,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/zamrozenie-cen-gazu-na-2027-rok-sejm-przyjal-ustawe-st9371352?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[DE] Globale Klimadaten und Märkte im Fokus",
-      "opis": "Wissenschaftliche Berichte über neue Rekordtemperaturen im November beeinflussen langfristig auch agrar- und umweltorientierte ETFs. Die europäischen Leitbörsen zeigen sich von den Meldungen bislang unbeeindruckt.",
-      "time": "Heute, 20:10",
-      "timestamp": 1796325073.518811,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/swiat/zmiany-klimatu-ten-listopad-byl-wyjatkowo-goracy-padl-niechlubny-rekord-st9371010?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[EU] Falschmeldungen über Rentner-Führerscheine",
-      "opis": "In sozialen Netzwerken kursieren unbestätigte Berichte über einen automatischen Führerscheinentzug für Senioren durch die EU. Tatsächlich sieht die neue Richtlinie keinen pauschalen Entzug der Fahrerlaubnis vor.",
-      "time": "Heute, 20:10",
-      "timestamp": 1796325073.5188127,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/moto/prawo-jazdy-po-65-roku-zycia-unia-europejska-nie-odbierze-uprawnien-wyjasniamy-dyrektywe-st9370082?source=rss"
     }
   ]
 }
