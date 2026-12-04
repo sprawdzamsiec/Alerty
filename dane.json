@@ -1,8 +1,30 @@
 {
   "date": "2026-12-04",
-  "updated_at": "04.12.2026, 07:08",
-  "next_update": "~08:10",
+  "updated_at": "04.12.2026, 08:37",
+  "next_update": "~09:10",
   "PL": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Prace nad ustawą o dyrektywie policyjnej",
+      "opis": "Ministerstwo Spraw Wewnętrznych i Administracji rozpoczęło prace legislacyjne mające na celu prawidłowe wdrożenie unijnych przepisów. Nowe regulacje mają na celu dostosowanie polskiego prawa do wymogów Komisji Europejskiej.",
+      "time": "Dzisiaj, 08:37",
+      "timestamp": 1796369866.1407888,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/przelom-ws-ustawy-wdrazajacej-dyrektywe-policyjna-jest-ruch-mswia"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Odrzucenie reformy prawa łowieckiego",
+      "opis": "Sejm w Polsce odrzucił w pierwszym czytaniu obywatelski projekt reformy prawa łowieckiego. Oznacza to, że nie będzie m.in. obowiązkowych badań psychologicznych dla myśliwych.",
+      "time": "Dzisiaj, 08:37",
+      "timestamp": 1796369866.1407893,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/sejm-odrzucil-reforme-prawa-lowieckiego-co-zakladal-projekt-st9371564"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Granice i bezpieczeństwo",
@@ -11,7 +33,7 @@
       "opis": "Szef MON oraz Sztab Generalny WP zwrócili się do NATO o wzmocnienie zdolności operacyjnych na wschodniej granicy Sojuszu. Działania te mają na celu zwiększenie bezpieczeństwa w obliczu trwającej sytuacji geopolitycznej.",
       "time": "Dzisiaj, 07:08",
       "timestamp": 1796364536.5610716,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/wladyslaw-kosiniak-kamysz-potwierdza-ze-general-wieslaw-kukula-wyslal-list-st9371493"
     },
     {
@@ -337,13 +359,57 @@
   "DE": [
     {
       "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Bankomaten-Explosionen in Niederschlesien",
+      "opis": "Die polnische Polizei hat ein kriminelles Duo festgenommen, das für Sprengstoffanschläge auf Geldautomaten verantwortlich war. Achten Sie bei der Nutzung von Geldautomaten auf Auffälligkeiten am Gerät.",
+      "time": "Heute, 08:37",
+      "timestamp": 1796369874.0821588,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/regiony/wroclaw/news-eksplozje-bankomatow-na-dolnym-slasku-policja-rozbila-grozny,nIdn,1028936"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Vorbereitung neuer Gesetze zur europäischen Polizeirichtlinie",
+      "opis": "Das polnische Innenministerium hat offizielle Gesetzgebungsarbeiten zur korrekten Umsetzung von EU-Vorgaben im Polizeibereich eingeleitet. Das Vorhaben durchläuft demnächst die interministerielle Abstimmung.",
+      "time": "Heute, 08:37",
+      "timestamp": 1796369874.0821636,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/przelom-ws-ustawy-wdrazajacej-dyrektywe-policyjna-jest-ruch-mswia"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Ausweitung der FSB-Befugnisse in Russland",
+      "opis": "Das russische Justizministerium hat die Liste von Informationen erweitert, deren Beschaffung durch ausländische Quellen als staatsfeindlich eingestuft wird. Personen mit Kontakten nach Russland sollten bei der digitalen Kommunikation besonders vorsichtig sein.",
+      "time": "Heute, 08:37",
+      "timestamp": 1796369874.0821643,
+      "is_new": true,
+      "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-03/rozrost-lewiatana-nowe-uprawnienia-federalnej-sluzby-bezpeczenstwa"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[EU] Aufruf zur Umstellung auf post-quanten-Kryptographie",
+      "opis": "Führende Technologieunternehmen und Behörden drängen auf schnellere Sicherheitsanpassungen wegen fortschrittlicher Angriffsrisiken durch künstliche Intelligenz. Für Bürger besteht aktuell keine akute Gefahr, da grundlegende Verschlüsselungen weiterhin standhalten.",
+      "time": "Heute, 08:37",
+      "timestamp": 1796369874.0821662,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/technologie/glosny-apel-o-pilne-przejscie-na-kryptografie-postkwantowa-eksperci-wskazali-powod"
+    },
+    {
+      "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
       "ikona": "🔒",
       "tytul": "[DE] Kritische Sicherheitslücke in Gpg4win und GnuPG",
       "opis": "Eine Schwachstelle in der Verschlüsselungsbibliothek GPGME kann in Deutschland zur Offenlegung sensibler Daten und zur Ausführung von Schadcode missbraucht werden. Installieren Sie zeitnah die bereitgestellten Software-Aktualisierungen für Ihre Verschlüsselungswerkzeuge.",
       "time": "Heute, 07:08",
       "timestamp": 1796364546.4773524,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4733"
     },
     {
@@ -354,7 +420,7 @@
       "opis": "Parlament przyjął ustawę o zamrożeniu cen gazu ziemnego dla gospodarstw domowych w celu ochrony odbiorców przed drastycznymi podwyżkami. Rozwiązanie to ma wejść w życie zgodnie z przyjętym harmonogramem.",
       "time": "Heute, 07:08",
       "timestamp": 1796364546.4773574,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-sejm-zamraza-ceny-gazu-ziemnego,nIdn,1028887"
     },
     {
