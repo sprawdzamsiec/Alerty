@@ -1,8 +1,19 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 19:58",
-  "next_update": "~20:10",
+  "updated_at": "05.12.2026, 20:59",
+  "next_update": "~21:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[UE] Sytuacja na wschodnich granicach",
+      "opis": "Władze Estonii wskazują na brak wystarczających działań ze strony struktur unijnych wobec zagrożeń ze strony Rosji. Służby na granicach NATO pozostają w stanie podwyższonej gotowości.",
+      "time": "Dzisiaj, 20:59",
+      "timestamp": 1796500830.231787,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/byly-prezydent-estonii-o-braku-dzialan-ze-strony-nato-i-ue-panstwa-beda-musialy-samodzielnie-podejmowac-kroki-st9373359?source=rss"
+    },
     {
       "cat": "other",
       "cat_label": "🔍 Dezinformacja",
@@ -11,7 +22,7 @@
       "opis": "W niemieckich sieciach społecznościowych krążą stare nagrania z Essen błędnie przedstawiane jako atak na jarmark bożonarodzeniowy. To celowa dezinformacja, dlatego nie należy powielać niepotwierdzonych materiałów wideo.",
       "time": "Dzisiaj, 19:58",
       "timestamp": 1796497120.0161843,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/essen-weihnachtsmarkt-gestuermt-video/?pk_campaign=feed&pk_kwd=essen-weihnachtsmarkt-gestuermt-video"
     },
     {
@@ -376,31 +387,20 @@
       "timestamp": 1796417906.2803168,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/ekonomia/news-szefowa-europejskiego-banku-centralnego-w-nowej-roli-pokieru,nIdn,1029073"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Zmiany w przepisach pracy",
-      "opis": "Od poniedziałku wchodzą w życie nowe zasady dotyczące zgłaszania nieodpowiednich warunków termicznych w miejscu pracy. Pracownik może interweniować telefonicznie w przypadku zbyt niskiej temperatury w biurze.",
-      "time": "Dzisiaj, 20:15",
-      "timestamp": 1796411765.729749,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-marzniesz-w-pracy-od-poniedzialku-wystarczy-jeden-telefon,nIdn,1029072"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[UE] Incydent w cieśninie Ormuz",
-      "opis": "Siły USA zniszczyły irańskiego drona morskiego próbującego rozmieścić miny w cieśninie Ormuz. Jest to drugi taki incydent w ciągu tygodnia, co podnosi napięcie w regionie.",
-      "time": "Dzisiaj, 20:15",
-      "timestamp": 1796411765.7297528,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/wojsko-usa-zniszczylo-iranskiego-drona-probowal-rozmiescic-miny-w-ciesninie-ormuz-st9373238"
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "☢️",
+      "tytul": "[EU] Explosion in Atomforschungszentrum",
+      "opis": "Bei einem Unfall in einer nuklearen Forschungseinrichtung gab es Todesopfer und offene Fragen zur Ursache. Die Behörden untersuchen den Vorfall, akute Gefahren für die Bevölkerung wurden bisher nicht gemeldet.",
+      "time": "Heute, 20:59",
+      "timestamp": 1796500836.7059221,
+      "is_new": true,
+      "link": "https://www.golem.de/news/atomforschungszentrum-was-zur-explosion-bekannt-ist-und-was-nicht-2612-216051.html"
+    },
     {
       "cat": "market",
       "cat_label": "📈 Börse & ETFs",
@@ -409,7 +409,7 @@
       "opis": "Die europäischen Aktienmärkte und wichtigen Indizes zeigen sich zum Wochenschluss weitgehend stabil ohne dramatische Ausschläge. Anleger beobachten weiterhin aufmerksam die kommenden Konjunkturdaten der Notenbanken.",
       "time": "Heute, 19:58",
       "timestamp": 1796497126.8055513,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze"
     },
     {
@@ -752,39 +752,6 @@
       "timestamp": 1796417915.9447818,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/ekonomia/news-szefowa-europejskiego-banku-centralnego-w-nowej-roli-pokieru,nIdn,1029073"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "💻",
-      "tytul": "[PL] Sicherheitslücke in proCertum SmartSign",
-      "opis": "In der polnischen Signatursoftware proCertum SmartSign wurde eine Sicherheitslücke entdeckt. Nutzer sollten prüfen, ob ein Update des Herstellers verfügbar ist.",
-      "time": "Heute, 20:15",
-      "timestamp": 1796411787.86089,
-      "is_new": false,
-      "link": "https://cert.pl/posts/2026/12/CVE-2026-113585/"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Mehr Gehalt für den Notruf 112",
-      "opis": "Das Parlament hat eine Lohnerhöhung und Nachtzulagen für die Betreiber des Notrufs 112 beschlossen. Dies soll die Arbeitsbedingungen im Rettungsdienst verbessern.",
-      "time": "Heute, 20:15",
-      "timestamp": 1796411787.8608906,
-      "is_new": false,
-      "link": "https://tvn24.pl/zdrowie/operatorzy-112-dostana-podwyzki-sejm-przyjal-poprawke-st9372305?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Debatte über Überwachungstechnologie",
-      "opis": "Europäische Behörden, darunter die polnische Polizei, nutzen verstärkt israelische Software zur Entschlüsselung von Smartphones. Kritiker mahnen dabei eine stärkere Wahrung der Bürgerrechte an.",
-      "time": "Heute, 20:15",
-      "timestamp": 1796411787.8608935,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/armia-i-sluzby/nie-tylko-pegasus-izraelska-technologia-znowu-budzi-kolejne-kontrowersje"
     }
   ]
 }
