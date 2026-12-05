@@ -1,8 +1,52 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 07:06",
-  "next_update": "~08:10",
+  "updated_at": "05.12.2026, 08:20",
+  "next_update": "~09:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "📱",
+      "tytul": "[DE] Zagrożenia związane z oprogramowaniem",
+      "opis": "W Niemczech odnotowano liczne podatności w popularnym oprogramowaniu i bibliotekach systemowych. Regularnie aktualizuj wszystkie aplikacje oraz systemy operacyjne na swoich urządzeniach domowych.",
+      "time": "Dzisiaj, 08:20",
+      "timestamp": 1796455263.5837343,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "📡",
+      "tytul": "[PL] Alerty RCB i sytuacja na wschodzie",
+      "opis": "W województwach podkarpackim i lubelskim wydano krótkoterminowe alerty RCB związane z sytuacją przy granicy. Służby uspokajają, że sytuacja jest pod kontrolą, ale w razie ponownych komunikatów należy śledzić oficjalne komunikaty rządowe.",
+      "time": "Dzisiaj, 08:20",
+      "timestamp": 1796455263.5837348,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "advice",
+      "cat_label": "🧒 Dzieci i młodzież",
+      "ikona": "🎮",
+      "tytul": "[PL] Ostrzeżenie przed fałszywymi informacjami",
+      "opis": "W polskim internecie krążą zmyślone wiadomości i manipulacje na temat rzekomych kryzysów. Przypomnij dzieciom, aby nie wierzły we wszystko, co czytają w mediach społecznościowych.",
+      "time": "Dzisiaj, 08:20",
+      "timestamp": 1796455263.5837362,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🐍",
+      "tytul": "[DE] Łatanie dziur w środowisku Python",
+      "opis": "Niemieckie służby bezpieczeństwa informują o wykryciu błędów w języku Python oraz narzędziach bazodanowych. Zainstaluj zalecane przez twórców poprawki bezpieczeństwa.",
+      "time": "Dzisiaj, 08:20",
+      "timestamp": 1796455263.5837574,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4189"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Aplikacje i sprzęt",
@@ -11,7 +55,7 @@
       "opis": "W odtwarzaczu VLC wykryto luki umożliwiające zakłócenie pracy programu w Niemczech. Zaleca się natychmiastową aktualizację programu do najnowszej wersji.",
       "time": "Dzisiaj, 07:06",
       "timestamp": 1796450824.3616624,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4996"
     },
     {
@@ -376,20 +420,20 @@
       "timestamp": 1796369866.1407893,
       "is_new": false,
       "link": "https://tvn24.pl/polska/sejm-odrzucil-reforme-prawa-lowieckiego-co-zakladal-projekt-st9371564"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[PL/NATO] Wzmocnienie wschodniej flanki",
-      "opis": "Szef MON oraz Sztab Generalny WP zwrócili się do NATO o wzmocnienie zdolności operacyjnych na wschodniej granicy Sojuszu. Działania te mają na celu zwiększenie bezpieczeństwa w obliczu trwającej sytuacji geopolitycznej.",
-      "time": "Dzisiaj, 07:08",
-      "timestamp": 1796364536.5610716,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/wladyslaw-kosiniak-kamysz-potwierdza-ze-general-wieslaw-kukula-wyslal-list-st9371493"
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Alerty RCB na Podkarpaciu i Lubelszczyźnie",
+      "opis": "In Teilen der Woiwodschaften Podbarkatien und Lublin gaben die Behörden Luftwannenwarnungen aus, die kurz darauf wieder aufgehoben wurden. Die Situation steht im Zusammenhang mit russischen Angriffen auf die benachbarte Ukraine.",
+      "time": "Heute, 08:20",
+      "timestamp": 1796455272.547652,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-podkarpackiego-wojsko-w-gotowosci-st9373360?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
@@ -807,28 +851,6 @@
       "timestamp": 1796369874.0821662,
       "is_new": false,
       "link": "https://cyberdefence24.pl/technologie/glosny-apel-o-pilne-przejscie-na-kryptografie-postkwantowa-eksperci-wskazali-powod"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "🔒",
-      "tytul": "[DE] Kritische Sicherheitslücke in Gpg4win und GnuPG",
-      "opis": "Eine Schwachstelle in der Verschlüsselungsbibliothek GPGME kann in Deutschland zur Offenlegung sensibler Daten und zur Ausführung von Schadcode missbraucht werden. Installieren Sie zeitnah die bereitgestellten Software-Aktualisierungen für Ihre Verschlüsselungswerkzeuge.",
-      "time": "Heute, 07:08",
-      "timestamp": 1796364546.4773524,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4733"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Sejm zdecydował o zamrożeniu cen gazu",
-      "opis": "Parlament przyjął ustawę o zamrożeniu cen gazu ziemnego dla gospodarstw domowych w celu ochrony odbiorców przed drastycznymi podwyżkami. Rozwiązanie to ma wejść w życie zgodnie z przyjętym harmonogramem.",
-      "time": "Heute, 07:08",
-      "timestamp": 1796364546.4773574,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-sejm-zamraza-ceny-gazu-ziemnego,nIdn,1028887"
     }
   ]
 }
