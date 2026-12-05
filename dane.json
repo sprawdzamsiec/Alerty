@@ -1,8 +1,19 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 00:59",
-  "next_update": "~01:10",
+  "updated_at": "05.12.2026, 02:29",
+  "next_update": "~03:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Kontrakt na dostawę polskich zestawów przeciwlotniczych",
+      "opis": "Litwa i Holandia zakupią od Polski przenośne zestawy rakietowe Piorun w ramach kontraktu wartego około 120 milionów euro. Pierwsze dostawy zaplanowano na początek 2027 roku.",
+      "time": "Dzisiaj, 02:29",
+      "timestamp": 1796434242.1854672,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/litwa-i-holandia-kupuja-zestawy-piorun-milionowy-kontrakt-na-polska-bron-st9373092"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +22,7 @@
       "opis": "W połowie Polski wydano ostrzeżenia przed opadami marznącymi powodującymi oblodzenie dróg. Zachowaj szczególną ostrożność podczas poruszania się autem lub pieszo w godzinach porannych.",
       "time": "Dzisiaj, 00:59",
       "timestamp": 1796428783.1730976,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -376,7 +387,7 @@
       "opis": "Arbeitnehmer in Deutschland, die in zu kalten Räumen arbeiten, können ab sofort mit einem einfachen Anruf oder einer Meldung ihre Rechte auf adäquate Beheizung einfordern. Arbeitgeber sind verpflichtet, die gesetzlich vorgeschriebenen Mindesttemperaturen am Arbeitsplatz einzuhalten.",
       "time": "Heute, 00:59",
       "timestamp": 1796428798.117705,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-marzniesz-w-pracy-od-poniedzialku-wystarczy-jeden-telefon,nIdn,1029072"
     },
     {
