@@ -1,8 +1,19 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 18:53",
-  "next_update": "~19:10",
+  "updated_at": "05.12.2026, 19:58",
+  "next_update": "~20:10",
   "PL": [
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[DE] Sprostowanie fałszywych nagrań z jarmarku",
+      "opis": "W niemieckich sieciach społecznościowych krążą stare nagrania z Essen błędnie przedstawiane jako atak na jarmark bożonarodzeniowy. To celowa dezinformacja, dlatego nie należy powielać niepotwierdzonych materiałów wideo.",
+      "time": "Dzisiaj, 19:58",
+      "timestamp": 1796497120.0161843,
+      "is_new": true,
+      "link": "https://www.mimikama.org/essen-weihnachtsmarkt-gestuermt-video/?pk_campaign=feed&pk_kwd=essen-weihnachtsmarkt-gestuermt-video"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -11,7 +22,7 @@
       "opis": "Weszły w życie nowe przepisy w Polsce umożliwiające pracownikom bezpośrednią aktualizację danych adresowych przez platformę eZUS. Pracodawcy nie pełnią już roli pośredników w tym procesie.",
       "time": "Dzisiaj, 18:53",
       "timestamp": 1796493209.551767,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/zus-zmienia-zasady-od-6-grudnia-pracownik-sam-zglosi-adres-i-dane-kontaktowe-st9373486?source=rss"
     },
     {
@@ -22,7 +33,7 @@
       "opis": "W sieci rozprzestrzenia się fałszywa informacja przypisująca Światowej Organizacji Zdrowia oświadczenie o powiązaniu szczepionek z stwardnieniem rozsianym. Sprostowanie potwierdza, że słowa te pochodzą z zupełnie innego źródła.",
       "time": "Dzisiaj, 18:53",
       "timestamp": 1796493209.5517712,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/who-covid-impfung-multiple-sklerose/?pk_campaign=feed&pk_kwd=who-covid-impfung-multiple-sklerose"
     },
     {
@@ -387,53 +398,20 @@
       "timestamp": 1796411765.7297528,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/wojsko-usa-zniszczylo-iranskiego-drona-probowal-rozmiescic-miny-w-ciesninie-ormuz-st9373238"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "💳",
-      "tytul": "[UE] Globalny wyciek numerów kart płatniczych",
-      "opis": "Przestępcy wykorzystali sztuczną inteligencję do kradzieży ponad 700 tysięcy numerów kart Visa i Mastercard. Regularnie sprawdzaj historię transakcji na swoich kontach bankowych.",
-      "time": "Dzisiaj, 19:06",
-      "timestamp": 1796407629.1392744,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[PL] Międzynarodowy rozbity gang kryptowalutowy",
-      "opis": "Służby zatrzymały w kilku krajach obywateli Rosji, którzy za pomocą platformy kryptowalutowej wyprali setki milionów euro. Uważaj na podejrzane oferty inwestycyjne obiecujące szybkie zyski w kryptowalutach.",
-      "time": "Dzisiaj, 19:06",
-      "timestamp": 1796407629.1392765,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/biznes-i-finanse/wyprali-setki-milionow-euro-policja-zatrzymała-rosjan"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "💻",
-      "tytul": "[DE] Aktualizacje bezpieczeństwa Linux i VLC",
-      "opis": "Niemiecki urząd BSI wydał ostrzeżenia o podatnościach w jądrze systemu Linux oraz odtwarzaczu VLC. Należy niezwłocznie zaktualizować wymienione oprogramowanie do najnowszych wersji.",
-      "time": "Dzisiaj, 19:06",
-      "timestamp": 1796407629.1392808,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL] Prognozy cen paliw na stacjach",
-      "opis": "Analitycy rynku paliw wskazują na stabilizację cen diesla i LPG. Nie wyklucza się jednak, że średnia cena benzyny Pb95 w najbliższych dniach ponownie przekroczy 6 złotych za litr.",
-      "time": "Dzisiaj, 19:06",
-      "timestamp": 1796407629.1392863,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/nowe-prognozy-cen-dla-benzyny-diesla-i-lpg-benzyna-pb95-moze-przekroczyc-6-zlotych-za-litr-st9372652?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Stabile Entwicklung an den europäischen Leitbörsen",
+      "opis": "Die europäischen Aktienmärkte und wichtigen Indizes zeigen sich zum Wochenschluss weitgehend stabil ohne dramatische Ausschläge. Anleger beobachten weiterhin aufmerksam die kommenden Konjunkturdaten der Notenbanken.",
+      "time": "Heute, 19:58",
+      "timestamp": 1796497126.8055513,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/pieniadze"
+    },
     {
       "cat": "market",
       "cat_label": "📈 Börse & ETFs",
@@ -807,61 +785,6 @@
       "timestamp": 1796411787.8608935,
       "is_new": false,
       "link": "https://cyberdefence24.pl/armia-i-sluzby/nie-tylko-pegasus-izraelska-technologia-znowu-budzi-kolejne-kontrowersje"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "💳",
-      "tytul": "[EU] Zerschlagung eines Krypto-Geldwäsche-Rings",
-      "opis": "Internationale Behörden haben russische Staatsbürger festgenommen, die über eine Krypto-Plattform hunderte Millionen Euro gewaschen haben. Nutzer sollten bei Krypto-Diensten stets auf offizielle Regulierung achten.",
-      "time": "Heute, 19:06",
-      "timestamp": 1796407662.334186,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/biznes-i-finanse/wyprali-setki-milionow-euro-policja-zatrzymała-rosjan"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Wetterwarnung für Polen",
-      "opis": "Ein Tiefdruckgebiet bringt in Polen aktuell gefährliche Wetterbedingungen mit sich, darunter gefrierenden Regen und Schnee. Dies kann zu spiegelglatten Straßen und Gehwegen führen, weshalb im Straßenverkehr erhöhte Vorsicht geboten ist.",
-      "time": "Heute, 19:06",
-      "timestamp": 1796407662.3341904,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/pogoda/zgnila-aura-utrzyma-sie-nad-polska-lokalnie-ma-dosypac-sniegu-st9373085"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[PL] Prognose für Kraftstoffpreise",
-      "opis": "Analysten in Polen erwarten eine Stabilisierung der Dieselpreise, während der Preis für Benzin (Pb95) in der kommenden Woche die Marke von 6 Zloty pro Liter überschreiten könnte. Autofahrer sollten sich auf leicht steigende Kosten an den Zapfsäulen einstellen.",
-      "time": "Heute, 19:06",
-      "timestamp": 1796407662.334192,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/nowe-prognozy-cen-dla-benzyny-diesla-i-lpg-benzyna-pb95-moze-przekroczyc-6-zlotych-za-litr-st9372652"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Verbot von Lösegeldzahlungen bei Cyberangriffen",
-      "opis": "Großbritannien führt ein gesetzliches Verbot für öffentliche Einrichtungen ein, Lösegelder bei Erpressungssoftware zu zahlen. Dies soll die Finanzierung von Cyberkriminellen unterbinden.",
-      "time": "Heute, 19:06",
-      "timestamp": 1796407662.334193,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/brytyjski-sektor-publiczny-otrzyma-zakaz-placenia-okupow-cyberprzestepcom"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Rüstungsexport von Flugabwehrsystemen",
-      "opis": "Polen liefert ab 2027 mobile Flugabwehrsysteme vom Typ Piorun an Litauen und die Niederlande. Der Vertrag hat einen Wert von etwa 120 Millionen Euro und dient der Stärkung der regionalen Sicherheit.",
-      "time": "Heute, 19:06",
-      "timestamp": 1796407662.3341935,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/litwa-i-holandia-kupuja-zestawy-piorun-milionowy-kontrakt-na-polska-bron-st9373092"
     }
   ]
 }
