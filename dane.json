@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 09:58",
-  "next_update": "~10:10",
+  "updated_at": "05.12.2026, 10:59",
+  "next_update": "~11:10",
   "PL": [
     {
       "cat": "law",
@@ -11,7 +11,7 @@
       "opis": "Ministerstwo Spraw Wewnętrznych i Administracji przygotowało projekt rozporządzenia zakładający wznowienie od 1 stycznia 2027 roku ruchu autobusowego i towarowego na przejściu w Kuźnicy. Do tej pory przejście to pozostawało otwarte wyłącznie dla ruchu osobowego.",
       "time": "Dzisiaj, 09:58",
       "timestamp": 1796461129.391847,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/mswia-planuje-wznowic-ruch-autobusowy-i-towarowy-na-przejsciu-granicznym-z-bialorusia-w-kuznicy-st9373355?source=rss"
     },
     {
@@ -376,39 +376,6 @@
       "timestamp": 1796382396.7887335,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-polska-wyslala-stanowczo-sformulowany-list-do-nato-kosiniak-,nIdn,1028942"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "🚨",
-      "tytul": "[PL] Oszustwo metodą na piosenkarza",
-      "opis": "W Polsce mieszkanka Kujaw straciła blisko 140 tysięcy złotych, przelewając oszustom pieniądze przez dwa lata w zamian za obietnicę spotkania ze znanym piosenkarzem. Nigdy nie przesyłaj pieniędzy ani nie podawaj danych osobom poznanym w internecie.",
-      "time": "Dzisiaj, 10:17",
-      "timestamp": 1796375910.137713,
-      "is_new": false,
-      "link": "https://tvn24.pl/kujawsko-pomorskie/naklo-obiecywali-jej-spotkanie-ze-znanym-piosenkarzem-przelala-oszustom-140-tysiecy-zlotych-st9371684?source=rss"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Oszustwa i wycieki",
-      "ikona": "💻",
-      "tytul": "[PL] Incydent cyberbezpieczeństwa w instytucie",
-      "opis": "W Polsce w Narodowym Instytucie Zdrowia Publicznego wykryto incydent związany z cyberbezpieczeństwem. Służby badają okoliczności zdarzenia, a minister cyfryzacji potwierdził oficjalne zgłoszenie.",
-      "time": "Dzisiaj, 10:17",
-      "timestamp": 1796375910.1377134,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/incydent-cyberbezpieczeństwa-w-narodowym-instytucie-zdrowia-publicznego-minister-cyfryzacji-krzysztof-gawkowski-zabral-glos-st9371663?source=rss"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "⚡",
-      "tytul": "[PL] Ofiary śmiertelne i ranni przez gołoledź",
-      "opis": "W Polsce gwałtowna gołoledź doprowadziła do śmierci trzech osób, a ponad 100 zostało rannych w wyniku upadków na śliskich nawierzchniach. SOR-y w całym kraju notują ogromną liczbę pacjentów ze złamaniami.",
-      "time": "Dzisiaj, 10:17",
-      "timestamp": 1796375910.1377218,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-gololedz-zbiera-krwawe-zniwo-trzy-osoby-nie-zyja-ponad-100-r,nIdn,1028937"
     }
   ],
   "DE": [
@@ -420,7 +387,7 @@
       "opis": "Cyberkriminelle bieten gefälschte Ferienunterkünfte für Weihnachten und Silvester an. Überprüfen Sie Unterkünfte vor der Buchung kritisch und nutzen Sie vertrauenswürdige Plattformen.",
       "time": "Heute, 09:58",
       "timestamp": 1796461137.3141701,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/krakow/zakopane-hotelarze-przygotowuja-se-na-przyjazd-turystow-sa-jeszcze-wolne-miejsca-st9373390?source=rss"
     },
     {
@@ -431,7 +398,7 @@
       "opis": "Polska wzmacnia działania w obszarze przeciwdziałania operacyjinom informacyjnym ze strony Rosji. Die militärische und innere Sicherheitslage an den Grenzen der EU und NATO bleibt trotz anhaltender hybrider Spannungen stabil.",
       "time": "Heute, 09:58",
       "timestamp": 1796461137.3141751,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/decepcja-jako-instrument-polskiego-odstraszania-rosji"
     },
     {
@@ -774,50 +741,6 @@
       "timestamp": 1796382438.3015897,
       "is_new": false,
       "link": "https://cyberdefence24.pl/polityka-i-prawo/europa-laczy-sily-w-wyscigu-o-ai-polska-wsrod-inicjatorow"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Erwachsene",
-      "ikona": "🚨",
-      "tytul": "[PL] Betrugswelle durch falsche Promi-Versprechen",
-      "opis": "Überweisen Sie niemals Geld an Unbekannte, die im Internet Treffen mit berühmten Persönlichkeiten oder große Gewinne versprechen. Überprüfen Sie solche Kontakte stets kritisch und geben Sie keine persönlichen Finanzdaten preis.",
-      "time": "Heute, 10:17",
-      "timestamp": 1796375934.3398669,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Handeln am ersten Adventssonntag in Polen",
-      "opis": "In Polen bringt der Dezember drei geplante Sonntage mit geöffneten Geschäften vor den Weihnachtsfeiertagen mit sich. Die erste Gelegenheit dazu bietet sich am kommenden Sonntag.",
-      "time": "Heute, 10:17",
-      "timestamp": 1796375934.3398736,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/handel/niedziele-handlowe-w-grudniu-w-2026-roku-juz-tylko-trzy-terminy-st9371560?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "Marktlage",
-      "opis": "Es liegen derzeit keine außergewöhnlichen Meldungen zu bedeutenden Marktbewegungen oder Zinsentscheidungen vor. Die Märkte bewegen sich im üblichen Rahmen.",
-      "time": "Heute, 10:17",
-      "timestamp": 1796375934.339874,
-      "is_new": false,
-      "link": "https://www.boerse.de"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "Manipulation bei politischen Themen",
-      "opis": "Sowohl bei der Debatte um die Pegasus-Software als auch bei der Darstellung von Gesetzgebungsverfahren werden derzeit vermehrt manipulative Inhalte verbreitet. Prüfen Sie politische Behauptungen stets auf ihre Faktenbasis.",
-      "time": "Heute, 10:17",
-      "timestamp": 1796375934.3398767,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/polska/wasik-przekazuje-troche-prawdziwych-informacji-o-pegasusie-raczej-sporo-manipulacji-st9367922"
     }
   ]
 }
