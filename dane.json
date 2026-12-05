@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 21:55",
-  "next_update": "~22:10",
+  "updated_at": "05.12.2026, 22:53",
+  "next_update": "~23:10",
   "PL": [
     {
       "cat": "other",
@@ -354,42 +354,20 @@
       "timestamp": 1796421487.8994362,
       "is_new": false,
       "link": "https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-lubelskiego-st9373295"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Zmiany w samorządach i polskim prawie",
-      "opis": "Polski Sejm opowiedział się za zniesieniem dwukadencyjności w samorządach, co zmieni zasady kandydowania w przyszłych wyborach lokalnych. Trwają również prace nad budżetem oraz rozliczeniami instytucji państwowych.",
-      "time": "Dzisiaj, 21:57",
-      "timestamp": 1796417906.2803152,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-4-grudnia-2026-roku-st9371546?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[UE] Stabilne rynki finansowe i europejskie inicjatywy",
-      "opis": "Rynki finansowe pozostają stabilne, a Polska dołączyła do europejskiej inicjatywy badawczej w obszarze sztucznej inteligencji. Brak nagłych wahań na głównych giełdach.",
-      "time": "Dzisiaj, 21:57",
-      "timestamp": 1796417906.2803164,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/europa-laczy-sily-w-wyscigu-o-ai-polska-wsrod-inicjatorow"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[UE] Szefowa EBC w nowej roli międzynarodowej",
-      "opis": "Szefowa Europejskiego Banku Centralnego objęła nową prestiżową rolę i pokieruje pracami w Davos. Decyzje i wypompowywane przez EBC komunikaty pozostają kluczowe dla stabilności rynków finansowych i stóp procentowych w strefie euro.",
-      "time": "Dzisiaj, 21:57",
-      "timestamp": 1796417906.2803168,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-szefowa-europejskiego-banku-centralnego-w-nowej-roli-pokieru,nIdn,1029073"
     }
   ],
   "DE": [
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Luftwaffenalarm in der Woiwodschaft Lublin nach Luftraumgefahr",
+      "opis": "In Teilen der Woiwodschaft Lublin wurde vorübergehend ein Zivilschutz-Alarm wegen einer potenziellen Bedrohung aus der Luft ausgelöst. Nach wenigen Dutzend Minuten wurde Entwarnung gegeben, da der polnische Luftraum laut Militärangaben nicht verletzt wurde.",
+      "time": "Heute, 22:53",
+      "timestamp": 1796507642.6221051,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/rcb-ostrzeglo-o-zagrozeniu-atakiem-z-powietrza-st9374258"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -730,28 +708,6 @@
       "timestamp": 1796421514.4919367,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-rosjanie-zaatakowali-kijow-rakietami-balistycznymi-sa-ranni-st9373326"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Krótkoterminowy alert RCB na Lubelszczyźnie",
-      "opis": "Mieszkańcy województwa lubelskiego otrzymali wieczorny alert bezpieczeństwa, który trwał niespełna 20 minut. Śledź oficjalne komunikaty służb i stosuj się do doraźnych zaleceń w przypadku nagłych ostrzeżeń.",
-      "time": "Heute, 21:57",
-      "timestamp": 1796417915.944779,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/lublin/news-wieczorny-alert-dla-mieszkancow-lubelszcyzny-trwal-niecale-,nIdn,1029087"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Szefowa EBC pokieruje forum w Davos",
-      "opis": "Prezes Europejskiego Banku Centralnego objęła nową rolę i pokieruje pracami nadchodzącego forum w szwajcarskim Davos. Informacja ma charakter czysto rynkowy i nie wpływa bezpośrednio na bieżące decyzje twardych stop procentowych.",
-      "time": "Heute, 21:57",
-      "timestamp": 1796417915.9447818,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-szefowa-europejskiego-banku-centralnego-w-nowej-roli-pokieru,nIdn,1029073"
     }
   ]
 }
