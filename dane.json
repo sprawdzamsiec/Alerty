@@ -1,8 +1,19 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 08:20",
-  "next_update": "~09:10",
+  "updated_at": "05.12.2026, 09:58",
+  "next_update": "~10:10",
   "PL": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Projekt wznowienia ruchu towarowego na granicy z Białorusią",
+      "opis": "Ministerstwo Spraw Wewnętrznych i Administracji przygotowało projekt rozporządzenia zakładający wznowienie od 1 stycznia 2027 roku ruchu autobusowego i towarowego na przejściu w Kuźnicy. Do tej pory przejście to pozostawało otwarte wyłącznie dla ruchu osobowego.",
+      "time": "Dzisiaj, 09:58",
+      "timestamp": 1796461129.391847,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/mswia-planuje-wznowic-ruch-autobusowy-i-towarowy-na-przejsciu-granicznym-z-bialorusia-w-kuznicy-st9373355?source=rss"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +22,7 @@
       "opis": "W Niemczech odnotowano liczne podatności w popularnym oprogramowaniu i bibliotekach systemowych. Regularnie aktualizuj wszystkie aplikacje oraz systemy operacyjne na swoich urządzeniach domowych.",
       "time": "Dzisiaj, 08:20",
       "timestamp": 1796455263.5837343,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +33,7 @@
       "opis": "W województwach podkarpackim i lubelskim wydano krótkoterminowe alerty RCB związane z sytuacją przy granicy. Służby uspokajają, że sytuacja jest pod kontrolą, ale w razie ponownych komunikatów należy śledzić oficjalne komunikaty rządowe.",
       "time": "Dzisiaj, 08:20",
       "timestamp": 1796455263.5837348,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +44,7 @@
       "opis": "W polskim internecie krążą zmyślone wiadomości i manipulacje na temat rzekomych kryzysów. Przypomnij dzieciom, aby nie wierzły we wszystko, co czytają w mediach społecznościowych.",
       "time": "Dzisiaj, 08:20",
       "timestamp": 1796455263.5837362,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -44,7 +55,7 @@
       "opis": "Niemieckie służby bezpieczeństwa informują o wykryciu błędów w języku Python oraz narzędziach bazodanowych. Zainstaluj zalecane przez twórców poprawki bezpieczeństwa.",
       "time": "Dzisiaj, 08:20",
       "timestamp": 1796455263.5837574,
-      "is_new": true,
+      "is_new": false,
       "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4189"
     },
     {
@@ -398,31 +409,31 @@
       "timestamp": 1796375910.1377218,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-gololedz-zbiera-krwawe-zniwo-trzy-osoby-nie-zyja-ponad-100-r,nIdn,1028937"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Prace nad ustawą o dyrektywie policyjnej",
-      "opis": "Ministerstwo Spraw Wewnętrznych i Administracji rozpoczęło prace legislacyjne mające na celu prawidłowe wdrożenie unijnych przepisów. Nowe regulacje mają na celu dostosowanie polskiego prawa do wymogów Komisji Europejskiej.",
-      "time": "Dzisiaj, 08:37",
-      "timestamp": 1796369866.1407888,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/przelom-ws-ustawy-wdrazajacej-dyrektywe-policyjna-jest-ruch-mswia"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Odrzucenie reformy prawa łowieckiego",
-      "opis": "Sejm w Polsce odrzucił w pierwszym czytaniu obywatelski projekt reformy prawa łowieckiego. Oznacza to, że nie będzie m.in. obowiązkowych badań psychologicznych dla myśliwych.",
-      "time": "Dzisiaj, 08:37",
-      "timestamp": 1796369866.1407893,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/sejm-odrzucil-reforme-prawa-lowieckiego-co-zakladal-projekt-st9371564"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[PL] Warnung vor falschen Unterkünften in Zakopane",
+      "opis": "Cyberkriminelle bieten gefälschte Ferienunterkünfte für Weihnachten und Silvester an. Überprüfen Sie Unterkünfte vor der Buchung kritisch und nutzen Sie vertrauenswürdige Plattformen.",
+      "time": "Heute, 09:58",
+      "timestamp": 1796461137.3141701,
+      "is_new": true,
+      "link": "https://tvn24.pl/krakow/zakopane-hotelarze-przygotowuja-se-na-przyjazd-turystow-sa-jeszcze-wolne-miejsca-st9373390?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Polnische Sicherheits- und Abschreckungsstrategie",
+      "opis": "Polska wzmacnia działania w obszarze przeciwdziałania operacyjinom informacyjnym ze strony Rosji. Die militärische und innere Sicherheitslage an den Grenzen der EU und NATO bleibt trotz anhaltender hybrider Spannungen stabil.",
+      "time": "Heute, 09:58",
+      "timestamp": 1796461137.3141751,
+      "is_new": true,
+      "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/decepcja-jako-instrument-polskiego-odstraszania-rosji"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -431,7 +442,7 @@
       "opis": "In Teilen der Woiwodschaften Podbarkatien und Lublin gaben die Behörden Luftwannenwarnungen aus, die kurz darauf wieder aufgehoben wurden. Die Situation steht im Zusammenhang mit russischen Angriffen auf die benachbarte Ukraine.",
       "time": "Heute, 08:20",
       "timestamp": 1796455272.547652,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-podkarpackiego-wojsko-w-gotowosci-st9373360?source=rss"
     },
     {
@@ -807,50 +818,6 @@
       "timestamp": 1796375934.3398767,
       "is_new": false,
       "link": "https://konkret24.tvn24.pl/polska/wasik-przekazuje-troche-prawdziwych-informacji-o-pegasusie-raczej-sporo-manipulacji-st9367922"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "🚨 Betrug & Datenlecks",
-      "ikona": "🚨",
-      "tytul": "[PL] Bankomaten-Explosionen in Niederschlesien",
-      "opis": "Die polnische Polizei hat ein kriminelles Duo festgenommen, das für Sprengstoffanschläge auf Geldautomaten verantwortlich war. Achten Sie bei der Nutzung von Geldautomaten auf Auffälligkeiten am Gerät.",
-      "time": "Heute, 08:37",
-      "timestamp": 1796369874.0821588,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/regiony/wroclaw/news-eksplozje-bankomatow-na-dolnym-slasku-policja-rozbila-grozny,nIdn,1028936"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Vorbereitung neuer Gesetze zur europäischen Polizeirichtlinie",
-      "opis": "Das polnische Innenministerium hat offizielle Gesetzgebungsarbeiten zur korrekten Umsetzung von EU-Vorgaben im Polizeibereich eingeleitet. Das Vorhaben durchläuft demnächst die interministerielle Abstimmung.",
-      "time": "Heute, 08:37",
-      "timestamp": 1796369874.0821636,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/polska/przelom-ws-ustawy-wdrazajacej-dyrektywe-policyjna-jest-ruch-mswia"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Ausweitung der FSB-Befugnisse in Russland",
-      "opis": "Das russische Justizministerium hat die Liste von Informationen erweitert, deren Beschaffung durch ausländische Quellen als staatsfeindlich eingestuft wird. Personen mit Kontakten nach Russland sollten bei der digitalen Kommunikation besonders vorsichtig sein.",
-      "time": "Heute, 08:37",
-      "timestamp": 1796369874.0821643,
-      "is_new": false,
-      "link": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-03/rozrost-lewiatana-nowe-uprawnienia-federalnej-sluzby-bezpeczenstwa"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Aufruf zur Umstellung auf post-quanten-Kryptographie",
-      "opis": "Führende Technologieunternehmen und Behörden drängen auf schnellere Sicherheitsanpassungen wegen fortschrittlicher Angriffsrisiken durch künstliche Intelligenz. Für Bürger besteht aktuell keine akute Gefahr, da grundlegende Verschlüsselungen weiterhin standhalten.",
-      "time": "Heute, 08:37",
-      "timestamp": 1796369874.0821662,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/technologie/glosny-apel-o-pilne-przejscie-na-kryptografie-postkwantowa-eksperci-wskazali-powod"
     }
   ]
 }
