@@ -1,8 +1,30 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 16:53",
-  "next_update": "~17:10",
+  "updated_at": "05.12.2026, 17:56",
+  "next_update": "~18:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[DE] Nowa fala oszustw phishingowych",
+      "opis": "W Niemczech oszuści wykorzystują prawdziwe dane dotyczące rezerwacji i terminów urzędowych, aby uwiarygodnić fałszywe wiadomości. Należy zachować szczególną ostrożność i dokładnie weryfikować nadawców wiadomości o płatnościach czy paczkach.",
+      "time": "Dzisiaj, 17:56",
+      "timestamp": 1796489794.6430175,
+      "is_new": true,
+      "link": "https://www.mimikama.org/phishing-echte-daten-polizeiwarnungen-dezember-2026/?pk_campaign=feed&pk_kwd=phishing-echte-daten-polizeiwarnungen-dezember-2026"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🚗",
+      "tytul": "[DE] Wada w systemie samochodowym",
+      "opis": "W Niemczech i na świecie wykryto błąd konstrukcyjny w milionach pojazdów marki Tesla, który wpływa na działanie komputera jazdy. Użytkownicy powinni śledzić komunikaty producenta dotyczące zbliżającej się aktualizacji oprogramowania.",
+      "time": "Dzisiaj, 17:56",
+      "timestamp": 1796489794.6430209,
+      "is_new": true,
+      "link": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +33,7 @@
       "opis": "Zagraniczne media poinformowały o cyberataku na amerykańską administrację, za którym mogła stać grupa hakerów powiązana z Chinami. Użyto zaawansowanych narzędzi opartych na sztucznej inteligencji, dlatego warto regularnie zmieniać hasła do ważnych kont internetowych.",
       "time": "Dzisiaj, 16:53",
       "timestamp": 1796486018.1555414,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/media-za-wyciekiem-danych-moga-stac-hakerzy-powiazani-z-chinami-st9373564?source=rss"
     },
     {
@@ -22,7 +44,7 @@
       "opis": "W placówce badawczej zajmującej się bronią jądrową doszło do tragicznej eksplozji, w której zginęło co najmniej pięć osób. Służby wciąż badają przyczyny i okoliczności tego groźnego wypadku.",
       "time": "Dzisiaj, 16:53",
       "timestamp": 1796486018.155547,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/atomforschungszentrum-was-zur-explosion-bekannt-ist-und-was-nicht-2612-216051.html"
     },
     {
@@ -387,42 +409,53 @@
       "timestamp": 1796407629.1392863,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/pieniadze/nowe-prognozy-cen-dla-benzyny-diesla-i-lpg-benzyna-pb95-moze-przekroczyc-6-zlotych-za-litr-st9372652?source=rss"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🏨",
-      "tytul": "[PL] Ostrzeżenie przed lekami bez recepty",
-      "opis": "Ministerstwo Zdrowia planuje wprowadzenie limitów sprzedaży niektórych leków bez recepty, aby ograniczyć ryzyko przedawkowania, zwłaszcza paracetamolu. Przed zakupem zawsze sprawdzaj dawkowanie i skonsultuj się z farmaceutą, aby uniknąć poważnych zatruć.",
-      "time": "Dzisiaj, 17:10",
-      "timestamp": 1796400971.9681304,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Aplikacje i sprzęt",
-      "ikona": "🛡️",
-      "tytul": "[PL] Podatność w programie proCertum SmartSign",
-      "opis": "W polskim oprogramowaniu do podpisu elektronicznego wykryto lukę bezpieczeństwa. Użytkownicy powinni sprawdzić dostępność aktualizacji producenta i wstrzymać się z używaniem programu do czasu jej instalacji.",
-      "time": "Dzisiaj, 17:10",
-      "timestamp": 1796400971.9681425,
-      "is_new": false,
-      "link": "https://cert.pl/posts/2026/12/CVE-2026-113585/"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Podwyżki dla operatorów numeru 112",
-      "opis": "Sejm przyjął poprawkę zakładającą 15-procentową waloryzację pensji oraz dodatki za pracę w nocy i święta dla operatorów numeru alarmowego 112. Zmiana ma na celu poprawę warunków pracy osób odpowiedzialnych za przyjmowanie zgłoszeń ratunkowych.",
-      "time": "Dzisiaj, 17:10",
-      "timestamp": 1796400971.9681451,
-      "is_new": false,
-      "link": "https://tvn24.pl/zdrowie/operatorzy-112-dostana-podwyzki-sejm-przyjal-poprawke-st9372305"
     }
   ],
   "DE": [
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Ruhige Entwicklung an den internationalen Finanzmärkten",
+      "opis": "Die großen Indizes und Börsenmärkte verzeichnen zum Wochenende keine außergewöhnlichen, markterschütternden Bewegungen. Es liegen derzeit keine neuen zinstragenden Beschlüsse der Zentralbanken vor.",
+      "time": "Heute, 17:56",
+      "timestamp": 1796489804.9055395,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[DE] Falschmeldung zu angeblicher WHO-Warnung",
+      "opis": "In sozialen Medien kursiert die falsche Behauptung, die WHO habe erklärt, dass Corona-Impfungen Multiple Sklerose auslösen. Das Zitat stammt in Wirklichkeit von einem Schweizer Kongress und wurde sinnentstellend verbreitet.",
+      "time": "Heute, 17:56",
+      "timestamp": 1796489804.905542,
+      "is_new": true,
+      "link": "https://www.mimikama.org/who-covid-impfung-multiple-sklerose/?pk_campaign=feed&pk_kwd=who-covid-impfung-multiple-sklerose"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[DE] Altes Video als angeblicher Weihnachtsmarkt-Sturm in Essen",
+      "opis": "Ein verbreitetes Video soll angeblich zeigen, wie ein Weihnachtsmarkt in Essen von Menschen überrannt wird. Die Aufnahmen sind alt und zeigen keineswegs einen aktuellen gewaltsamen Vorfall vor Ort.",
+      "time": "Heute, 17:56",
+      "timestamp": 1796489804.9055424,
+      "is_new": true,
+      "link": "https://www.mimikama.org/essen-weihnachtsmarkt-gestuermt-video/?pk_campaign=feed&pk_kwd=essen-weihnachtsmarkt-gestuermt-video"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[EU] Keine aktuellen Großwarnungen vor Falschmeldungen",
+      "opis": "Es wurden im Berichtszeitraum keine viralen Desinformationskampagnen mit unmittelbarer Relevanz für Deutschland oder Polen registriert. Nutzen Sie im Zweifelsfall stets offizielle Behördenkanäle zur Überprüfung von Nachrichten.",
+      "time": "Heute, 17:56",
+      "timestamp": 1796489804.9055429,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -431,7 +464,7 @@
       "opis": "US-Behörden vermuten chinesische Hackergruppen hinter Cyberangriffen auf Systeme der US-Verwaltung, darunter CIA und FBI. Bei der Operation sollen fortschrittliche Werkzeuge auf Basis künstlicher Intelligenz eingesetzt worden sein.",
       "time": "Heute, 16:53",
       "timestamp": 1796486034.8259223,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/media-za-wyciekiem-danych-moga-stac-hakerzy-powiazani-z-chinami-st9373564?source=rss"
     },
     {
@@ -442,7 +475,7 @@
       "opis": "Ein Designfehler in den Fahrcomputern von rund vier Millionen Tesla-Fahrzeugen beeinträchtigt die Leistung. Besitzer sollten sich bei Tesla über mögliche Software-Updates oder Rückrufaktionen informieren.",
       "time": "Heute, 16:53",
       "timestamp": 1796486034.8259234,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html"
     },
     {
@@ -453,7 +486,7 @@
       "opis": "Medienberichte über die erfolgreiche wirtschaftliche Transformation Polens im Vergleich zu Deutschland sorgen für positive Einschätzungen zur regionalen Marktstabilität. Globale Börsenindizes und Währungsmärkte bewegen sich im Rahmen der üblichen wöchentlichen Schwankungen.",
       "time": "Heute, 16:53",
       "timestamp": 1796486034.8259265,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/donald-tusk-reaguje-na-artykul-der-spiegel-o-polsce-cos-w-tym-jest-st9373672?source=rss"
     },
     {
@@ -464,7 +497,7 @@
       "opis": "Estnische Behörden begründen die Schließung von Grenzübergängen mit fehlenden EU- und NATO-Reaktionen auf russische Aktivitäten. Gleichzeitig bestätigte das polnische Verteidigungsministerium, dass Polen die vollständigen Kosten für die dauerhafte US-Militärbasis in Höhe von rund 20 Milliarden Złoty trägt.",
       "time": "Heute, 16:53",
       "timestamp": 1796486034.825928,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/stala-baza-armii-usa-w-polsce-magdalena-sobkowiak-czarnecka-polska-pokryje-w-calosci-koszty-szacujemy-je-na-20-miliardow-zlotych-st9373237?source=rss"
     },
     {
@@ -807,61 +840,6 @@
       "timestamp": 1796407662.3341935,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/litwa-i-holandia-kupuja-zestawy-piorun-milionowy-kontrakt-na-polska-bron-st9373092"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "🧒 Kinder & Jugendliche",
-      "ikona": "🎮",
-      "tytul": "[DE] Video-Player am PC aktualisieren",
-      "opis": "Bitten Sie Ihre Eltern, den VLC Media Player auf Ihrem Computer in Deutschland auf den neuesten Stand zu bringen.",
-      "time": "Heute, 17:10",
-      "timestamp": 1796401102.8483613,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Warnung vor Medikamenten-Fehlgebrauch",
-      "opis": "Das polnische Gesundheitsministerium plant Verkaufsbeschränkungen für bestimmte rezeptfreie Medikamente, um Missbrauch zu verhindern. Achten Sie bei der Einnahme von Schmerzmitteln wie Paracetamol strikt auf die Dosierung, da Überdosierungen lebensgefährlich sind.",
-      "time": "Heute, 17:10",
-      "timestamp": 1796401102.848365,
-      "is_new": false,
-      "link": "https://tvn24.pl/zdrowie/czy-leki-bez-recepty-sa-bezpieczne-toksykolog-ostrzega-przed-skutkami-przedawkowania-paracetamolu-st9372661"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Neue EU-Zölle auf Importe aus China",
-      "opis": "Die Europäische Kommission hat Ausgleichszölle auf den Import von Thermopapier aus China für die nächsten fünf Jahre verhängt. Diese Maßnahme zielt auf den Schutz des europäischen Marktes vor unfairen Handelspraktiken ab.",
-      "time": "Heute, 17:10",
-      "timestamp": 1796401102.8483672,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/handel/komisja-europejska-naklada-cla-wyrownawcze-na-import-papieru-termicznego-z-chin-st9372827"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[EU] Falschmeldung über britisch-französisches Geheimgespräch",
-      "opis": "In Europa verbreiten gezielte Desinformationskampagnen ein gefälschtes Gesprächsprotokoll zwischen der britischen und französischen Führung zur Ukraine. Das angebliche Dokument ist frei erfunden und dient der geopolitischen Manipulation.",
-      "time": "Heute, 17:10",
-      "timestamp": 1796401102.8483734,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/swiat/rosyjska-kampania-wokol-rozmowy-ktorej-nie-bylo-pytanie-po-co-st9371842?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[PL] Falschnachricht zu kostenlosen Gaslieferungen an die Ukraine",
-      "opis": "In Polen kursieren Falschmeldungen, wonach das Land kostenlose Gasreserven an die Ukraine abgeben würde. Diese Behauptung ist unbegründet und zielt darauf ab, gesellschaftlichen Unmut über Energiepreise zu erzeugen.",
-      "time": "Heute, 17:10",
-      "timestamp": 1796401102.8483741,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/polska/gaz-z-polski-na-ukraine-gdzie-tu-manipulacja-st9370085?source=rss"
     }
   ]
 }
