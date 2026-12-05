@@ -1,8 +1,19 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 05:10",
-  "next_update": "~06:10",
+  "updated_at": "05.12.2026, 07:06",
+  "next_update": "~08:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Aplikacje i sprzęt",
+      "ikona": "🎬",
+      "tytul": "[DE] Aktualizacja odtwarzacza VLC",
+      "opis": "W odtwarzaczu VLC wykryto luki umożliwiające zakłócenie pracy programu w Niemczech. Zaleca się natychmiastową aktualizację programu do najnowszej wersji.",
+      "time": "Dzisiaj, 07:06",
+      "timestamp": 1796450824.3616624,
+      "is_new": true,
+      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4996"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Granice i bezpieczeństwo",
@@ -818,28 +829,6 @@
       "timestamp": 1796364546.4773574,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-sejm-zamraza-ceny-gazu-ziemnego,nIdn,1028887"
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "🍎",
-      "tytul": "[EU] Sicherheitsrisiken bei Verschlüsselungstechnologien",
-      "opis": "Es gibt Berichte über Schwachstellen in Verschlüsselungssystemen, die den Kryptomarkt beeinflussen. Nutzer sollten sicherstellen, dass ihre Sicherheitssoftware auf dem neuesten Stand ist.",
-      "time": "Heute, 05:24",
-      "timestamp": 1796358360.3895123,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/rynki/kryptowaluty-mocno-traca-po-ostrzezeniach-dotyczacych-ai-i-szyfrowania-st9371396"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Wasserrohrbruch in Lodz",
-      "opis": "Ein schwerer Rohrbruch hat in Lodz zu Überschwemmungen und dem Ausfall der Wasserversorgung geführt. Betroffene Anwohner sollten sich auf längere Reparaturarbeiten einstellen.",
-      "time": "Heute, 05:24",
-      "timestamp": 1796358360.389514,
-      "is_new": false,
-      "link": "https://tvn24.pl/lodz/lodz-awaria-wodociagu-dwie-ulice-zalane-mieszkancy-bez-wody-st9371332"
     }
   ]
 }
