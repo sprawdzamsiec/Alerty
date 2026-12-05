@@ -1,8 +1,30 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 15:19",
-  "next_update": "~16:10",
+  "updated_at": "05.12.2026, 16:53",
+  "next_update": "~17:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[UE] Wyciek danych w administracji USA",
+      "opis": "Zagraniczne media poinformowały o cyberataku na amerykańską administrację, za którym mogła stać grupa hakerów powiązana z Chinami. Użyto zaawansowanych narzędzi opartych na sztucznej inteligencji, dlatego warto regularnie zmieniać hasła do ważnych kont internetowych.",
+      "time": "Dzisiaj, 16:53",
+      "timestamp": 1796486018.1555414,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/tech/media-za-wyciekiem-danych-moga-stac-hakerzy-powiazani-z-chinami-st9373564?source=rss"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚛️",
+      "tytul": "[UE] Wybuch w ośrodku atomowym",
+      "opis": "W placówce badawczej zajmującej się bronią jądrową doszło do tragicznej eksplozji, w której zginęło co najmniej pięć osób. Służby wciąż badają przyczyny i okoliczności tego groźnego wypadku.",
+      "time": "Dzisiaj, 16:53",
+      "timestamp": 1796486018.155547,
+      "is_new": true,
+      "link": "https://www.golem.de/news/atomforschungszentrum-was-zur-explosion-bekannt-ist-und-was-nicht-2612-216051.html"
+    },
     {
       "cat": "advice",
       "cat_label": "👨‍💼 Dorośli",
@@ -11,7 +33,7 @@
       "opis": "Od 6 grudnia możesz samodzielnie aktualizować swoje dane adresowe i kontaktowe w portalu eZUS bez pośrednictwa pracodawcy. Zaloguj się do systemu, aby sprawdzić poprawność swoich danych.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796480403.4003325,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -22,7 +44,7 @@
       "opis": "Najbliższa niedziela handlowa przypada 6 grudnia, a kolejne sklepy będą otwarte 13 oraz 20 grudnia. Zaplanuj zakupy z wyprzedzeniem, korzystając z tych terminów.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796480403.400348,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -33,7 +55,7 @@
       "opis": "Polska wdraża nowe instrumenty strategiczne mające na celu neutralizację rosyjskich operacji informacyjnych. Działania te mają charakter defensywny i służą wzmocnieniu bezpieczeństwa państwa.",
       "time": "Dzisiaj, 15:19",
       "timestamp": 1796480403.40035,
-      "is_new": true,
+      "is_new": false,
       "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/decepcja-jako-instrument-polskiego-odstraszania-rosji"
     },
     {
@@ -398,75 +420,53 @@
       "timestamp": 1796400971.9681451,
       "is_new": false,
       "link": "https://tvn24.pl/zdrowie/operatorzy-112-dostana-podwyzki-sejm-przyjal-poprawke-st9372305"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "🏥",
-      "tytul": "[PL] Cyberatak na Instytut Zdrowia Publicznego",
-      "opis": "Narodowy Instytut Zdrowia Publicznego PZH padł ofiarą ataku hakerskiego na infrastrukturę teleinformatyczną. Zachowaj ostrożność w kontaktach z tą instytucją i monitoruj komunikaty o ewentualnym wycieku danych osobowych.",
-      "time": "Dzisiaj, 15:26",
-      "timestamp": 1796394477.6663992,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Dorośli",
-      "ikona": "💼",
-      "tytul": "[PL] Nowe przepisy dla pracujących przez aplikacje",
-      "opis": "W Polsce trwają prace nad regulacją pracy kurierów i kierowców mobilnych, więc warto śledzić nowe przepisy pod kątem własnych umów z platformami.",
-      "time": "Dzisiaj, 15:26",
-      "timestamp": 1796394477.6664,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Żywność i awarie",
-      "ikona": "☢️",
-      "tytul": "[UE] Wybuch w rosyjskim ośrodku jądrowym bez zagrożenia w UE",
-      "opis": "W Rosji doszło do śmiertelnego incydentu produkcyjnego na terenie Federalnego Centrum Jądrowego w Sarowie. Państwowa Agencja Atomistyki potwierdza, że w Polsce i całej Unii Europejskiej poziom promieniowania jest w normie.",
-      "time": "Dzisiaj, 15:26",
-      "timestamp": 1796394477.666407,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/rosja-powazny-incydent-w-centrum-badan-jadrowych-w-sarowie-nie-zyje-pieciu-pracownikow-st9371812?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[UE] Niespodziewany spadek zatrudnienia na rynku pracy w USA",
-      "opis": "W Stanach Zjednoczonych odnotowano niespodziewany spadek liczby miejsc pracy w sektorze pozarolniczym o sześć tysięcy etatów w listopadzie. Słabsze dane z rynku pracy mogą wpływać na wyceny aktywów oraz oczekiwania co do stóp procentowych na globalnych giełdach.",
-      "time": "Dzisiaj, 15:26",
-      "timestamp": 1796394477.6664097,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/rynek-pracy-w-usa-w-listopadzie-2026-r-ile-etatow-przybylo-i-jaka-byla-stopa-bezrobocia-st9372664?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[PL] Fake news o eksporcie gazu",
-      "opis": "W sieci krąży nieprawdziwa informacja, jakoby Polska przekazywała zapasy gazu Ukrainie za darmo, co ma rzekomo wpływać na ceny dla Polaków. Jest to manipulacja mająca na celu wywołanie niepokoju społecznego.",
-      "time": "Dzisiaj, 15:26",
-      "timestamp": 1796394477.6664152,
-      "is_new": false,
-      "link": "https://konkret24.tvn24.pl/polska/gaz-z-polski-na-ukraine-gdzie-tu-manipulacja-st9370085?source=rss"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Dezinformacja",
-      "ikona": "📘",
-      "tytul": "[UE] Rosyjska fabrykacja nagrań europejskich liderów",
-      "opis": "W Unii Europejskiej ujawniono sfałszowane materiały prezentujące rzekome rozmowy dyplomatyczne przywódców Francji oraz Wielkiej Brytanii w sprawie wojny. Europejskie instytucje oficjalnie sprostowały doniesienia i ostrzegają przed rosyjskimi prowokacjami informacyjnymi.",
-      "time": "Dzisiaj, 15:26",
-      "timestamp": 1796394477.6664157,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391?source=rss"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[EU] Cyberangriffe auf US-Verwaltung",
+      "opis": "US-Behörden vermuten chinesische Hackergruppen hinter Cyberangriffen auf Systeme der US-Verwaltung, darunter CIA und FBI. Bei der Operation sollen fortschrittliche Werkzeuge auf Basis künstlicher Intelligenz eingesetzt worden sein.",
+      "time": "Heute, 16:53",
+      "timestamp": 1796486034.8259223,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/tech/media-za-wyciekiem-danych-moga-stac-hakerzy-powiazani-z-chinami-st9373564?source=rss"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🍎",
+      "tytul": "[DE] Tesla-Chipfehler",
+      "opis": "Ein Designfehler in den Fahrcomputern von rund vier Millionen Tesla-Fahrzeugen beeinträchtigt die Leistung. Besitzer sollten sich bei Tesla über mögliche Software-Updates oder Rückrufaktionen informieren.",
+      "time": "Heute, 16:53",
+      "timestamp": 1796486034.8259234,
+      "is_new": true,
+      "link": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Wirtschaftliche Transformation Polens im Fokus",
+      "opis": "Medienberichte über die erfolgreiche wirtschaftliche Transformation Polens im Vergleich zu Deutschland sorgen für positive Einschätzungen zur regionalen Marktstabilität. Globale Börsenindizes und Währungsmärkte bewegen sich im Rahmen der üblichen wöchentlichen Schwankungen.",
+      "time": "Heute, 16:53",
+      "timestamp": 1796486034.8259265,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/donald-tusk-reaguje-na-artykul-der-spiegel-o-polsce-cos-w-tym-jest-st9373672?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📡",
+      "tytul": "[PL] Grenzsicherheit und US-Basis",
+      "opis": "Estnische Behörden begründen die Schließung von Grenzübergängen mit fehlenden EU- und NATO-Reaktionen auf russische Aktivitäten. Gleichzeitig bestätigte das polnische Verteidigungsministerium, dass Polen die vollständigen Kosten für die dauerhafte US-Militärbasis in Höhe von rund 20 Milliarden Złoty trägt.",
+      "time": "Heute, 16:53",
+      "timestamp": 1796486034.825928,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/stala-baza-armii-usa-w-polsce-magdalena-sobkowiak-czarnecka-polska-pokryje-w-calosci-koszty-szacujemy-je-na-20-miliardow-zlotych-st9373237?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "📱 Apps & Heimgeräte",
@@ -475,7 +475,7 @@
       "opis": "Die norwegische Behörde für nationale Sicherheit appelliert an Unternehmen und Institutionen, IT-Systeme und Kryptografien dringend zu aktualisieren. Grund dafür ist der schnelle Fortschritt der künstlichen Intelligenz, der bisherige Sicherheitslösungen schneller angreifbar macht.",
       "time": "Heute, 15:19",
       "timestamp": 1796480412.1660933,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/norwegia-ostrzega-firmy-i-instytucje-mamy-znacznie-mniej-czasu-st9373761?source=rss"
     },
     {
@@ -486,7 +486,7 @@
       "opis": "Auf der zweiten Linie der Warschauer U-Bahn kam es zu erheblichen Einschränkungen und sechs Stationen mussten vorübergehend geschlossen werden. Fahrgäste mussten auf Ersatzverbindungen ausweichen.",
       "time": "Heute, 15:19",
       "timestamp": 1796480412.1660948,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnwarszawa/wola/warszawa-utrudnienia-w-metrze-szesc-stacji-zamknietych-st9374012?source=rss"
     },
     {
@@ -497,7 +497,7 @@
       "opis": "Ab dem 6. Dezember können Versicherte in Polen ihre Adressen und Kontaktdaten direkt über das Onlineportal eZUS ohne den bisherigen Umweg über den Arbeitgeber ändern. Die aktualisierten Daten werden automatisch an die zuständigen Stellen übermittelt.",
       "time": "Heute, 15:19",
       "timestamp": 1796480412.1660967,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/z-kraju/zus-zmienia-zasady-od-6-grudnia-pracownik-sam-zglosi-adres-i-dane-kontaktowe-st9373486?source=rss"
     },
     {
@@ -862,72 +862,6 @@
       "timestamp": 1796401102.8483741,
       "is_new": false,
       "link": "https://konkret24.tvn24.pl/polska/gaz-z-polski-na-ukraine-gdzie-tu-manipulacja-st9370085?source=rss"
-    },
-    {
-      "cat": "advice",
-      "cat_label": "👨‍💼 Erwachsene",
-      "ikona": "🏥",
-      "tytul": "[PL] Cyberangriff auf das Nationale Institut für öffentliche Gesundheit",
-      "opis": "Das Institut wurde Ziel eines Cyberangriffs, bei dem Sicherheitsmaßnahmen ausgelöst wurden. Ändern Sie vorsorglich Passwörter für Dienste, bei denen Sie mit dem Institut in Verbindung stehen.",
-      "time": "Heute, 15:26",
-      "timestamp": 1796394525.8065152,
-      "is_new": false,
-      "link": ""
-    },
-    {
-      "cat": "cyber",
-      "cat_label": "📱 Apps & Heimgeräte",
-      "ikona": "🍎",
-      "tytul": "[DE] Sicherheitsupdates für Linux und Software",
-      "opis": "Es wurden mehrere Schwachstellen im Linux-Kernel sowie in verbreiteten Programmen wie Python und VLC entdeckt. Führen Sie zeitnah alle verfügbaren System- und Software-Updates auf Ihren Geräten durch.",
-      "time": "Heute, 15:26",
-      "timestamp": 1796394525.8065176,
-      "is_new": false,
-      "link": "https://wid.cert-bund.de/portal/wid/securityadvisory"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Gesetzesänderungen für Lieferdienste",
-      "opis": "Die polnische Regierung plant neue Vorschriften für die Arbeit über Internetplattformen, die Kuriere und Fahrer betreffen. Arbeitgeberverbände fordern derzeit eine Überarbeitung der unklaren Regelungen.",
-      "time": "Heute, 15:26",
-      "timestamp": 1796394525.8065205,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/z-kraju/nowe-przepisy-dla-kurierow-i-kierowcow-pracodawcy-apeluja-do-rzadu-st9372277"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[USA] US-Arbeitsmarktdaten unter den Erwartungen",
-      "opis": "Im November sank die Beschäftigung im US-Nichtlandwirtschaftssektor entgegen der Prognosen um 6.000 Stellen. Die Arbeitslosenquote verharrte stabil bei vier Prozent.",
-      "time": "Heute, 15:26",
-      "timestamp": 1796394525.806522,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/ze-swiata/rynek-pracy-w-usa-w-listopadzie-2026-r-ile-etatow-przybylo-i-jaka-byla-stopa-bezrobocia-st9372664"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL] Abfangen russischer Flugzeuge über der Ostsee",
-      "opis": "Polnische Kampfjets haben ein russisches Aufklärungsflugzeug nahe der polnischen Grenze abgefangen. Es kam zu keiner Verletzung des polnischen Luftraums.",
-      "time": "Heute, 15:26",
-      "timestamp": 1796394525.806523,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/rosyjski-samolot-przechwycony-nad-baltykiem-40-kilometrow-od-jaroslawca-st9372417"
-    },
-    {
-      "cat": "other",
-      "cat_label": "🔍 Desinformation",
-      "ikona": "📘",
-      "tytul": "[EU] Gefälschte Gesprächsprotokolle im Umlauf",
-      "opis": "Russische Medien verbreiten gefälschte Transkripte von Gesprächen zwischen europäischen Staatschefs. Diese Dokumente wurden von den betroffenen Regierungen offiziell als Fälschungen entlarvt.",
-      "time": "Heute, 15:26",
-      "timestamp": 1796394525.8065243,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391"
     }
   ]
 }
