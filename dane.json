@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 10:59",
-  "next_update": "~11:10",
+  "updated_at": "05.12.2026, 12:00",
+  "next_update": "~13:10",
   "PL": [
     {
       "cat": "law",
@@ -379,6 +379,39 @@
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "📌",
+      "tytul": "[PL] Ostrzeżenie przed fałszywymi ofertami noclegowymi w Zakopanem",
+      "opis": "W związku ze zbliżającymi się świętami policja ostrzega przed oszustami oferującymi nieistniejące kwatery w górach. Sprawdzaj wiarygodność platform noclegowych i unikaj płatności przelewem na telefon lub gotówką z góry.",
+      "time": "Heute, 12:00",
+      "timestamp": 1796468462.44954,
+      "is_new": true,
+      "link": "https://tvn24.pl/krakow/zakopane-hotelarze-przygotowuja-sie-na-przyjazd-turystow-sa-jeszcze-wolne-miejsca-st9373390?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Sicherheitslage Grenzen",
+      "ikona": "📌",
+      "tytul": "[PL/EU] Planowane wznowienie ruchu towarowego na granicy z Białorusią",
+      "opis": "MSWiA przygotowało projekt rozporządzenia zakładający otwarcie przejścia w Kuźnicy dla ruchu autobusowego i towarowego od 2027 roku. Sytuacja na wschodniej granicy pozostaje pod stałą obserwacją służb.",
+      "time": "Heute, 12:00",
+      "timestamp": 1796468462.4495456,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/mswia-planuje-wznowic-ruch-autobusowy-i-towarowy-na-przejsciu-granicznym-z-bialorusia-w-kuznicy-st9373355?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📌",
+      "tytul": "[EU] Rosyjski fałszywy transkrypt rozmowy liderów Europy",
+      "opis": "Komisja Europejska oraz państwa zachodnie dementują krążące w rosyjskich mediach rzekome zapisy rozmów przywódców Francji i Wielkiej Brytanii. Jest to klasyczna operacja dezinformacyjna mająca na celu odwrócenie uwagi od wojny w Ukrainie.",
+      "time": "Heute, 12:00",
+      "timestamp": 1796468462.4495473,
+      "is_new": true,
+      "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
