@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 20:59",
-  "next_update": "~21:10",
+  "updated_at": "05.12.2026, 21:55",
+  "next_update": "~22:10",
   "PL": [
     {
       "cat": "other",
@@ -11,7 +11,7 @@
       "opis": "Władze Estonii wskazują na brak wystarczających działań ze strony struktur unijnych wobec zagrożeń ze strony Rosji. Służby na granicach NATO pozostają w stanie podwyższonej gotowości.",
       "time": "Dzisiaj, 20:59",
       "timestamp": 1796500830.231787,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/byly-prezydent-estonii-o-braku-dzialan-ze-strony-nato-i-ue-panstwa-beda-musialy-samodzielnie-podejmowac-kroki-st9373359?source=rss"
     },
     {
@@ -398,7 +398,7 @@
       "opis": "Bei einem Unfall in einer nuklearen Forschungseinrichtung gab es Todesopfer und offene Fragen zur Ursache. Die Behörden untersuchen den Vorfall, akute Gefahren für die Bevölkerung wurden bisher nicht gemeldet.",
       "time": "Heute, 20:59",
       "timestamp": 1796500836.7059221,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/atomforschungszentrum-was-zur-explosion-bekannt-ist-und-was-nicht-2612-216051.html"
     },
     {
