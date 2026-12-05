@@ -1,8 +1,30 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 12:57",
-  "next_update": "~13:10",
+  "updated_at": "05.12.2026, 14:09",
+  "next_update": "~15:10",
   "PL": [
+    {
+      "cat": "advice",
+      "cat_label": "👨‍💼 Dorośli",
+      "ikona": "📱",
+      "tytul": "[DE] Zagrożenie typu Ghost Pairing w komunikatorze WhatsApp",
+      "opis": "Oszuści mogą potajemnie połączyć obce urządzenia z Twoim komunikatorem w Niemczech. Wejdź w ustawienia aplikacji w telefonie, sprawdź sekcję powiązanych urządzeń i natychmiast wyloguj te, których nie rozpoznajesz.",
+      "time": "Dzisiaj, 14:09",
+      "timestamp": 1796476171.4301882,
+      "is_new": true,
+      "link": ""
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[PL] Pożar w szpitalu w Kołobrzegu",
+      "opis": "W nocy doszło do pożaru w szpitalu w Kołobrzegu, co zmusiło służby do ewakuacji części osób. Sytuacja została opanowana, a poszkodowani otrzymali niezbędną pomoc.",
+      "time": "Dzisiaj, 14:09",
+      "timestamp": 1796476171.4301984,
+      "is_new": true,
+      "link": ""
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +33,7 @@
       "opis": "W Niemczech doszło do poważnego incydentu bezpieczeństwa na platformie Verivox, w wyniku którego hakerzy ukradli dane osobowe oraz numery kont bankowych klientów. Osoby korzystające z serwisu powinny szczególnie uważać na podejrzane wiadomości i kontrolować swoje rachunki.",
       "time": "Dzisiaj, 12:57",
       "timestamp": 1796471878.2144814,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html"
     },
     {
@@ -22,7 +44,7 @@
       "opis": "W Niemczech oddano do użytku pierwszą dużą stałoprądową linię energetyczną o długości 340 kilometrów. Inwestycja ma na celu stabilizację sieci i obniżenie kosztów zarządzania energią.",
       "time": "Dzisiaj, 12:57",
       "timestamp": 1796471878.2144864,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032.html"
     },
     {
@@ -33,7 +55,7 @@
       "opis": "[PL] W Polsce pracownicy Kampinoskiego Parku Narodowego apelują o czujność, ponieważ łosie częściej wychodzą na lokalne drogi. Unikaj brawurowej jazdy po zmroku w zalesionych rejonach.",
       "time": "Dzisiaj, 12:57",
       "timestamp": 1796471878.2144878,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/tvnwarszawa/okolice/kampinoski-park-narodowy-ostrzega-prze-losiami-na-drogach-st9373548?source=rss"
     },
     {
@@ -44,7 +66,7 @@
       "opis": "Niemieckie ministerstwo finansów oficjalnie zaprzeczyło doniesieniom o planowanej natychmiastowej reformie podatku drogowego dla aut elektrycznych. Żadne nowe przepisy w tej sprawie nie zostały jeszcze uchwalone.",
       "time": "Dzisiaj, 12:57",
       "timestamp": 1796471878.2144885,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html"
     },
     {
@@ -55,7 +77,7 @@
       "opis": "Notowania Bitcoina na rynkach światowych zanotowały głęboki spadek, osiągając najniższy poziom od niemal trzech lat. Inwestorzy na rynkach cyfrowych aktywów monitorują sytuację bez nagłych decyzji regulacyjnych ze strony banków centralnych.",
       "time": "Dzisiaj, 12:57",
       "timestamp": 1796471878.214489,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/kurs-unter-45-000-us-dollar-bitcoin-absturz-geht-ungebremst-weiter-2612-216041.html"
     },
     {
@@ -66,7 +88,7 @@
       "opis": "[PL] Wiceszefowa MON poinformowała, że Polska w całości pokryje koszty budowy stałej bazy amerykańskiej wojsk w kraju, szacowane na 20 mld zł. Sytuacja militarna przy wschodniej granicy pozostaje stabilna.",
       "time": "Dzisiaj, 12:57",
       "timestamp": 1796471878.2144897,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/stala-baza-armii-usa-w-polsce-magdalena-sobkowiak-czarnecka-polska-pokryje-w-calosci-koszty-szacujemy-je-na-20-miliardow-zlotych-st9373237?source=rss"
     },
     {
@@ -409,31 +431,42 @@
       "timestamp": 1796394477.6664157,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391?source=rss"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Sejm uchwalił ustawę budżetową na 2027 rok",
-      "opis": "Polski parlament przyjął budżet państwa na kolejny rok, uwzględniając rekordowe środki na obronność i bezpieczeństwo publiczne. Wprowadzono również dodatkowe fundusze na rozwój cyfryzacji i sztucznej inteligencji.",
-      "time": "Dzisiaj, 13:12",
-      "timestamp": 1796386367.5508385,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/biznes-i-finanse/sejm-uchwalil-budzet-na-2027-rok-miliony-na-wynagrodzenia-w-ministerstwie-cyfryzacji-i-komisji-ai"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇵🇱",
-      "tytul": "[PL] Zmiany w ustawie refundacyjnej i przepisach lekowych",
-      "opis": "Sejm przyjął nowelizację ustawy o refundacji leków, która wprowadza obniżki cen wybranych preparatów oraz lepszą ochronę danych pacjentów w aptekach. Ustawa czeka obecnie na podpis prezydenta.",
-      "time": "Dzisiaj, 13:12",
-      "timestamp": 1796386367.5508392,
-      "is_new": false,
-      "link": "https://tvn24.pl/zdrowie/ustawa-refundacyjna-trafi-do-karola-nawrockiego-co-zmienia-i-kiedy-wejdzie-w-zycie-st9371933"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[DE] Datenleck beim Händlerbund in Internetforum aufgetaucht",
+      "opis": "Ein Teil der Kundendaten des Händlerbunds wurde in einem Internetforum veröffentlicht. Betroffene sollten unerwartete Rechnungen und Mahnungen direkt im offiziellen Kundencenter überprüfen.",
+      "time": "Heute, 14:09",
+      "timestamp": 1796476178.874201,
+      "is_new": true,
+      "link": "https://www.mimikama.org/haendlerbund-datenleck-rechnungen-mahnungen-pruefen/?pk_campaign=feed&pk_kwd=haendlerbund-datenleck-rechnungen-mahnungen-pruefen"
+    },
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Betrug & Datenlecks",
+      "ikona": "🚨",
+      "tytul": "[DE] Betrugswelle durch Phishing mit echten Termindaten",
+      "opis": "Betrüger nutzen echte Hotelbuchungen und Behördentermine für täuschend echte Phishing-Nachrichten. Klicken Sie niemals auf Links in unerwarteten SMS oder E-Mails.",
+      "time": "Heute, 14:09",
+      "timestamp": 1796476178.874202,
+      "is_new": true,
+      "link": "https://www.mimikama.org/phishing-echte-daten-polizeiwarnungen-dezember-2026/?pk_campaign=feed&pk_kwd=phishing-echte-daten-polizeiwarnungen-dezember-2026"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Desinformation",
+      "ikona": "📘",
+      "tytul": "[EU] Falsche Stenogramme und virale Gerüchte im Umlauf",
+      "opis": "Im Internet kursieren gefälschte Gesprächsstenogramme europäischer Politiker sowie erfundene Behauptungen über angebliche Firmenkäufe. Ignorieren Sie ungeprüfte Social-Media-Meldungen und vertrauen Sie auf seriöse Nachrichten.",
+      "time": "Heute, 14:09",
+      "timestamp": 1796476178.8742082,
+      "is_new": true,
+      "link": "https://konkret24.tvn24.pl/swiat/rosyjska-kampania-wokol-rozmowy-ktorej-ne-bylo-pytanie-po-co-st9371842?source=rss"
+    },
     {
       "cat": "food",
       "cat_label": "⚡ Lebensmittel & Infrastruktur",
@@ -442,7 +475,7 @@
       "opis": "Deutschlands erste große Gleichstromtrasse Ultranet ist mit einer Kapazität von bis zu zwei Gigawatt in Betrieb gegangen. Die neue Infrastruktur soll langfristig die Stabilität des Stromnetzes verbessern und Netzeingriffskosten senken.",
       "time": "Heute, 12:57",
       "timestamp": 1796471890.3908951,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032"
     },
     {
@@ -453,7 +486,7 @@
       "opis": "Das Bundesfinanzministerium hat Berichte über eine kurzfristig geplante Reform der Kfz-Steuer für Elektroautos dementiert. Aktuell sind diesbezüglich keine gesetzlichen Änderungen oder Neuregelungen beschlossen worden.",
       "time": "Heute, 12:57",
       "timestamp": 1796471890.3908963,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015"
     },
     {
@@ -464,7 +497,7 @@
       "opis": "Die Kryptowährung Bitcoin verzeichnete einen deutlichen Kursrückgang und fiel auf den niedrigsten Stand seit fast drei Jahren. Anleger sollten auf eine stabile Marktentwicklung achten und emotionale Kurzschlussreaktionen bei ihren Investitionen vermeiden.",
       "time": "Heute, 12:57",
       "timestamp": 1796471890.3908968,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/kurs-unter-45-000-us-dollar-bitcoin-absturz-geht-ungebremst-weiter-2612-216041"
     },
     {
@@ -475,7 +508,7 @@
       "opis": "Die bisherige Chefin der Europäischen Zentralbank (EZB), Christine Lagarde, wurde zur neuen Vorsitzenden des Weltwirtschaftsforums gewählt. Diese wichtige institutionelle Veränderung hat vorerst keine unmittelbaren Auswirkungen auf aktuelle Zinsentscheidungen oder Märkte.",
       "time": "Heute, 12:57",
       "timestamp": 1796471890.3908975,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/ze-swiata/christine-lagarde-nowa-szefowa-swiatowego-forum-ekonomicznego-st9373184?source=rss"
     },
     {
@@ -829,28 +862,6 @@
       "timestamp": 1796394525.8065243,
       "is_new": false,
       "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "📌",
-      "tytul": "[PL] Polnisches Parlament verabschiedet Staatshaushalt",
-      "opis": "Das polnische Parlament hat das Haushaltsgesetz verabschiedet, welches unter anderem erhöhte Ausgaben für Digitalisierung und öffentliche Sicherheit vorsieht. Die Regelungen dienen der staatlichen Planung und erfordern kein direktes Handeln von Privatpersonen.",
-      "time": "Heute, 13:12",
-      "timestamp": 1796386377.7944453,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/biznes-i-finanse/sejm-uchwalil-budzet-na-2027-rok-miliony-na-wynagrodzenia-w-ministerstwie-cyfryzacji-i-komisji-ai"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[EU] Bitcoin setzt Talfahrt fort und bricht deutlich ein",
-      "opis": "Der Kurs von Bitcoin fiel stark ab, nachdem strengere Sicherheitsanforderungen von US-Technologiekonzernen gefordert wurden. Anleger reduzieren angesichts des veränderten Marktumfelds risikoreichere Investments.",
-      "time": "Heute, 13:12",
-      "timestamp": 1796386377.794446,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/rynki/bitcoin-kontynuuje-spadki-inwestorzy-ograniczaja-ryzyko-st9371911?source=rss"
     }
   ]
 }
