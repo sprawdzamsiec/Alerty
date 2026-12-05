@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 04:05",
-  "next_update": "~05:10",
+  "updated_at": "05.12.2026, 05:10",
+  "next_update": "~06:10",
   "PL": [
     {
       "cat": "other",
@@ -11,7 +11,7 @@
       "opis": "Siły rosyjskie przeprowadziły atak na Kijów przy użyciu rakiet balistycznych, w wyniku którego są ranni. Sytuacja na froncie pozostaje napięta, a władze Ukrainy potwierdziły użycie broni dalekiego zasięgu.",
       "time": "Dzisiaj, 04:05",
       "timestamp": 1796439987.2911203,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-rosjanie-zaatakowali-kijow-rakietami-balistycznymi-sa-ranni-st9373226"
     },
     {
@@ -387,7 +387,7 @@
       "opis": "Kriminelle haben unter Einsatz von künstlicher Intelligenz die Daten von über 700.000 Visa- und Mastercard-Kreditkarten gestohlen. Betroffene sollten ihre Kontoauszüge prüfen und bei verdächtigen Abbuchungen sofort ihre Bank kontaktieren.",
       "time": "Heute, 04:05",
       "timestamp": 1796440026.8816988,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/biznes/tech/wyciek-setek-tysiecy-numerow-kart-platniczych-hakerzy-wykorzystali-ai-st9373146"
     },
     {
