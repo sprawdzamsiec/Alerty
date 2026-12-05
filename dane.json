@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 22:53",
-  "next_update": "~23:10",
+  "updated_at": "05.12.2026, 23:51",
+  "next_update": "~00:10",
   "PL": [
     {
       "cat": "other",
@@ -321,42 +321,42 @@
       "timestamp": 1796425215.0890334,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-il-20-przechwycony-nad-baltykiem-rosja-testuje,nIdn,1028920"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Zmiany w prawie",
-      "ikona": "🇬🇧",
-      "tytul": "[UE] Brytyjski zakaz płacenia okupów hakerom",
-      "opis": "W Wielkiej Brytanii zapowiedziano wprowadzenie bezwzględnego zakazu płacenia okupów przez sektor publiczny podczas ataków ransomware. Nowe prawo ma drastycznie ograniczyć opłacalność cyberprzestępczości.",
-      "time": "Dzisiaj, 22:57",
-      "timestamp": 1796421487.899435,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/brytyjski-sektor-publiczny-otrzyma-zakaz-placenia-okupow-cyberprzestepcom"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Giełda i ETF",
-      "ikona": "📈",
-      "tytul": "[PL] Kumulacja w Eurojackpot",
-      "opis": "W ostatnim losowaniu Eurojackpot w Polsce padła wygrana drugiego stopnia. Kumulacja na główną wygraną wzrosła do 100 milionów złotych.",
-      "time": "Dzisiaj, 22:57",
-      "timestamp": 1796421487.8994358,
-      "is_new": false,
-      "link": "https://tvn24.pl/biznes/pieniadze/eurojackpot-wyniki-losowania-z-4-grudnia-2026-roku-padla-glowna-wygrana-jakie-liczby-wylosowano-st9373288"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[PL] Odwołany alert RCB",
-      "opis": "Alert RCB dla wschodnich powiatów województwa lubelskiego został odwołany po krótkim czasie. Wojsko Polskie potwierdziło, że zagrożenie atakiem z powietrza ustało.",
-      "time": "Dzisiaj, 22:57",
-      "timestamp": 1796421487.8994362,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-lubelskiego-st9373295"
     }
   ],
   "DE": [
+    {
+      "cat": "cyber",
+      "cat_label": "📱 Apps & Heimgeräte",
+      "ikona": "🍎",
+      "tytul": "[EU] Schwachstellen in Verschlüsselung",
+      "opis": "KI-Modelle haben Schwachstellen in verbreiteten Verschlüsselungsmethoden identifiziert. Nutzen Sie stets die aktuellsten Versionen Ihrer Software, um von Sicherheitsverbesserungen zu profitieren.",
+      "time": "Heute, 23:51",
+      "timestamp": 1796511130.3810954,
+      "is_new": true,
+      "link": "https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[PL] Wetterwarnungen vor Glatteis",
+      "opis": "Der polnische Wetterdienst IMGW hat offizielle Warnungen vor drohender Glatteisbildung herausgegeben. Autofahrer und Fußgänger sollten in den betroffenen Regionen äußerst vorsichtig sein.",
+      "time": "Heute, 23:51",
+      "timestamp": 1796511130.3810964,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/pogoda/news-sliskie-zagrozenie-nadciaga-imgw-ostrg-przed-gololedzia,nIdn,1029131"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[PL] Gesetzliche Regelungen für Handelssonntage",
+      "opis": "In Polen gilt im Dezember ein Sonderkalender mit drei verkaufsoffenen Sonntagen vor den Feiertagen. Verbraucher sollten ihre Einkäufe entsprechend den gesetzlichen Öffnungszeiten planen.",
+      "time": "Heute, 23:51",
+      "timestamp": 1796511130.3810978,
+      "is_new": true,
+      "link": "https://www.rmf24.pl/fakty/polska/news-trzy-niedziele-handlowe-w-grudniu-a-potem-wielki-paraliz-skl,nIdn,1028701"
+    },
     {
       "cat": "other",
       "cat_label": "📡 Sicherheitslage Grenzen",
@@ -365,7 +365,7 @@
       "opis": "In Teilen der Woiwodschaft Lublin wurde vorübergehend ein Zivilschutz-Alarm wegen einer potenziellen Bedrohung aus der Luft ausgelöst. Nach wenigen Dutzend Minuten wurde Entwarnung gegeben, da der polnische Luftraum laut Militärangaben nicht verletzt wurde.",
       "time": "Heute, 22:53",
       "timestamp": 1796507642.6221051,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/rcb-ostrzeglo-o-zagrozeniu-atakiem-z-powietrza-st9374258"
     },
     {
@@ -675,39 +675,6 @@
       "timestamp": 1796428798.117705,
       "is_new": false,
       "link": "https://www.rmf24.pl/fakty/polska/news-marzniesz-w-pracy-od-poniedzialku-wystarczy-jeden-telefon,nIdn,1029072"
-    },
-    {
-      "cat": "food",
-      "cat_label": "⚡ Lebensmittel & Infrastruktur",
-      "ikona": "⚡",
-      "tytul": "[PL] Wetterwarnungen vor Glatteis",
-      "opis": "Der polnische Wetterdienst warnt vor gefrierendem Regen und Glatteis auf den Straßen in weiten Teilen des Landes. Fahren Sie besonders vorsichtig und meiden Sie bei Glätte unnötige Autofahrten.",
-      "time": "Heute, 22:57",
-      "timestamp": 1796421514.491933,
-      "is_new": false,
-      "link": "https://tvn24.pl/tvnmeteo/prognoza/grozna-gololedz-sa-nowe-alarmy-imgw-przed-opadami-powodujacymi-oblodzenie-st9362006"
-    },
-    {
-      "cat": "law",
-      "cat_label": "📜 Gesetzesänderungen",
-      "ikona": "🇩🇪",
-      "tytul": "[PL] Änderung der Amtszeitbegrenzung",
-      "opis": "Das polnische Parlament hat die Aufhebung der Begrenzung auf zwei Amtszeiten für lokale Selbstverwaltungsorgane beschlossen. Diese Änderung wirkt sich direkt auf zukünftige Kommunalwahlen in Polen aus.",
-      "time": "Heute, 22:57",
-      "timestamp": 1796421514.4919355,
-      "is_new": false,
-      "link": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-4-grudnia-2026-roku-st9371546"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[PL/UA] Raketenangriff auf Kiew",
-      "opis": "Russische Streitkräfte haben die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen, wobei es zu Verletzten kam. Die Sicherheitslage an der polnisch-ukrainischen Grenze bleibt aufgrund der anhaltenden Kampfhandlungen angespannt.",
-      "time": "Heute, 22:57",
-      "timestamp": 1796421514.4919367,
-      "is_new": false,
-      "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-rosjanie-zaatakowali-kijow-rakietami-balistycznymi-sa-ranni-st9373326"
     }
   ]
 }
