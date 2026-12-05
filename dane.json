@@ -1,8 +1,74 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 12:00",
+  "updated_at": "05.12.2026, 12:57",
   "next_update": "~13:10",
   "PL": [
+    {
+      "cat": "cyber",
+      "cat_label": "🚨 Oszustwa i wycieki",
+      "ikona": "🚨",
+      "tytul": "[DE] Cyberatak na portal Verivox",
+      "opis": "W Niemczech doszło do poważnego incydentu bezpieczeństwa na platformie Verivox, w wyniku którego hakerzy ukradli dane osobowe oraz numery kont bankowych klientów. Osoby korzystające z serwisu powinny szczególnie uważać na podejrzane wiadomości i kontrolować swoje rachunki.",
+      "time": "Dzisiaj, 12:57",
+      "timestamp": 1796471878.2144814,
+      "is_new": true,
+      "link": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "⚡",
+      "tytul": "[DE] Uruchomienie nowej trasy przesyłowej prądu",
+      "opis": "W Niemczech oddano do użytku pierwszą dużą stałoprądową linię energetyczną o długości 340 kilometrów. Inwestycja ma na celu stabilizację sieci i obniżenie kosztów zarządzania energią.",
+      "time": "Dzisiaj, 12:57",
+      "timestamp": 1796471878.2144864,
+      "is_new": true,
+      "link": "https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032.html"
+    },
+    {
+      "cat": "food",
+      "cat_label": "⚡ Żywność i awarie",
+      "ikona": "🦌",
+      "tytul": "[PL] Łosie na drogach wokół Warszawy",
+      "opis": "[PL] W Polsce pracownicy Kampinoskiego Parku Narodowego apelują o czujność, ponieważ łosie częściej wychodzą na lokalne drogi. Unikaj brawurowej jazdy po zmroku w zalesionych rejonach.",
+      "time": "Dzisiaj, 12:57",
+      "timestamp": 1796471878.2144878,
+      "is_new": true,
+      "link": "https://tvn24.pl/tvnwarszawa/okolice/kampinoski-park-narodowy-ostrzega-prze-losiami-na-drogach-st9373548?source=rss"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🚗",
+      "tytul": "[DE] Ministerstwo dementuje plotki o podatku",
+      "opis": "Niemieckie ministerstwo finansów oficjalnie zaprzeczyło doniesieniom o planowanej natychmiastowej reformie podatku drogowego dla aut elektrycznych. Żadne nowe przepisy w tej sprawie nie zostały jeszcze uchwalone.",
+      "time": "Dzisiaj, 12:57",
+      "timestamp": 1796471878.2144885,
+      "is_new": true,
+      "link": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Giełda i ETF",
+      "ikona": "📈",
+      "tytul": "[UE] Silny spadek kursu kryptowaluty Bitcoin",
+      "opis": "Notowania Bitcoina na rynkach światowych zanotowały głęboki spadek, osiągając najniższy poziom od niemal trzech lat. Inwestorzy na rynkach cyfrowych aktywów monitorują sytuację bez nagłych decyzji regulacyjnych ze strony banków centralnych.",
+      "time": "Dzisiaj, 12:57",
+      "timestamp": 1796471878.214489,
+      "is_new": true,
+      "link": "https://www.golem.de/news/kurs-unter-45-000-us-dollar-bitcoin-absturz-geht-ungebremst-weiter-2612-216041.html"
+    },
+    {
+      "cat": "other",
+      "cat_label": "📡 Granice i bezpieczeństwo",
+      "ikona": "📡",
+      "tytul": "[PL] Finansowanie bazy USA w Polsce",
+      "opis": "[PL] Wiceszefowa MON poinformowała, że Polska w całości pokryje koszty budowy stałej bazy amerykańskiej wojsk w kraju, szacowane na 20 mld zł. Sytuacja militarna przy wschodniej granicy pozostaje stabilna.",
+      "time": "Dzisiaj, 12:57",
+      "timestamp": 1796471878.2144897,
+      "is_new": true,
+      "link": "https://tvn24.pl/polska/stala-baza-armii-usa-w-polsce-magdalena-sobkowiak-czarnecka-polska-pokryje-w-calosci-koszty-szacujemy-je-na-20-miliardow-zlotych-st9373237?source=rss"
+    },
     {
       "cat": "law",
       "cat_label": "📜 Zmiany w prawie",
@@ -365,20 +431,53 @@
       "timestamp": 1796386367.5508392,
       "is_new": false,
       "link": "https://tvn24.pl/zdrowie/ustawa-refundacyjna-trafi-do-karola-nawrockiego-co-zmienia-i-kiedy-wejdzie-w-zycie-st9371933"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Granice i bezpieczeństwo",
-      "ikona": "📡",
-      "tytul": "[PL] List polskich władz do NATO w sprawie obrony",
-      "opis": "Polska skierowała stanowczo sformułowany list do NATO dotyczący kwestii obrony powietrznej. Sytuacja na wschodniej flancze pozostaje pod stałym nadzorem wojskowym.",
-      "time": "Dzisiaj, 12:05",
-      "timestamp": 1796382396.7887335,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/polska/news-polska-wyslala-stanowczo-sformulowany-list-do-nato-kosiniak-,nIdn,1028942"
     }
   ],
   "DE": [
+    {
+      "cat": "food",
+      "cat_label": "⚡ Lebensmittel & Infrastruktur",
+      "ikona": "⚡",
+      "tytul": "[DE] Inbetriebnahme der Stromtrasse Ultranet",
+      "opis": "Deutschlands erste große Gleichstromtrasse Ultranet ist mit einer Kapazität von bis zu zwei Gigawatt in Betrieb gegangen. Die neue Infrastruktur soll langfristig die Stabilität des Stromnetzes verbessern und Netzeingriffskosten senken.",
+      "time": "Heute, 12:57",
+      "timestamp": 1796471890.3908951,
+      "is_new": true,
+      "link": "https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032"
+    },
+    {
+      "cat": "law",
+      "cat_label": "📜 Gesetzesänderungen",
+      "ikona": "🇩🇪",
+      "tytul": "[DE] Dementi zu geplanter Kfz-Steueränderung für E-Autos",
+      "opis": "Das Bundesfinanzministerium hat Berichte über eine kurzfristig geplante Reform der Kfz-Steuer für Elektroautos dementiert. Aktuell sind diesbezüglich keine gesetzlichen Änderungen oder Neuregelungen beschlossen worden.",
+      "time": "Heute, 12:57",
+      "timestamp": 1796471890.3908963,
+      "is_new": true,
+      "link": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Starker Kursrückgang bei Bitcoin",
+      "opis": "Die Kryptowährung Bitcoin verzeichnete einen deutlichen Kursrückgang und fiel auf den niedrigsten Stand seit fast drei Jahren. Anleger sollten auf eine stabile Marktentwicklung achten und emotionale Kurzschlussreaktionen bei ihren Investitionen vermeiden.",
+      "time": "Heute, 12:57",
+      "timestamp": 1796471890.3908968,
+      "is_new": true,
+      "link": "https://www.golem.de/news/kurs-unter-45-000-us-dollar-bitcoin-absturz-geht-ungebremst-weiter-2612-216041"
+    },
+    {
+      "cat": "market",
+      "cat_label": "📈 Börse & ETFs",
+      "ikona": "📈",
+      "tytul": "[EU] Personelle Weichenstellung an der Spitze des Weltwirtschaftsforums",
+      "opis": "Die bisherige Chefin der Europäischen Zentralbank (EZB), Christine Lagarde, wurde zur neuen Vorsitzenden des Weltwirtschaftsforums gewählt. Diese wichtige institutionelle Veränderung hat vorerst keine unmittelbaren Auswirkungen auf aktuelle Zinsentscheidungen oder Märkte.",
+      "time": "Heute, 12:57",
+      "timestamp": 1796471890.3908975,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/ze-swiata/christine-lagarde-nowa-szefowa-swiatowego-forum-ekonomicznego-st9373184?source=rss"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Betrug & Datenlecks",
@@ -387,7 +486,7 @@
       "opis": "W związku ze zbliżającymi się świętami policja ostrzega przed oszustami oferującymi nieistniejące kwatery w górach. Sprawdzaj wiarygodność platform noclegowych i unikaj płatności przelewem na telefon lub gotówką z góry.",
       "time": "Heute, 12:00",
       "timestamp": 1796468462.44954,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/krakow/zakopane-hotelarze-przygotowuja-sie-na-przyjazd-turystow-sa-jeszcze-wolne-miejsca-st9373390?source=rss"
     },
     {
@@ -398,7 +497,7 @@
       "opis": "MSWiA przygotowało projekt rozporządzenia zakładający otwarcie przejścia w Kuźnicy dla ruchu autobusowego i towarowego od 2027 roku. Sytuacja na wschodniej granicy pozostaje pod stałą obserwacją służb.",
       "time": "Heute, 12:00",
       "timestamp": 1796468462.4495456,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/polska/mswia-planuje-wznowic-ruch-autobusowy-i-towarowy-na-przejsciu-granicznym-z-bialorusia-w-kuznicy-st9373355?source=rss"
     },
     {
@@ -409,7 +508,7 @@
       "opis": "Komisja Europejska oraz państwa zachodnie dementują krążące w rosyjskich mediach rzekome zapisy rozmów przywódców Francji i Wielkiej Brytanii. Jest to klasyczna operacja dezinformacyjna mająca na celu odwrócenie uwagi od wojny w Ukrainie.",
       "time": "Heute, 12:00",
       "timestamp": 1796468462.4495473,
-      "is_new": true,
+      "is_new": false,
       "link": "https://tvn24.pl/swiat/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-w-sprawie-wojny-w-ukrainie-reakcje-europy-st9372391?source=rss"
     },
     {
@@ -752,28 +851,6 @@
       "timestamp": 1796386377.794446,
       "is_new": false,
       "link": "https://tvn24.pl/biznes/rynki/bitcoin-kontynuuje-spadki-inwestorzy-ograniczaja-ryzyko-st9371911?source=rss"
-    },
-    {
-      "cat": "market",
-      "cat_label": "📈 Börse & ETFs",
-      "ikona": "📈",
-      "tytul": "[PL] Polnische Notenbank strebt nach Goldreserven",
-      "opis": "Die polnische Nationalbank hat offiziell das Ziel ausgegeben, ihre Goldreserven massiv aufzustocken. Diese strategische Entscheidung hat vorerst keine direkten Auswirkungen auf private Kleinanleger.",
-      "time": "Heute, 12:05",
-      "timestamp": 1796382438.3015893,
-      "is_new": false,
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-tysiac-ton-zlota-prezes-nbp-wskazal-cel,nIdn,1028871"
-    },
-    {
-      "cat": "other",
-      "cat_label": "📡 Sicherheitslage Grenzen",
-      "ikona": "📡",
-      "tytul": "[EU] Europäische KI-Initiative",
-      "opis": "Sieben europäische Länder, darunter Polen, starten eine gemeinsame Initiative zur Forschung an Künstlicher Intelligenz. Ziel ist die Stärkung der technologischen Unabhängigkeit Europas.",
-      "time": "Heute, 12:05",
-      "timestamp": 1796382438.3015897,
-      "is_new": false,
-      "link": "https://cyberdefence24.pl/polityka-i-prawo/europa-laczy-sily-w-wyscigu-o-ai-polska-wsrod-inicjatorow"
     }
   ]
 }
