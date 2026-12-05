@@ -1,8 +1,30 @@
 {
   "date": "2026-12-05",
-  "updated_at": "05.12.2026, 17:56",
-  "next_update": "~18:10",
+  "updated_at": "05.12.2026, 18:53",
+  "next_update": "~19:10",
   "PL": [
+    {
+      "cat": "law",
+      "cat_label": "📜 Zmiany w prawie",
+      "ikona": "🇵🇱",
+      "tytul": "[PL] Zmiany w zgłaszaniu danych do ZUS",
+      "opis": "Weszły w życie nowe przepisy w Polsce umożliwiające pracownikom bezpośrednią aktualizację danych adresowych przez platformę eZUS. Pracodawcy nie pełnią już roli pośredników w tym procesie.",
+      "time": "Dzisiaj, 18:53",
+      "timestamp": 1796493209.551767,
+      "is_new": true,
+      "link": "https://tvn24.pl/biznes/z-kraju/zus-zmienia-zasady-od-6-grudnia-pracownik-sam-zglosi-adres-i-dane-kontaktowe-st9373486?source=rss"
+    },
+    {
+      "cat": "other",
+      "cat_label": "🔍 Dezinformacja",
+      "ikona": "📘",
+      "tytul": "[UE] Nieprawdziwe doniesienia o szczepionkach i WHO",
+      "opis": "W sieci rozprzestrzenia się fałszywa informacja przypisująca Światowej Organizacji Zdrowia oświadczenie o powiązaniu szczepionek z stwardnieniem rozsianym. Sprostowanie potwierdza, że słowa te pochodzą z zupełnie innego źródła.",
+      "time": "Dzisiaj, 18:53",
+      "timestamp": 1796493209.5517712,
+      "is_new": true,
+      "link": "https://www.mimikama.org/who-covid-impfung-multiple-sklerose/?pk_campaign=feed&pk_kwd=who-covid-impfung-multiple-sklerose"
+    },
     {
       "cat": "cyber",
       "cat_label": "🚨 Oszustwa i wycieki",
@@ -11,7 +33,7 @@
       "opis": "W Niemczech oszuści wykorzystują prawdziwe dane dotyczące rezerwacji i terminów urzędowych, aby uwiarygodnić fałszywe wiadomości. Należy zachować szczególną ostrożność i dokładnie weryfikować nadawców wiadomości o płatnościach czy paczkach.",
       "time": "Dzisiaj, 17:56",
       "timestamp": 1796489794.6430175,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/phishing-echte-daten-polizeiwarnungen-dezember-2026/?pk_campaign=feed&pk_kwd=phishing-echte-daten-polizeiwarnungen-dezember-2026"
     },
     {
@@ -22,7 +44,7 @@
       "opis": "W Niemczech i na świecie wykryto błąd konstrukcyjny w milionach pojazdów marki Tesla, który wpływa na działanie komputera jazdy. Użytkownicy powinni śledzić komunikaty producenta dotyczące zbliżającej się aktualizacji oprogramowania.",
       "time": "Dzisiaj, 17:56",
       "timestamp": 1796489794.6430209,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html"
     },
     {
@@ -420,7 +442,7 @@
       "opis": "Die großen Indizes und Börsenmärkte verzeichnen zum Wochenende keine außergewöhnlichen, markterschütternden Bewegungen. Es liegen derzeit keine neuen zinstragenden Beschlüsse der Zentralbanken vor.",
       "time": "Heute, 17:56",
       "timestamp": 1796489804.9055395,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
@@ -431,7 +453,7 @@
       "opis": "In sozialen Medien kursiert die falsche Behauptung, die WHO habe erklärt, dass Corona-Impfungen Multiple Sklerose auslösen. Das Zitat stammt in Wirklichkeit von einem Schweizer Kongress und wurde sinnentstellend verbreitet.",
       "time": "Heute, 17:56",
       "timestamp": 1796489804.905542,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/who-covid-impfung-multiple-sklerose/?pk_campaign=feed&pk_kwd=who-covid-impfung-multiple-sklerose"
     },
     {
@@ -442,7 +464,7 @@
       "opis": "Ein verbreitetes Video soll angeblich zeigen, wie ein Weihnachtsmarkt in Essen von Menschen überrannt wird. Die Aufnahmen sind alt und zeigen keineswegs einen aktuellen gewaltsamen Vorfall vor Ort.",
       "time": "Heute, 17:56",
       "timestamp": 1796489804.9055424,
-      "is_new": true,
+      "is_new": false,
       "link": "https://www.mimikama.org/essen-weihnachtsmarkt-gestuermt-video/?pk_campaign=feed&pk_kwd=essen-weihnachtsmarkt-gestuermt-video"
     },
     {
@@ -453,7 +475,7 @@
       "opis": "Es wurden im Berichtszeitraum keine viralen Desinformationskampagnen mit unmittelbarer Relevanz für Deutschland oder Polen registriert. Nutzen Sie im Zweifelsfall stets offizielle Behördenkanäle zur Überprüfung von Nachrichten.",
       "time": "Heute, 17:56",
       "timestamp": 1796489804.9055429,
-      "is_new": true,
+      "is_new": false,
       "link": ""
     },
     {
